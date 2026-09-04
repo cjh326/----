@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>房贷计算器 | Mortgage Calculator</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+<style>
+:root{
+  --primary:#4f6ef7;
+  --primary2:#7c5cff;
+  --teal:#0ea5a4;
+  --amber:#f59e0b;
+  --rose:#f43f5e;
+  --bg:#f3f5fb;
+  --card:#ffffff;
+  --text:#1e2430;
+  --muted:#8a94a6;
+  --border:#e7eaf3;
+  --shadow:0 10px 30px rgba(79,110,247,.10);
+  --shadow-sm:0 4px 14px rgba(31,45,95,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:
+    radial-gradient(1000px 500px at 0% 0%, rgba(79,110,247,.12), transparent 60%),
+    radial-gradient(800px 400px at 100% 0%, rgba(14,165,164,.10), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+.container{max-width:1180px;margin:0 auto;padding:20px 20px 48px}
+
+/* Header */
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 22px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;
+  background:linear-gradient(135deg,var(--primary),var(--primary2));box-shadow:var(--shadow-sm);
+}
+.brand h1{font-size:22px;font-weight:800;letter-spacing:.3px}
+.brand p{font-size:13px;color:var(--muted);margin-top:1px}
+.tools{display:flex;align-items:center;gap:10px}
+select.cur{
+  appearance:none;border:1px solid var(--border);background:#fff;border-radius:10px;padding:8px 14px 8px 12px;
+  font-size:14px;font-weight:600;color:var(--text);cursor:pointer;outline:none;box-shadow:var(--shadow-sm);
+}
+.lang-toggle{
+  display:flex;background:#fff;border:1px solid var(--border);border-radius:10px;padding:4px;box-shadow:var(--shadow-sm);
+}
+.lang-toggle button{
+  border:none;background:transparent;padding:6px 14px;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;color:var(--muted);transition:.2s;
+}
+.lang-toggle button.active{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;box-shadow:var(--shadow-sm)}
+
+/* Layout */
+.layout{display:grid;grid-template-columns:360px 1fr;gap:20px;align-items:start}
+@media (max-width:960px){.layout{grid-template-columns:1fr}}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.card h2{font-size:15px;font-weight:800;display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.card h2 .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary2));display:inline-block}
+
+/* Segmented */
+.seg{display:flex;background:#f1f3fa;border-radius:12px;padding:4px;gap:4px}
+.seg button{
+  flex:1;border:none;background:transparent;padding:9px 6px;border-radius:9px;font-size:13px;font-weight:600;
+  color:var(--muted);cursor:pointer;transition:.2s;
+}
+.seg button.active{background:#fff;color:var(--primary);box-shadow:var(--shadow-sm)}
+
+/* Field */
+.field{margin-bottom:16px}
+.field:last-child{margin-bottom:0}
+.field .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.field .top label{font-size:13px;font-weight:600;color:var(--text)}
+.field .top .value{font-size:16px;font-weight:800;color:var(--primary)}
+.field .top .value small{font-size:12px;font-weight:600}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--primary),var(--primary2));outline:none;cursor:pointer;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--primary);box-shadow:0 2px 6px rgba(0,0,0,.18);cursor:pointer;
+}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--primary);cursor:pointer}
+.num-input{
+  margin-top:10px;width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;font-weight:600;color:var(--text);outline:none;background:#fafbff;transition:.2s;
+}
+.num-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(79,110,247,.15)}
+.sub-panel{
+  border:1px dashed var(--border);border-radius:12px;padding:14px;margin-bottom:14px;background:#fafbff;
+}
+.sub-panel h3{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}
+.sub-panel.rose h3{color:var(--rose)}
+.hidden{display:none !important}
+
+.date-row{margin-top:2px}
+.date-row input{
+  width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;font-weight:600;color:var(--text);outline:none;background:#fafbff;
+}
+.btn-row{display:flex;gap:10px;margin-top:18px}
+.btn{
+  flex:1;border:none;border-radius:12px;padding:12px;font-size:14px;font-weight:700;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-ghost{background:#f1f3fa;color:var(--muted)}
+.btn-ghost:hover{color:var(--text)}
+
+/* Summary */
+.summary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:20px}
+.sum-card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 16px;box-shadow:var(--shadow-sm);
+  position:relative;overflow:hidden;
+}
+.sum-card::after{content:"";position:absolute;right:-18px;top:-18px;width:70px;height:70px;border-radius:50%;background:currentColor;opacity:.06}
+.sum-card .k{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.sum-card .v{font-size:24px;font-weight:800;line-height:1.15}
+.sum-card .s{font-size:12px;color:var(--muted);margin-top:5px}
+.sum-card.primary{color:var(--primary)}
+.sum-card.teal{color:var(--teal)}
+.sum-card.amber{color:var(--amber)}
+.sum-card.rose{color:var(--rose)}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:14px;margin-bottom:20px}
+@media (max-width:960px){.chart-grid{grid-template-columns:1fr}}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow-sm)}
+.chart-card h3{font-size:13px;font-weight:700;margin-bottom:8px}
+canvas{width:100%;display:block}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:6px}
+.legend span{display:flex;align-items:center;gap:5px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* Table */
+.table-card{background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.table-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 10px}
+.table-head h3{font-size:14px;font-weight:700}
+.table-wrap{max-height:420px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{
+  position:sticky;top:0;background:#f7f8fd;color:var(--muted);font-weight:700;text-align:right;padding:10px 14px;font-size:12px;white-space:nowrap;
+  border-bottom:1px solid var(--border);
+}
+thead th:first-child{text-align:left}
+tbody td{padding:9px 14px;text-align:right;border-bottom:1px solid #f0f2f9;white-space:nowrap;font-variant-numeric:tabular-nums}
+tbody td:first-child{text-align:left;font-weight:600;color:var(--muted)}
+tbody tr:nth-child(even){background:#fafbff}
+tbody tr:hover{background:#f0f3ff}
+tbody tr:last-child td{border-bottom:none}
+.pagination{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px}
+.pagination button{
+  border:1px solid var(--border);background:#fff;border-radius:9px;padding:7px 16px;font-size:13px;font-weight:600;color:var(--text);cursor:pointer;transition:.2s;
+}
+.pagination button:hover:not(:disabled){border-color:var(--primary);color:var(--primary)}
+.pagination button:disabled{opacity:.4;cursor:not-allowed}
+.pagination .info{font-size:13px;color:var(--muted);font-weight:600}
+
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
+
+@media (max-width:600px){
+  .container{padding:14px 14px 32px}
+  .brand h1{font-size:18px}
+  .sum-card .v{font-size:20px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div class="brand">
+    <div class="logo">🏠</div>
+    <div>
+      <h1 data-i18n="title">房贷计算器</h1>
+      <p data-i18n="subtitle">等额本息 / 等额本金，秒算月供与利息</p>
+    </div>
+  </div>
+  <div class="tools">
+    <select class="cur" id="currency" title="Currency">
+      <option value="¥" data-ccy="CNY">¥ CNY</option>
+      <option value="$" data-ccy="USD">$ USD</option>
+      <option value="€" data-ccy="EUR">€ EUR</option>
+    </select>
+    <div class="lang-toggle">
+      <button id="btnZh" class="active">中文</button>
+      <button id="btnEn">EN</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ============ INPUT ============ -->
+  <aside class="card">
+    <h2><span class="dot"></span><span data-i18n="params">贷款参数</span></h2>
+
+    <div class="field">
+      <div class="top"><label data-i18n="loanType">贷款类型</label></div>
+      <div class="seg" id="typeSeg">
+        <button data-type="commercial" class="active" data-i18n="commercial">商业贷款</button>
+        <button data-type="provident" data-i18n="provident">公积金贷款</button>
+        <button data-type="combined" data-i18n="combined">组合贷款</button>
+      </div>
+    </div>
+
+    <div id="commercialSec" class="sub-panel">
+      <h3 data-i18n="commercialTitle">商业贷款</h3>
+      <div class="field">
+        <div class="top"><label data-i18n="amount">贷款金额</label><span class="value" id="comAmountVal"></span></div>
+        <input type="range" id="comAmountRange" min="100000" max="10000000" step="10000">
+        <input type="number" id="comAmountInput" class="num-input" min="0" step="10000">
+      </div>
+      <div class="field">
+        <div class="top"><label data-i18n="rate">年利率</label><span class="value" id="comRateVal"></span></div>
+        <input type="range" id="comRateRange" min="0.1" max="6" step="0.05">
+        <input type="number" id="comRateInput" class="num-input" min="0" step="0.05">
+      </div>
+    </div>
+
+    <div id="providentSec" class="sub-panel rose hidden">
+      <h3 data-i18n="providentTitle">公积金贷款</h3>
+      <div class="field">
+        <div class="top"><label data-i18n="amount">贷款金额</label><span class="value" id="proAmountVal"></span></div>
+        <input type="range" id="proAmountRange" min="100000" max="10000000" step="10000">
+        <input type="number" id="proAmountInput" class="num-input" min="0" step="10000">
+      </div>
+      <div class="field">
+        <div class="top"><label data-i18n="rate">年利率</label><span class="value" id="proRateVal"></span></div>
+        <input type="range" id="proRateRange" min="0.1" max="6" step="0.05">
+        <input type="number" id="proRateInput" class="num-input" min="0" step="0.05">
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="top"><label data-i18n="term">贷款年限</label><span class="value" id="termVal"></span></div>
+      <input type="range" id="termRange" min="1" max="30" step="1">
+      <input type="number" id="termInput" class="num-input" min="1" max="50" step="1">
+    </div>
+
+    <div class="field">
+      <div class="top"><label data-i18n="method">还款方式</label></div>
+      <div class="seg" id="methodSeg">
+        <button data-method="equalPayment" class="active" data-i18n="equalPayment">等额本息</button>
+        <button data-method="equalPrincipal" data-i18n="equalPrincipal">等额本金</button>
+      </div>
+    </div>
+
+    <div class="field date-row">
+      <div class="top"><label data-i18n="startDate">开始日期</label></div>
+      <input type="date" id="startDate">
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-primary" id="btnCalc" data-i18n="calc">开始计算</button>
+      <button class="btn btn-ghost" id="btnReset" data-i18n="reset">重置</button>
+    </div>
+  </aside>
+
+  <!-- ============ RESULTS ============ -->
+  <section>
+    <div class="summary-grid">
+      <div class="sum-card primary">
+        <div class="k" data-i18n="monthly">每月月供</div>
+        <div class="v" id="rMonthly">¥0</div>
+        <div class="s" id="rMonthlyNote"></div>
+      </div>
+      <div class="sum-card teal">
+        <div class="k" data-i18n="totalPayment">还款总额</div>
+        <div class="v" id="rTotal">¥0</div>
+        <div class="s" data-i18n="inclPrincipal">含贷款本金</div>
+      </div>
+      <div class="sum-card amber">
+        <div class="k" data-i18n="totalInterest">支付利息</div>
+        <div class="v" id="rInterest">¥0</div>
+        <div class="s" id="rInterestNote"></div>
+      </div>
+      <div class="sum-card rose">
+        <div class="k" data-i18n="interestRatio">利息占比</div>
+        <div class="v" id="rRatio">0%</div>
+        <div class="s" id="rFirstPayment"></div>
+      </div>
+    </div>
+
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3 data-i18n="chartPie">本金与利息占比</h3>
+        <div class="legend" id="pieLegend"></div>
+        <canvas id="donutCanvas" style="height:210px"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3 data-i18n="chartTrend">每月还款走势（本金+利息）</h3>
+        <div class="legend" id="trendLegend"></div>
+        <canvas id="trendCanvas" style="height:210px"></canvas>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <div class="table-head">
+        <h3 data-i18n="schedule">还款明细</h3>
+        <span class="legend" id="tableLegend"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="thMonth">期数</th>
+              <th data-i18n="thDate">日期</th>
+              <th data-i18n="thPayment">月供</th>
+              <th data-i18n="thPrincipal">本金</th>
+              <th data-i18n="thInterest">利息</th>
+              <th data-i18n="thBalance">剩余本金</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="btnPrev" data-i18n="prev">上一页</button>
+        <span class="info" id="pageInfo"></span>
+        <button id="btnNext" data-i18n="next">下一页</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer data-i18n="footer">数据仅供参考，实际以银行审批为准</footer>
+</div>
+
+<script>
+'use strict';
+
+/* ---------- i18n ---------- */
+const I18N = {
+  zh: {
+    title:"房贷计算器", subtitle:"等额本息 / 等额本金，秒算月供与利息",
+    params:"贷款参数", loanType:"贷款类型", commercial:"商业贷款", provident:"公积金贷款", combined:"组合贷款",
+    commercialTitle:"商业贷款", providentTitle:"公积金贷款", amount:"贷款金额", rate:"年利率",
+    term:"贷款年限", years:"年", method:"还款方式", equalPayment:"等额本息", equalPrincipal:"等额本金",
+    startDate:"开始日期", calc:"开始计算", reset:"重置",
+    monthly:"每月月供", firstMonthly:"首月月供", totalPayment:"还款总额", inclPrincipal:"含贷款本金",
+    totalInterest:"支付利息", interestRatio:"利息占比",
+    monthlyDecreases:"每月递减 {v}", avgMonthly:"平均月供 {v}", notFirstMonth:"（第2月起逐月递减）",
+    chartPie:"本金与利息占比", chartTrend:"每月还款走势（本金+利息）",
+    principal:"贷款本金", interest:"利息", monthlyPayment:"每月还款",
+    schedule:"还款明细", thMonth:"期数", thDate:"日期", thPayment:"月供", thPrincipal:"本金", thInterest:"利息", thBalance:"剩余本金",
+    prev:"上一页", next:"下一页", page:"第 {cur}/{total} 页", footer:"数据仅供参考，实际以银行审批为准",
+    commonTip:"等额本息月供固定；等额本金首月最高、逐月递减"
+  },
+  en: {
+    title:"Mortgage Calculator", subtitle:"Equal Payment / Equal Principal — instant monthly & interest",
+    params:"Loan Parameters", loanType:"Loan Type", commercial:"Commercial", provident:"Provident Fund", combined:"Combined",
+    commercialTitle:"Commercial Loan", providentTitle:"Provident Fund", amount:"Loan Amount", rate:"Annual Rate",
+    term:"Loan Term", years:"years", method:"Repayment", equalPayment:"Equal Payment", equalPrincipal:"Equal Principal",
+    startDate:"Start Date", calc:"Calculate", reset:"Reset",
+    monthly:"Monthly Payment", firstMonthly:"First Payment", totalPayment:"Total Payment", inclPrincipal:"Incl. principal",
+    totalInterest:"Total Interest", interestRatio:"Interest Ratio",
+    monthlyDecreases:"Decreases {v}/month", avgMonthly:"Avg monthly {v}", notFirstMonth:"（decreases from month 2）",
+    chartPie:"Principal vs Interest", chartTrend:"Monthly Payment Trend (principal + interest)",
+    principal:"Principal", interest:"Interest", monthlyPayment:"Monthly Payment",
+    schedule:"Amortization Schedule", thMonth:"Period", thDate:"Date", thPayment:"Payment", thPrincipal:"Principal", thInterest:"Interest", thBalance:"Balance",
+    prev:"Prev", next:"Next", page:"Page {cur}/{total}", footer:"For reference only; actual figures per bank approval",
+    commonTip:"Equal Payment: fixed monthly. Equal Principal: highest first month, decreasing monthly."
+  }
+};
+
+const CURRENCY_SYMBOL = { '¥':'CNY', '$':'USD', '€':'EUR' };
+
+/* ---------- state ---------- */
+const state = {
+  lang: 'zh',
+  currency: '¥',
+  type: 'commercial',
+  method: 'equalPayment',
+  commercial: { amount: 1000000, rate: 3.9 },
+  provident: { amount: 600000, rate: 3.1 },
+  term: 20,
+  startDate: new Date(),
+  page: 1,
+  pageSize: 12,
+  rows: []
+};
+
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+function fmt(n, dec=2){
+  const opts = { minimumFractionDigits: dec, maximumFractionDigits: dec };
+  return (state.lang==='zh' ? n.toLocaleString('zh-CN',opts) : n.toLocaleString('en-US',opts));
+}
+function money(n, dec=2){ return state.currency + fmt(n, dec); }
+function t(key, vars){
+  let s = I18N[state.lang][key] || key;
+  if (vars) for (const k in vars) s = s.split('{'+k+'}').join(vars[k]);
+  return s;
+}
+function applyI18n(){
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    el.textContent = t(el.getAttribute('data-i18n'));
+  });
+  document.documentElement.lang = state.lang==='zh' ? 'zh-CN' : 'en';
+  renderInputs(); render();
+}
+
+/* ---------- computation ---------- */
+function computeEqualPayment(P, r, n){
+  const rows=[];
+  if (r===0){
+    const principalPer = P/n;
+    for(let i=1;i<=n;i++) rows.push({payment:principalPer, principal:principalPer, interest:0, balance:P-principalPer*i});
+    return { monthly:principalPer, total:P, interest:0, rows };
+  }
+  const M = P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+  let bal=P;
+  for(let i=1;i<=n;i++){
+    const interest=bal*r;
+    const principal=M-interest;
+    bal-=principal;
+    rows.push({payment:M, principal, interest, balance:Math.max(0,bal)});
+  }
+  return { monthly:M, total:M*n, interest:M*n-P, rows };
+}
+function computeEqualPrincipal(P, r, n){
+  const principalPer = P/n;
+  const rows=[];
+  let bal=P, total=0;
+  for(let i=1;i<=n;i++){
+    const interest=bal*r;
+    const payment=principalPer+interest;
+    bal-=principalPer;
+    total+=payment;
+    rows.push({payment, principal:principalPer, interest, balance:Math.max(0,bal)});
+  }
+  return { monthly:rows[0].payment, total, interest:total-P, rows };
+}
+
+function calc(){
+  const n = state.term*12;
+  const parts=[];
+  if (state.type==='commercial'||state.type==='combined')
+    parts.push({P:state.commercial.amount, r:state.commercial.rate/100/12});
+  if (state.type==='provident'||state.type==='combined')
+    parts.push({P:state.provident.amount, r:state.provident.rate/100/12});
+
+  const res = parts.map(p => state.method==='equalPayment'
+    ? computeEqualPayment(p.P, p.r, n)
+    : computeEqualPrincipal(p.P, p.r, n));
+
+  const rows=[];
+  for(let i=0;i<n;i++){
+    let payment=0, principal=0, interest=0, balance=0;
+    for(const x of res){
+      const rw = x.rows[i];
+      payment+=rw.payment; principal+=rw.principal; interest+=rw.interest; balance+=rw.balance;
+    }
+    rows.push({payment, principal, interest, balance});
+  }
+  const principalTotal = rows.reduce((s,r)=>s+r.principal,0);
+  const total = rows.reduce((s,r)=>s+r.payment,0);
+  const interestTotal = total - principalTotal;
+  return { n, rows, total, interestTotal, principalTotal, monthly:res.reduce((s,x)=>s+x.monthly,0) };
+}
+
+/* ---------- rendering ---------- */
+function fmtDate(offset){
+  const d = new Date(state.startDate);
+  d.setMonth(d.getMonth()+offset);
+  const m=String(d.getMonth()+1).padStart(2,'0'), day=String(d.getDate()).padStart(2,'0');
+  return d.getFullYear()+'-'+m+'-'+day;
+}
+
+function render(){
+  const result = calc();
+  state.rows = result.rows;
+  const isEP = state.method==='equalPayment';
+  const decrease = isEP ? 0 : (result.rows.length>1 ? result.rows[0].payment - result.rows[1].payment : 0);
+
+  const note = isEP
+    ? t('commonTip')
+    : t('monthlyDecreases', {v: money(decrease)});
+  $('rMonthlyNote').textContent = note;
+
+  $('rMonthly').textContent = money(result.monthly);
+  $('rTotal').textContent = money(result.total);
+  $('rInterest').textContent = money(result.interestTotal);
+  $('rRatio').textContent = (result.interestTotal/result.total*100).toFixed(1)+'%';
+  $('rFirstPayment').textContent = isEP
+    ? t('avgMonthly',{v:money(result.total/result.n)})
+    : t('firstMonthly')+' '+money(result.rows[0].payment);
+
+  // legend for pie
+  $('pieLegend').innerHTML =
+    '<span><i style="background:'+colorC.principal+'"></i>'+t('principal')+'</span>'+
+    '<span><i style="background:'+colorC.interest+'"></i>'+t('interest')+'</span>';
+  $('trendLegend').innerHTML =
+    '<span><i style="background:'+colorC.principal+'"></i>'+t('principal')+'</span>'+
+    '<span><i style="background:'+colorC.interest+'"></i>'+t('interest')+'</span>';
+
+  drawDonut(result.principalTotal, result.interestTotal);
+  drawTrend(result.rows);
+
+  renderTable();
+}
+
+const colorC = { principal:'#4f6ef7', interest:'#f59e0b' };
+
+function renderTable(){
+  const {rows, page, pageSize} = state;
+  const totalPages = Math.max(1, Math.ceil(rows.length/pageSize));
+  if (state.page > totalPages) state.page = totalPages;
+  const start = (state.page-1)*pageSize;
+  const slice = rows.slice(start, start+pageSize);
+  const tbody = $('tbody');
+  tbody.innerHTML = '';
+  slice.forEach((r,i)=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td>'+(start+i+1)+'</td>'+
+      '<td>'+fmtDate(start+i)+'</td>'+
+      '<td>'+money(r.payment)+'</td>'+
+      '<td>'+money(r.principal)+'</td>'+
+      '<td>'+money(r.interest)+'</td>'+
+      '<td>'+money(r.balance,0)+'</td>';
+    tbody.appendChild(tr);
+  });
+  $('pageInfo').textContent = t('page',{cur:state.page,total:totalPages});
+  $('btnPrev').disabled = state.page<=1;
+  $('btnNext').disabled = state.page>=totalPages;
+}
+
+/* ---------- charts ---------- */
+function setupCanvas(canvas){
+  const dpr = window.devicePixelRatio||1;
+  const rect = canvas.getBoundingClientRect();
+  const w = Math.max(rect.width, 40), h = Math.max(rect.height, 40);
+  canvas.width = w*dpr; canvas.height = h*dpr;
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  return {ctx, w, h};
+}
+function drawDonut(principal, interest){
+  const c = $('donutCanvas'), {ctx,w,h} = setupCanvas(c);
+  ctx.clearRect(0,0,w,h);
+  const total = principal+interest;
+  const cx=w/2, cy=h/2, R=Math.min(w,h)/2-8, r=R*0.62;
+  const aP = principal/total*Math.PI*2;
+  ctx.lineWidth = R-r;
+  ctx.lineCap='butt';
+  // principal arc
+  ctx.beginPath();
+  ctx.arc(cx,cy,(R+r)/2,-Math.PI/2,-Math.PI/2+aP);
+  ctx.strokeStyle=colorC.principal; ctx.stroke();
+  // interest arc
+  ctx.beginPath();
+  ctx.arc(cx,cy,(R+r)/2,-Math.PI/2+aP,-Math.PI/2+Math.PI*2);
+  ctx.strokeStyle=colorC.interest; ctx.stroke();
+  // center text
+  ctx.fillStyle='#1e2430';
+  ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.font='700 22px sans-serif';
+  ctx.fillText((interest/total*100).toFixed(1)+'%', cx, cy-8);
+  ctx.fillStyle='#8a94a6';
+  ctx.font='500 11px sans-serif';
+  ctx.fillText(t('interestRatio'), cx, cy+14);
+}
+function drawTrend(rows){
+  const c=$('trendCanvas'), {ctx,w,h} = setupCanvas(c);
+  ctx.clearRect(0,0,w,h);
+  const n=rows.length;
+  if(!n) return;
+  const padT=12, padB=26, padL=6, padR=6;
+  const pw=w-padL-padR, ph=h-padT-padB;
+  let max=0;
+  for(const r of rows) max=Math.max(max, r.payment);
+  if(max===0) max=1;
+  const step=Math.max(1, Math.floor(n/300));
+  const pts=[];
+  for(let i=0;i<n;i+=step) pts.push(i);
+  if(pts[pts.length-1]!==n-1) pts.push(n-1);
+  const X=i=>padL+pw*(i/(n-1));
+  const Y=v=>padT+ph*(1-v/max);
+
+  // grid
+  ctx.strokeStyle='#eef0f7'; ctx.lineWidth=1;
+  ctx.beginPath();
+  for(let g=0; g<=4; g++){
+    const y=padT+ph*g/4;
+    ctx.moveTo(padL,y); ctx.lineTo(w-padR,y);
+  }
+  ctx.stroke();
+
+  // interest area (bottom)
+  ctx.beginPath();
+  pts.forEach((i,idx)=> idx? ctx.lineTo(X(i),Y(rows[i].interest)) : ctx.moveTo(X(i),Y(rows[i].interest)));
+  ctx.lineTo(X(n-1),padT+ph); ctx.lineTo(X(0),padT+ph); ctx.closePath();
+  ctx.fillStyle='rgba(245,158,11,.22)'; ctx.fill();
+
+  // principal area (top, stacked)
+  ctx.beginPath();
+  pts.forEach((i,idx)=> idx? ctx.lineTo(X(i),Y(rows[i].principal+rows[i].interest)) : ctx.moveTo(X(i),Y(rows[i].principal+rows[i].interest)));
+  ctx.lineTo(X(n-1),padT+ph); ctx.lineTo(X(0),padT+ph); ctx.closePath();
+  ctx.fillStyle='rgba(79,110,247,.30)'; ctx.fill();
+
+  // total line
+  ctx.beginPath();
+  pts.forEach((i,idx)=> idx? ctx.lineTo(X(i),Y(rows[i].payment)) : ctx.moveTo(X(i),Y(rows[i].payment)));
+  ctx.strokeStyle='#4f6ef7'; ctx.lineWidth=2; ctx.stroke();
+
+  // axis labels
+  ctx.fillStyle='#8a94a6'; ctx.font='11px sans-serif'; ctx.textAlign='center';
+  ctx.fillText('1', X(0), h-10);
+  ctx.fillText(String(n), X(n-1), h-10);
+}
+
+/* ---------- inputs ---------- */
+function renderInputs(){
+  const cur = state.currency;
+  // amounts
+  setVal('comAmountRange', state.commercial.amount);
+  setVal('comAmountInput', state.commercial.amount);
+  $('comAmountVal').innerHTML = money(state.commercial.amount,0);
+  setVal('comRateRange', state.commercial.rate);
+  setVal('comRateInput', state.commercial.rate);
+  $('comRateVal').textContent = state.commercial.rate.toFixed(2)+'%';
+  setVal('proAmountRange', state.provident.amount);
+  setVal('proAmountInput', state.provident.amount);
+  $('proAmountVal').innerHTML = money(state.provident.amount,0);
+  setVal('proRateRange', state.provident.rate);
+  setVal('proRateInput', state.provident.rate);
+  $('proRateVal').textContent = state.provident.rate.toFixed(2)+'%';
+  setVal('termRange', state.term);
+  setVal('termInput', state.term);
+  $('termVal').textContent = state.term+' '+t('years');
+  $('startDate').value = fmtDate(0);
+
+  // visibility
+  $('commercialSec').classList.toggle('hidden', !(state.type==='commercial'||state.type==='combined'));
+  $('providentSec').classList.toggle('hidden', !(state.type==='provident'||state.type==='combined'));
+  // segmented active states
+  document.querySelectorAll('#typeSeg button').forEach(b=>b.classList.toggle('active', b.dataset.type===state.type));
+  document.querySelectorAll('#methodSeg button').forEach(b=>b.classList.toggle('active', b.dataset.method===state.method));
+}
+function setVal(id, v){
+  const el=$(id);
+  if (el.value!==String(v)) el.value=v;
+}
+
+function bindSlider(sliderId, inputId, fn){
+  $(sliderId).addEventListener('input', e=>{ fn(parseFloat(e.target.value)); renderInputs(); render(); });
+  $(inputId).addEventListener('input', e=>{ fn(parseFloat(e.target.value)||0); renderInputs(); render(); });
+}
+function bindAmount(sliderId, inputId, key){
+  const set = v=>{ state[key].amount = Math.max(0,v); };
+  bindSlider(sliderId, inputId, set);
+}
+function bindRate(sliderId, inputId, key){
+  const set = v=>{ state[key].rate = Math.max(0,v); };
+  bindSlider(sliderId, inputId, set);
+}
+
+function init(){
+  applyI18n();
+  bindAmount('comAmountRange','comAmountInput','commercial');
+  bindRate('comRateRange','comRateInput','commercial');
+  bindAmount('proAmountRange','proAmountInput','provident');
+  bindRate('proRateRange','proRateInput','provident');
+
+  const tset = v=>{ state.term = Math.min(50,Math.max(1,v)); };
+  bindSlider('termRange','termInput', tset);
+
+  document.querySelectorAll('#typeSeg button').forEach(b=>{
+    b.addEventListener('click', ()=>{ state.type=b.dataset.type; renderInputs(); render(); });
+  });
+  document.querySelectorAll('#methodSeg button').forEach(b=>{
+    b.addEventListener('click', ()=>{ state.method=b.dataset.method; state.page=1; renderInputs(); render(); });
+  });
+  $('startDate').addEventListener('change', e=>{ state.startDate=new Date(e.target.value+'T00:00:00'); render(); });
+  $('btnReset').addEventListener('click', ()=>{
+    state.commercial={amount:1000000, rate:3.9};
+    state.provident={amount:600000, rate:3.1};
+    state.term=20; state.type='commercial'; state.method='equalPayment'; state.page=1;
+    state.startDate=new Date();
+    renderInputs(); render();
+  });
+  $('btnPrev').addEventListener('click', ()=>{ if(state.page>1){state.page--; renderTable();} });
+  $('btnNext').addEventListener('click', ()=>{ const tp=Math.ceil(state.rows.length/state.pageSize); if(state.page<tp){state.page++; renderTable();} });
+
+  // currency
+  $('currency').addEventListener('change', e=>{ state.currency=e.target.value; renderInputs(); render(); });
+
+  // language
+  $('btnZh').addEventListener('click', ()=>{ state.lang='zh'; $('btnZh').classList.add('active'); $('btnEn').classList.remove('active'); applyI18n(); });
+  $('btnEn').addEventListener('click', ()=>{ state.lang='en'; $('btnEn').classList.add('active'); $('btnZh').classList.remove('active'); applyI18n(); });
+  $('btnCalc').addEventListener('click', ()=>{ state.page=1; render(); });
+
+  let resizeTimer;
+  window.addEventListener('resize', ()=>{ clearTimeout(resizeTimer); resizeTimer=setTimeout(()=>{ if(state.rows.length) render(); },150); });
+}
+
+init();
+</script>
+</body>
+</html>
