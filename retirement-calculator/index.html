@@ -1,979 +1,979 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Retirement Calculator - Free Online Calculator</title>
-<meta name="description" content="Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.toolifyhub.site/retirement-calculator/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Retirement Calculator - Free Online Calculator">
-<meta property="og:description" content="Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.">
-<meta property="og:url" content="https://www.toolifyhub.site/retirement-calculator/">
-<meta property="og:image" content="https://www.toolifyhub.site/assets/og/retirement-calculator.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Retirement Calculator - Free Online Calculator | Smart Tool Hub">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.toolifyhub.site/assets/og/retirement-calculator.png">
-<meta name="twitter:image:alt" content="Retirement Calculator - Free Online Calculator | Smart Tool Hub">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Retirement Calculator","description":"Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.","url":"https://www.toolifyhub.site/retirement-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
-</script>
-<style>
-.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
-.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
-.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
-.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
-.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
-.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
-.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
-.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
-.related-list .cur{opacity:.5;pointer-events:none}
-.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
-.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
-.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
-.hub-faq summary::-webkit-details-marker{display:none}
-.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
-.hub-faq details[open] summary::after{content:"–"}
-.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
-@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
-.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
-.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
-.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
-.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
-.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
-.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
-.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
-.hub-article li{margin-bottom:4px}
-.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
-.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
-.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
-.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
-</style>
-<style>
-  :root {
-    --bg: #f5f6fb;
-    --card: #ffffff;
-    --ink: #1e2a44;
-    --muted: #5b6b80;
-    --accent: #4f46e5;
-    --accent2: #6366f1;
-    --border: #e5e9f2;
-    --good: #059669;
-    --bad: #dc2626;
-    --shadow: 0 10px 30px rgba(79,70,229, .10);
-    --radius: 16px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; border: 3px solid var(--bg); }
-  body {
-    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
-    background: var(--bg);
-    background-image: radial-gradient(circle at 50% 0%, rgba(79,70,229, .05), transparent 55%);
-    min-height: 100vh;
-    color: var(--ink);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 12px 16px 24px;
-    overflow-y: auto;
-  }
-  .lang-btn {
-    align-self: flex-end;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 6px 14px;
-    font-size: 13px;
-    cursor: pointer;
-    color: var(--ink);
-    transition: border-color .15s, transform .15s;
-  }
-  .lang-btn:hover { border-color: #cbd5e1; transform: translateY(-1px); }
-  .card {
-    width: 100%;
-    max-width: 940px;
-    background: var(--card);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    border: 1px solid #e5e9f2;
-    padding: 30px 34px;
-    margin-top: 10px;
-    animation: fadeInUp .5s ease;
-  }
-  @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(12px); }
-    to { opacity: 1; transform: none; }
-  }
-  .title-badge {
-    width: 46px;
-    height: 46px;
-    margin: 0 auto 14px;
-    border-radius: 50%;
-    background: #eef1f8;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
-  h1 {
-    font-size: 22px;
-    font-weight: 700;
-    letter-spacing: .3px;
-    text-align: center;
-    color: var(--ink);
-    margin-bottom: 2px;
-  }
-  .subtitle {
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
-    margin: 0 0 22px;
-  }
-  .layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 36px;
-    align-items: start;
-  }
-  .col-left { display: flex; flex-direction: column; }
-  .grid2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 14px;
-  }
-  .col-right {
-    position: sticky;
-    top: 16px;
-    border-left: 1px solid var(--border);
-    padding-left: 30px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-  }
-  .seg {
-    display: flex;
-    gap: 8px;
-  }
-  .seg button {
-    flex: 1;
-    padding: 11px;
-    border: 1px solid var(--border);
-    background: #f7f8fc;
-    border-radius: 10px;
-    font-size: 13px;
-    cursor: pointer;
-    color: var(--ink);
-    transition: all .15s ease;
-  }
-  .seg button:hover:not(.active) { background: #eef1f7; }
-  .seg button.active {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
-    font-weight: 600;
-  }
-  .field { margin-bottom: 30px; }
-  .field label {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    margin-bottom: 6px;
-    color: #334155;
-  }
-  .label-left { display: flex; align-items: center; gap: 7px; }
-  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
-  .label-icon svg {
-    width: 100%;
-    height: 100%;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-  .input-wrap { position: relative; }
-  .input-wrap input {
-    width: 100%;
-    padding: 12px 64px 12px 14px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    font-size: 15px;
-    background: #fff;
-    color: var(--ink);
-    outline: none;
-    transition: border-color .15s, box-shadow .15s;
-  }
-  .input-wrap input[type=number]::-webkit-outer-spin-button,
-  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-  .input-wrap input[type=number] { -moz-appearance: textfield; }
-  .input-wrap input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(79,70,229, .10);
-  }
-  .input-wrap input.invalid { border-color: #dc2626; }
-  .unit {
-    position: absolute;
-    right: 36px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: var(--muted);
-    font-size: 12px;
-    pointer-events: none;
-  }
-  .step-btns {
-    position: absolute;
-    right: 8px;
-    top: 50%;
-    transform: translateY(-50%);
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  .step-btn {
-    width: 18px;
-    height: 11px;
-    border: none;
-    border-radius: 4px;
-    background: #eef1f7;
-    color: var(--muted);
-    font-size: 12px;
-    line-height: 1;
-    cursor: pointer;
-    padding: 0;
-    transition: background .15s, color .15s;
-  }
-  .step-btn:hover { background: var(--accent); color: #fff; }
-  .err-msg {
-    display: none;
-    color: #dc2626;
-    font-size: 12px;
-    margin-top: 4px;
-  }
-  .field.has-err .err-msg { display: block; }
-  .btn-main {
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 10px;
-    background: var(--accent);
-    color: #fff;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    letter-spacing: 1px;
-    transition: background .15s, transform .15s, box-shadow .15s;
-    margin-top: 2px;
-  }
-  .btn-main:hover { background: #4338ca; box-shadow: 0 6px 16px rgba(79,70,229, .2); transform: translateY(-1px); }
-  .btn-main:active { transform: scale(.99); }
-  .result {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-  }
-  .result.shown { animation: fadeInUp .4s ease; }
-  .hero-num {
-    text-align: center;
-    padding: 20px 16px;
-    border-radius: 14px;
-    background: #f7f8fc;
-    border: 1px solid #e5e9f2;
-  }
-  .hero-num .big {
-    font-size: 40px;
-    font-weight: 700;
-    letter-spacing: .5px;
-    font-variant-numeric: tabular-nums;
-  }
-  .hero-num .big.good { color: var(--good); }
-  .hero-num .big.bad { color: var(--bad); }
-  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
-  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
-  .stat-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
-  .stat {
-    text-align: center;
-    padding: 12px 6px;
-    background: #f7f8fc;
-    border-radius: 10px;
-    border: 1px solid #e5e9f2;
-    transition: border-color .15s;
-  }
-  .stat:hover { border-color: #cbd5e1; }
-  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .stat .val.good { color: var(--good); }
-  .stat .val.bad { color: var(--bad); }
-  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 3px; }
-  .fee-list {
-    background: #f7f8fc;
-    border: 1px solid #e5e9f2;
-    border-radius: 10px;
-    padding: 6px 14px;
-  }
-  .fee-row {
-    display: flex;
-    justify-content: space-between;
-    font-size: 12px;
-    padding: 7px 0;
-    border-bottom: 1px dashed #e5e9f2;
-    color: var(--muted);
-  }
-  .fee-row:last-child { border-bottom: none; }
-  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-  .fee-row.total { border-top: 1px solid #cbd5e1; border-bottom: none; margin-top: 4px; font-weight: 700; }
-  .fee-row.total span { color: var(--ink); }
-  .bar-info {
-    display: flex;
-    justify-content: space-between;
-    font-size: 12px;
-    color: var(--muted);
-    margin-bottom: 6px;
-  }
-  .bar {
-    height: 12px;
-    border-radius: 999px;
-    background: #eef1f7;
-    overflow: hidden;
-    display: flex;
-  }
-  .bar-seg { height: 100%; transition: width .6s ease; }
-  .bar-cost { background: #475569; }
-  .bar-ship { background: #5b6b80; }
-  .bar-plat { background: #6366f1; }
-  .bar-pay { background: #a5b4fc; }
-  .bar-list { background: #94a3b8; }
-  .bar-profit { background: var(--good); }
-  .bar-loss { background: var(--bad); }
-  .tip {
-    font-size: 12px;
-    color: var(--muted);
-    background: #f7f8fc;
-    border: 1px solid #e5e9f2;
-    border-radius: 10px;
-    padding: 10px 12px;
-    line-height: 1.6;
-  }
-  footer {
-    margin-top: 12px;
-    color: var(--muted);
-    font-size: 12px;
-    text-align: center;
-  }
-  @media (max-width: 820px) {
-    .layout { grid-template-columns: 1fr; gap: 22px; }
-    .col-right {
-      position: static;
-      border-left: none;
-      border-top: 1px solid var(--border);
-      padding-left: 0;
-      padding-top: 20px;
-    }
-    .result { display: none; }
-    .result.shown { display: flex; }
-  }
-  @media (max-width: 480px) {
-    .card { padding: 20px 16px; }
-    h1 { font-size: 20px; }
-    .grid2 { grid-template-columns: 1fr; }
-  }
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the 4% rule?","acceptedAnswer":{"@type":"Answer","text":"The 4% rule is a retirement planning guideline suggesting you withdraw about 4% of your nest egg in the first year of retirement, then adjust for inflation. It implies a portfolio roughly 25× your annual spending can fund a long retirement."}},{"@type":"Question","name":"Why target 25× your annual spending?","acceptedAnswer":{"@type":"Answer","text":"Because 1 ÷ 4% = 25. If you can safely withdraw 4% a year, then every dollar of annual income needs about 25 dollars of savings behind it. So spending $40,000 a year points to a $1,000,000 target."}},{"@type":"Question","name":"Does this calculator account for inflation?","acceptedAnswer":{"@type":"Answer","text":"Not directly. It uses a single annual return figure, so you can either enter a real (inflation-adjusted) return to work in today's money, or subtract expected inflation from your return before entering it."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolifyhub.site/"},{"@type":"ListItem","position":2,"name":"Retirement Calculator","item":"https://www.toolifyhub.site/retirement-calculator/"}]}</script>
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#4f46e5">
-<link rel="stylesheet" href="../assets/css/base.css">
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
-<button class="lang-btn" id="langBtn">中文</button>
-
-<div class="card" id="main">
-  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8h-1V6a2 2 0 0 0-2-2H5a3 3 0 0 0 0 6h1v8a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/><path d="M17 12h3"/><path d="M8 12v2"/></svg></div>
-  <h1 id="t-title">Retirement Calculator</h1>
-  <p class="subtitle" id="t-sub">Project your retirement nest egg and see whether you are on track</p>
-
-  <div class="layout">
-  <div class="col-left">
-    <div class="field">
-      <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
-      </label>
-      <div class="seg" id="currencySeg">
-        <button data-cur="$" class="active" id="c-dollar">$ USD</button>
-        <button data-cur="€" id="c-euro">€ EUR</button>
-        <button data-cur="£" id="c-pound">£ GBP</button>
-        <button data-cur="¥" id="c-yuan">¥ CNY</button>
-      </div>
-    </div>
-
-    <div class="grid2">
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-age">Current age</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="age" type="number" inputmode="decimal" min="16" max="80" placeholder="30">
-          <span class="unit" id="u-age"></span>
-        </div>
-        <p class="err-msg" id="e-age">Enter a valid age (16-80)</p>
-      </div>
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M5 3v4M3 5h4M6 17v4M4 19h4M13 3l2.5 5.5L21 11l-5.5 2.5L13 19l-2.5-5.5L5 11l5.5-2.5z"/></svg></span><span id="l-retAge">Retirement age</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="retAge" type="number" inputmode="decimal" min="17" max="100" placeholder="65">
-          <span class="unit" id="u-retAge"></span>
-        </div>
-        <p class="err-msg" id="e-retAge">Retirement age must be greater than current age</p>
-      </div>
-    </div>
-
-    <div class="grid2">
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M7 10h2v4H7z"/><path d="M12 9h5M12 12h5M12 15h3"/></svg></span><span id="l-savings">Current retirement savings</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="savings" type="number" inputmode="decimal" min="0" max="100000000" placeholder="50000">
-          <span class="unit" id="u-savings">$</span>
-        </div>
-        <p class="err-msg" id="e-savings">Enter a valid amount (0-100,000,000)</p>
-      </div>
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-monthly">Monthly contribution</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="monthly" type="number" inputmode="decimal" min="0" max="100000000" placeholder="500">
-          <span class="unit" id="u-monthly">$</span>
-        </div>
-        <p class="err-msg" id="e-monthly">Enter a valid amount (0-100,000,000)</p>
-      </div>
-    </div>
-
-    <div class="grid2">
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/></svg></span><span id="l-rate">Annual return %</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="rate" type="number" inputmode="decimal" min="0" max="20" placeholder="7">
-          <span class="unit" id="u-rate">%</span>
-        </div>
-        <p class="err-msg" id="e-rate">Enter a valid return rate (0-20)</p>
-      </div>
-      <div class="field">
-        <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span id="l-spend">Expected annual retirement spending</span></span>
-        </label>
-        <div class="input-wrap">
-          <input id="spend" type="number" inputmode="decimal" min="0" max="100000000" placeholder="40000">
-          <span class="unit" id="u-spend">$</span>
-        </div>
-        <p class="err-msg" id="e-spend">Enter a valid amount (0-100,000,000)</p>
-      </div>
-    </div>
-
-    <button class="btn-main" id="btnCalc">Calculate Nest Egg</button>
-  </div>
-
-  <div class="col-right">
-    <div class="result" id="result">
-      <div class="hero-num">
-        <div class="lbl" id="r-lbl">Projected nest egg at retirement</div>
-        <div class="big" id="r-hero">--</div>
-        <div class="sub" id="r-sub">Sustainable monthly income --</div>
-      </div>
-      <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-years">--</div><div class="lbl" id="s-years-lbl">Years to retirement</div></div>
-        <div class="stat"><div class="val" id="s-target">--</div><div class="lbl" id="s-target-lbl">Target nest egg</div></div>
-        <div class="stat"><div class="val" id="s-gap">--</div><div class="lbl" id="s-gap-lbl">Surplus / gap</div></div>
-        <div class="stat"><div class="val" id="s-income">--</div><div class="lbl" id="s-income-lbl">Sustainable monthly income</div></div>
-      </div>
-      <div class="fee-list" id="feeList">
-        <div class="fee-row"><span id="fb-cur-lbl">Current savings</span><span class="amt" id="fb-cur">--</span></div>
-        <div class="fee-row"><span id="fb-monthly-lbl">Monthly contribution</span><span class="amt" id="fb-monthly">--</span></div>
-        <div class="fee-row"><span id="fb-contrib-lbl">Total contributions</span><span class="amt" id="fb-contrib">--</span></div>
-        <div class="fee-row"><span id="fb-growth-lbl">Investment growth</span><span class="amt" id="fb-growth">--</span></div>
-        <div class="fee-row"><span id="fb-target-lbl">Target nest egg</span><span class="amt" id="fb-target">--</span></div>
-        <div class="fee-row total"><span id="fb-gap-lbl">Surplus / gap</span><span class="amt" id="fb-gap">--</span></div>
-      </div>
-      <div class="bar-wrap">
-        <div class="bar" id="compBar"></div>
-      </div>
-      <div class="tip" id="r-tip"></div>
-    </div>
-  </div>
-  </div>
-</div>
-
-<footer>
-<nav class="foot-nav" aria-label="Site links">
-<a href="../">All Tools</a>
-<a href="../about/">About</a>
-<a href="../contact/">Contact</a>
-<a href="../privacy-policy/">Privacy Policy</a>
-<a href="../cookie-policy/">Cookie Policy</a>
-<a href="../terms/">Terms &amp; Disclaimer</a>
-
-      <a href="../methodology/">Methodology</a>
-      <a href="#" role="button" data-cookie-prefs>Cookie settings</a></nav>
-<p id="t-footer">Estimates only and not financial advice. Returns and inflation may vary.</p>
-</footer>
-
-<script>
-  var i18n = {
-    zh: {
-      title: "退休储蓄计算器", sub: "预测你的退休资产，看看是否已经做好准备",
-      currency: "货币", cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
-      age: "当前年龄", ageErr: "请输入有效年龄 (16-80)",
-      retAge: "退休年龄", retAgeErr: "退休年龄必须大于当前年龄",
-      savings: "当前退休储蓄", savingsErr: "请输入有效金额 (0-100,000,000)",
-      monthly: "每月投入", monthlyErr: "请输入有效金额 (0-100,000,000)",
-      rate: "年化收益率", rateErr: "请输入有效收益率 (0-20)",
-      spend: "期望退休年支出", spendErr: "请输入有效金额 (0-100,000,000)",
-      btn: "计算退休资产",
-      rLbl: "退休时预计资产", rSubPre: "可支撑月收入 ",
-      sYears: "距离退休", sTarget: "目标资产", sGap: "盈余 / 缺口", sIncome: "可支撑月收入",
-      yearsUnit: " 年",
-      fbCur: "当前储蓄", fbMonthly: "每月投入", fbContrib: "累计投入", fbGrowth: "预计投资收益", fbTarget: "目标资产", fbGap: "盈余 / 缺口",
-      tipStart: "输入年龄、储蓄和收益率后自动计算。",
-      tipOk: "很棒！按当前计划，退休时预计积累 {fv}，超出目标 {gap}，你已走在正轨上。",
-      tipGap: "<i class=\"ic i-warn\" aria-hidden=\"true\"></i> 按当前计划预计短缺 {gap}，建议每月再多存 {extra} 才能达到目标。",
-      footer: "计算结果仅供参考，不构成投资建议；收益与通胀可能变化",
-      invalid: "请检查输入，存在无效数据"
-    },
-    en: {
-      title: "Retirement Calculator", sub: "Project your retirement nest egg and see whether you are on track",
-      currency: "Currency", cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
-      age: "Current age", ageErr: "Enter a valid age (16-80)",
-      retAge: "Retirement age", retAgeErr: "Retirement age must be greater than current age",
-      savings: "Current retirement savings", savingsErr: "Enter a valid amount (0-100,000,000)",
-      monthly: "Monthly contribution", monthlyErr: "Enter a valid amount (0-100,000,000)",
-      rate: "Annual return %", rateErr: "Enter a valid return rate (0-20)",
-      spend: "Expected annual retirement spending", spendErr: "Enter a valid amount (0-100,000,000)",
-      btn: "Calculate Nest Egg",
-      rLbl: "Projected nest egg at retirement", rSubPre: "Sustainable monthly income ",
-      sYears: "Years to retirement", sTarget: "Target nest egg", sGap: "Surplus / gap", sIncome: "Sustainable monthly income",
-      yearsUnit: " yrs",
-      fbCur: "Current savings", fbMonthly: "Monthly contribution", fbContrib: "Total contributions", fbGrowth: "Investment growth", fbTarget: "Target nest egg", fbGap: "Surplus / gap",
-      tipStart: "Enter your age, savings and return rate to get started.",
-      tipOk: "Great! On your current plan you are projected to reach {fv}, a surplus of {gap} above your target — you are on track.",
-      tipGap: "<i class=\"ic i-warn\" aria-hidden=\"true\"></i> Your current plan is short by {gap}. Contributing about {extra} more per month would close the gap.",
-      footer: "Estimates only and not financial advice. Returns and inflation may vary.",
-      invalid: "Please check your inputs, some values are invalid"
-    }
-  };
-
-  var lang = "en";
-  var cur = "$";
-
-  function t(key) { return i18n[lang][key] || key; }
-
-  function fmt(n, dec) {
-    if (isNaN(n) || n === null) return "--";
-    var opts = { maximumFractionDigits: dec === undefined ? 2 : dec, minimumFractionDigits: dec === undefined ? 2 : dec };
-    return cur + n.toLocaleString("en-US", opts);
-  }
-
-  function updateUnits() {
-    ["u-savings", "u-monthly", "u-spend"].forEach(function (id) {
-      document.getElementById(id).textContent = cur;
-    });
-  }
-
-  function applyI18n() {
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-    document.getElementById("t-title").textContent = t("title");
-    document.getElementById("t-sub").textContent = t("sub");
-    document.getElementById("t-footer").textContent = t("footer");
-    document.getElementById("c-dollar").textContent = t("cDollar");
-    document.getElementById("c-euro").textContent = t("cEuro");
-    document.getElementById("c-pound").textContent = t("cPound");
-    document.getElementById("c-yuan").textContent = t("cYuan");
-    document.getElementById("l-currency").textContent = t("currency");
-    document.getElementById("l-age").textContent = t("age");
-    document.getElementById("e-age").textContent = t("ageErr");
-    document.getElementById("l-retAge").textContent = t("retAge");
-    document.getElementById("e-retAge").textContent = t("retAgeErr");
-    document.getElementById("l-savings").textContent = t("savings");
-    document.getElementById("e-savings").textContent = t("savingsErr");
-    document.getElementById("l-monthly").textContent = t("monthly");
-    document.getElementById("e-monthly").textContent = t("monthlyErr");
-    document.getElementById("l-rate").textContent = t("rate");
-    document.getElementById("e-rate").textContent = t("rateErr");
-    document.getElementById("l-spend").textContent = t("spend");
-    document.getElementById("e-spend").textContent = t("spendErr");
-    document.getElementById("btnCalc").textContent = t("btn");
-    document.getElementById("r-lbl").textContent = t("rLbl");
-    document.getElementById("s-years-lbl").textContent = t("sYears");
-    document.getElementById("s-target-lbl").textContent = t("sTarget");
-    document.getElementById("s-gap-lbl").textContent = t("sGap");
-    document.getElementById("s-income-lbl").textContent = t("sIncome");
-    document.getElementById("fb-cur-lbl").textContent = t("fbCur");
-    document.getElementById("fb-monthly-lbl").textContent = t("fbMonthly");
-    document.getElementById("fb-contrib-lbl").textContent = t("fbContrib");
-    document.getElementById("fb-growth-lbl").textContent = t("fbGrowth");
-    document.getElementById("fb-target-lbl").textContent = t("fbTarget");
-    document.getElementById("fb-gap-lbl").textContent = t("fbGap");
-    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
-    updateUnits();
-    if (document.getElementById("result").classList.contains("shown")) calc();
-  }
-
-  function setErr(id, on) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    var field = el.closest ? el.closest(".field") : null;
-    if (field) field.classList.toggle("has-err", on);
-    el.classList.toggle("invalid", on);
-  }
-
-  function bindSeg(container, cb) {
-    container.querySelectorAll("button").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        container.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
-        btn.classList.add("active");
-        cb(btn);
-      });
-    });
-  }
-
-  bindSeg(document.getElementById("currencySeg"), function (btn) {
-    cur = btn.dataset.cur;
-    updateUnits();
-    if (document.getElementById("result").classList.contains("shown")) calc();
-  });
-
-  document.getElementById("langBtn").addEventListener("click", function () {
-    lang = lang === "zh" ? "en" : "zh";
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-    applyI18n();
-  });
-
-  function readNum(id) {
-    var v = parseFloat(document.getElementById(id).value);
-    return isNaN(v) ? null : v;
-  }
-
-  function animateValue(el, target, duration, formatter) {
-    var start = 0;
-    var startTime = null;
-    function step(ts) {
-      if (startTime === null) startTime = ts;
-      var progress = Math.min((ts - startTime) / duration, 1);
-      progress = 1 - Math.pow(1 - progress, 3);
-      var curVal = start + progress * (target - start);
-      el.textContent = formatter ? formatter(curVal) : curVal;
-      if (progress < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  function showResult() {
-    var r = document.getElementById("result");
-    r.classList.remove("shown");
-    void r.offsetWidth;
-    r.classList.add("shown");
-  }
-
-  function calc() {
-    var age = readNum("age");
-    var retAge = readNum("retAge");
-    var savings = readNum("savings");
-    var monthly = readNum("monthly");
-    var rate = readNum("rate");
-    var spend = readNum("spend");
-    var ok = true;
-
-    var checks = [
-      ["age", age === null || age < 16 || age > 80],
-      ["retAge", retAge === null || retAge <= age],
-      ["savings", savings === null || savings < 0 || savings > 100000000],
-      ["monthly", monthly === null || monthly < 0 || monthly > 100000000],
-      ["rate", rate === null || rate < 0 || rate > 20],
-      ["spend", spend === null || spend < 0 || spend > 100000000]
-    ];
-    checks.forEach(function (c) { setErr(c[0], c[1]); if (c[1]) ok = false; });
-    if (!ok) return;
-
-    var years = retAge - age;
-    var r = rate / 12 / 100;
-    var n = years * 12;
-    var fv;
-    var factor;
-    if (r === 0) {
-      fv = savings + monthly * n;
-      factor = n;
-    } else {
-      factor = (Math.pow(1 + r, n) - 1) / r;
-      fv = savings * Math.pow(1 + r, n) + monthly * factor;
-    }
-    var target = spend * 25;
-    var gap = fv - target;
-    var monthlyIncome = fv * 0.04 / 12;
-    var contributed = monthly * n;
-    var growth = fv - savings - contributed;
-
-    var isGood = gap >= 0;
-    var heroEl = document.getElementById("r-hero");
-    heroEl.className = "big " + (isGood ? "good" : "bad");
-    animateValue(heroEl, fv, 550, function (v) { return fmt(v, 0); });
-    document.getElementById("r-sub").textContent = t("rSubPre") + fmt(monthlyIncome, 0);
-
-    document.getElementById("s-years").textContent = years + t("yearsUnit");
-    document.getElementById("s-target").textContent = fmt(target, 0);
-    var gapEl = document.getElementById("s-gap");
-    gapEl.className = "val " + (isGood ? "good" : "bad");
-    gapEl.textContent = fmt(gap, 0);
-    document.getElementById("s-income").textContent = fmt(monthlyIncome, 0);
-
-    document.getElementById("fb-cur").textContent = fmt(savings, 0);
-    document.getElementById("fb-monthly").textContent = fmt(monthly, 0);
-    document.getElementById("fb-contrib").textContent = fmt(contributed, 0);
-    document.getElementById("fb-growth").textContent = fmt(growth, 0);
-    document.getElementById("fb-target").textContent = fmt(target, 0);
-    var gapRow = document.getElementById("fb-gap");
-    gapRow.textContent = fmt(gap, 0);
-    gapRow.style.color = isGood ? "var(--good)" : "var(--bad)";
-
-    var bar = document.getElementById("compBar");
-    var segs = [
-      ["bar-plat", savings],
-      ["bar-pay", contributed],
-      ["bar-profit", Math.max(growth, 0)]
-    ];
-    bar.innerHTML = "";
-    segs.forEach(function (s) {
-      var pct = fv > 0 ? s[1] / fv * 100 : 0;
-      if (pct > 0.5) {
-        var d = document.createElement("div");
-        d.className = "bar-seg " + s[0];
-        d.style.width = pct + "%";
-        bar.appendChild(d);
-      }
-    });
-
-    var tipEl = document.getElementById("r-tip");
-    if (isGood) {
-      tipEl.textContent = t("tipOk")
-        .replace("{fv}", fmt(fv, 0))
-        .replace("{gap}", fmt(gap, 0));
-    } else {
-      var requiredMonthly;
-      if (r === 0) {
-        requiredMonthly = (target - savings) / n;
-      } else {
-        requiredMonthly = (target - savings * Math.pow(1 + r, n)) / factor;
-      }
-      var extra = Math.max(requiredMonthly - monthly, 0);
-      tipEl.textContent = t("tipGap")
-        .replace("{gap}", fmt(Math.abs(gap), 0))
-        .replace("{extra}", fmt(extra, 0));
-    }
-
-    showResult();
-  }
-
-  function allValid() {
-    var ids = ["age", "retAge", "savings", "monthly", "rate", "spend"];
-    for (var i = 0; i < ids.length; i++) {
-      var v = readNum(ids[i]);
-      if (v === null) return false;
-    }
-    return true;
-  }
-
-  document.getElementById("btnCalc").addEventListener("click", calc);
-
-  document.querySelectorAll("input[type=number]").forEach(function (inp) {
-    inp.addEventListener("keydown", function (e) {
-      if (e.key === "Enter") calc();
-    });
-    inp.addEventListener("input", function () {
-      setErr(inp.id, false);
-      if (allValid()) calc();
-    });
-  });
-
-  function stepInput(inp, delta) {
-    var v = parseFloat(inp.value);
-    if (isNaN(v)) v = parseFloat(inp.placeholder) || 0;
-    var step = Math.abs(delta) < 1 ? 0.5 : 1;
-    inp.value = Math.round((v + delta) / step) * step;
-    inp.dispatchEvent(new Event("input", { bubbles: true }));
-  }
-  function addSteppers(wrapId, step) {
-    var wrap = document.getElementById(wrapId).closest(".input-wrap");
-    if (!wrap) return;
-    var btns = document.createElement("div");
-    btns.className = "step-btns";
-    var up = document.createElement("button");
-    up.type = "button"; up.className = "step-btn"; up.textContent = "▲";
-    up.setAttribute("aria-label", "increase");
-    up.addEventListener("click", function () { stepInput(wrap.querySelector("input"), step); });
-    var down = document.createElement("button");
-    down.type = "button"; down.className = "step-btn"; down.textContent = "▼";
-    down.setAttribute("aria-label", "decrease");
-    down.addEventListener("click", function () { stepInput(wrap.querySelector("input"), -step); });
-    btns.appendChild(up);
-    btns.appendChild(down);
-    wrap.appendChild(btns);
-  }
-  addSteppers("age", 1);
-  addSteppers("retAge", 1);
-  addSteppers("savings", 1000);
-  addSteppers("monthly", 50);
-  addSteppers("rate", 0.5);
-  addSteppers("spend", 1000);
-
-  document.getElementById("r-tip").textContent = t("tipStart");
-
-  applyI18n();
-</script>
-
-<section class="hub-article" aria-label="Guide">
-<div class="art-en"><h2>Retirement Calculator — Complete Guide</h2>
-<h3>What this calculator does</h3>
-<p>The Retirement Calculator turns a handful of everyday numbers into a clear picture of your future: your current age, the age you want to stop working, the savings you already hold, the amount you add every month, an assumed annual return, and the income you hope to live on. It compounds all of that forward and shows the nest egg you are on track to build by the day you retire.</p>
-<p>From that single projection it derives three things people care about most. First, the target nest egg you would need to fund your desired lifestyle, estimated using the widely used 25× rule. Second, the surplus or gap between what you are projected to save and that target. Third, the sustainable monthly income your projected balance could support at a 4% withdrawal rate. Together they answer the only question that matters: <em>am I on track?</em></p>
-<h3>The formula</h3>
-<div class="formula">years = retirement age − current age
-r = annual return ÷ 12 ÷ 100
-n = years × 12
-future value = current savings × (1 + r)^n + monthly contribution × ((1 + r)^n − 1) ÷ r
-target nest egg = expected annual spending × 25
-gap = future value − target nest egg
-sustainable monthly income = future value × 4% ÷ 12</div>
-<p>The first term grows your existing savings with compound interest. The second term is an annuity: a steady stream of monthly contributions, each of which earns its own compounded return. Even modest monthly amounts become significant over decades, because the money you add in year one has thirty or more years to grow.</p>
-<h3>A worked example</h3>
-<p>Suppose you are 30, plan to retire at 65, already hold $50,000, add $500 a month, expect a 7% annual return, and want to spend $40,000 a year in retirement.</p>
-<ul>
-<li>Years to retirement: 65 − 30 = 35 years, so n = 420 months and r = 7% ÷ 12 ÷ 100 = 0.005833.</li>
-<li>Existing savings grow to: $50,000 × (1.005833)^420 ≈ $50,000 × 11.5 ≈ $575,000.</li>
-<li>Monthly contributions grow to: $500 × ((11.5 − 1) ÷ 0.005833) ≈ $500 × 1,800 = $900,000.</li>
-<li>Projected nest egg: $575,000 + $900,000 ≈ $1,475,000.</li>
-<li>Target nest egg: $40,000 × 25 = $1,000,000.</li>
-<li>Surplus: $1,475,000 − $1,000,000 = $475,000.</li>
-<li>Sustainable monthly income: $1,475,000 × 4% ÷ 12 ≈ $4,917.</li>
-</ul>
-<p>In this case the plan is comfortably ahead of the target. Notice how much of the final balance comes from investment growth: the money you personally contributed is only $50,000 + $500 × 420 = $260,000, while growth supplies the other $1.2 million. Time, not the size of each deposit, does most of the heavy lifting.</p>
-<table>
-<tr><th>Retirement age</th><th>Years to grow</th><th>Projected nest egg</th><th>Surplus / gap</th></tr>
-<tr><td>55</td><td>25</td><td>≈ $700,000</td><td>−$300,000</td></tr>
-<tr><td>60</td><td>30</td><td>≈ $1,020,000</td><td>+$20,000</td></tr>
-<tr><td>65</td><td>35</td><td>≈ $1,475,000</td><td>+$475,000</td></tr>
-<tr><td>70</td><td>40</td><td>≈ $2,120,000</td><td>+$1,120,000</td></tr>
-</table>
-<h3>Getting on track</h3>
-<ul>
-<li>Start early. Every extra year of compounding changes the result more than a large one-off deposit later on.</li>
-<li>Raise contributions with your income. Saving a fixed percentage instead of a fixed amount keeps your pace as pay rises.</li>
-<li>Keep fees low. A 1% annual fee can quietly remove a large slice of your final balance over 35 years.</li>
-<li>Re-run the numbers whenever your spending target changes; the 4% rule is a planning guideline, not a guarantee.</li>
-<li>Treat this as one scenario, not a forecast — real returns vary year to year.</li>
-</ul>
-</div>
-<div class="art-zh" hidden><h2>退休储蓄计算器完整使用指南</h2>
-<h3>这个计算器能做什么</h3>
-<p>退休储蓄计算器把几个日常数字，变成一幅清晰的未来图景：你现在的年龄、计划停止工作的年龄、已经拥有的储蓄、每月追加的金额、假设的年化收益率，以及你希望在退休后过上的生活所需支出。工具会把这一切向前复利，给出你在退休当天预计能积累的资产规模。</p>
-<p>基于这一个预测值，它接着推导出人们最关心的三件事。第一，为了支撑理想生活方式所需的目标资产，采用广为使用的 25 倍法则估算。第二，按当前计划预计能积累的资产与目标资产之间的盈余或缺口。第三，按 4% 提取率，你的资产预计能支撑的可支撑月收入。三者合起来，回答唯一真正重要的问题：<em>我是否已经走在正轨上？</em></p>
-<h3>计算公式</h3>
-<div class="formula">年数 = 退休年龄 − 当前年龄
-月收益率 r = 年化收益率 ÷ 12 ÷ 100
-月数 n = 年数 × 12
-未来资产 = 当前储蓄 × (1 + r)^n + 每月投入 × ((1 + r)^n − 1) ÷ r
-目标资产 = 期望退休年支出 × 25
-缺口 = 未来资产 − 目标资产
-可支撑月收入 = 未来资产 × 4% ÷ 12</div>
-<p>第一项让已有的储蓄随时间复利增长。第二项是一个年金：每月固定投入，每一笔都各自按复利累积收益。即使每月金额不大，经过几十年也会变得相当可观，因为第一年投入的钱有二三十年甚至更久的时间去滚雪球。</p>
-<h3>一个具体算例</h3>
-<p>假设你现在 30 岁，计划 65 岁退休，已有储蓄 50,000 元，每月追加 500 元，预期年化收益率 7%，希望退休后每年支出 40,000 元。</p>
-<ul>
-<li>距离退休：65 − 30 = 35 年，因此 n = 420 个月，r = 7% ÷ 12 ÷ 100 = 0.005833。</li>
-<li>现有储蓄增长为：50,000 × (1.005833)^420 ≈ 50,000 × 11.5 ≈ 575,000 元。</li>
-<li>每月投入增长为：500 × ((11.5 − 1) ÷ 0.005833) ≈ 500 × 1,800 = 900,000 元。</li>
-<li>预计退休资产：575,000 + 900,000 ≈ 1,475,000 元。</li>
-<li>目标资产：40,000 × 25 = 1,000,000 元。</li>
-<li>盈余：1,475,000 − 1,000,000 = 475,000 元。</li>
-<li>可支撑月收入：1,475,000 × 4% ÷ 12 ≈ 4,917 元。</li>
-</ul>
-<p>在这个例子里，计划明显领先于目标。请注意最终资产中有多大比例来自投资收益：你本人投入的资金只有 50,000 + 500 × 420 = 260,000 元，其余约 120 万元全部来自复利增长。真正出力的是时间，而不是每一次存款的多少。</p>
-<table>
-<tr><th>退休年龄</th><th>增长年数</th><th>预计退休资产</th><th>盈余 / 缺口</th></tr>
-<tr><td>55</td><td>25</td><td>≈ 700,000 元</td><td>−300,000 元</td></tr>
-<tr><td>60</td><td>30</td><td>≈ 1,020,000 元</td><td>+20,000 元</td></tr>
-<tr><td>65</td><td>35</td><td>≈ 1,475,000 元</td><td>+475,000 元</td></tr>
-<tr><td>70</td><td>40</td><td>≈ 2,120,000 元</td><td>+1,120,000 元</td></tr>
-</table>
-<h3>如何走上正轨</h3>
-<ul>
-<li>尽早开始。多一年复利，比日后追加一大笔钱更能改变结果。</li>
-<li>让投入随收入增长。按固定比例而非固定金额储蓄，收入上涨时节奏也能跟上。</li>
-<li>控制费用。1% 的年费在 35 年里会悄悄吃掉最终资产中相当大的一部分。</li>
-<li>当支出目标变化时重新测算；4% 法则只是规划参考，并非保证。</li>
-<li>把这当成一个情景，而不是预测——真实收益每年都会波动。</li>
-</ul>
-</div>
-</section>
-<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
-  <h2>Frequently Asked Questions</h2>
-  <details><summary>What is the 4% rule?</summary><p>The 4% rule is a retirement planning guideline suggesting you withdraw about 4% of your nest egg in the first year of retirement, then adjust for inflation. It implies a portfolio roughly 25× your annual spending can fund a long retirement.</p></details>
-      <details><summary>Why target 25× your annual spending?</summary><p>Because 1 ÷ 4% = 25. If you can safely withdraw 4% a year, then every dollar of annual income needs about 25 dollars of savings behind it. So spending $40,000 a year points to a $1,000,000 target.</p></details>
-      <details><summary>Does this calculator account for inflation?</summary><p>Not directly. It uses a single annual return figure, so you can either enter a real (inflation-adjusted) return to work in today's money, or subtract expected inflation from your return before entering it.</p></details>
-</section>
-<p class="trustline art-en">Last reviewed: October 5, 2026 &middot; <a href="../methodology/">How we calculate</a> &middot; Sources: IRS, CFPB, CDC, NIH and others</p>
-<p class="trustline art-zh" hidden>最近复核：2026 年 10 月 5 日 &middot; <a href="../methodology/">我们的计算方法</a> &middot; 来源：IRS、CFPB、CDC、NIH 等</p>
-
-<section class="related" aria-label="More calculators">
-  <div class="related-title">More calculators</div>
-  <div class="related-list">
-      <a href="../credit-card-payoff-calculator/"><i class="ic i-card" aria-hidden="true"></i> Credit Card Payoff</a>
-      <a href="../weight-loss-calculator/"><i class="ic i-flame" aria-hidden="true"></i> Weight Loss Calorie</a>
-      <a href="../profit-calculator/"><i class="ic i-profit" aria-hidden="true"></i> Profit</a>
-      <a href="../overtime-pay-calculator/"><i class="ic i-clock" aria-hidden="true"></i> Overtime Pay</a>
-      <a href="../tip-and-split-calculator/"><i class="ic i-receipt" aria-hidden="true"></i> Tip &amp; Bill Split</a>
-      <a href="../mortgage-calculator/"><i class="ic i-mortgage" aria-hidden="true"></i> Mortgage</a>
-      <a href="../car-loan-calculator/"><i class="ic i-car" aria-hidden="true"></i> Car Loan &amp; Depreciation</a>
-      <a href="../hourly-to-salary-calculator/"><i class="ic i-money" aria-hidden="true"></i> Hourly to Salary</a>
-      <a href="../estimated-tax-calculator/"><i class="ic i-globe" aria-hidden="true"></i> Freelancer Tax Estimator</a>
-      <a href="../percentage-calculator/"><i class="ic i-percent" aria-hidden="true"></i> Percentage</a>
-      <a href="../discount-calculator/"><i class="ic i-tag" aria-hidden="true"></i> Discount</a>
-      <a href="../compound-interest-calculator/"><i class="ic i-growth" aria-hidden="true"></i> Compound Interest</a>
-      <a href="../loan-calculator/"><i class="ic i-loan" aria-hidden="true"></i> Loan / EMI</a>
-      <a href="../bmi-calculator/"><i class="ic i-scale" aria-hidden="true"></i> BMI</a>
-      <a href="../bmr-calculator/"><i class="ic i-apple" aria-hidden="true"></i> BMR &amp; TDEE</a>
-      <a href="../age-calculator/"><i class="ic i-cake" aria-hidden="true"></i> Age</a>
-      <a href="../date-difference-calculator/"><i class="ic i-calendar" aria-hidden="true"></i> Date Difference</a>
-      <a href="../unit-converter/"><i class="ic i-ruler" aria-hidden="true"></i> Unit Converter</a>
-      <a href="../life-insurance-calculator/"><i class="ic i-shield" aria-hidden="true"></i> Life Insurance</a>
-      <a href="../mortgage-refinance-calculator/"><i class="ic i-refi" aria-hidden="true"></i> Mortgage Refinance</a>
-      <a href="../savings-goal-calculator/"><i class="ic i-target" aria-hidden="true"></i> Savings Goal</a>
-  </div>
-</section>
-<script>
-(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
-</script>
-<script src="../assets/js/consent.js" defer></script>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retirement Calculator - Free Online Calculator</title>
+<meta name="description" content="Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.toolifyhub.site/retirement-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="Retirement Calculator - Free Online Calculator">
+<meta property="og:description" content="Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.">
+<meta property="og:url" content="https://www.toolifyhub.site/retirement-calculator/">
+<meta property="og:image" content="https://www.toolifyhub.site/assets/og/retirement-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Retirement Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.toolifyhub.site/assets/og/retirement-calculator.png">
+<meta name="twitter:image:alt" content="Retirement Calculator - Free Online Calculator | Smart Tool Hub">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Retirement Calculator","description":"Free retirement calculator: project your nest egg, test the 4% rule and see if your savings are on track for the retirement you want.","url":"https://www.toolifyhub.site/retirement-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
+</style>
+<style>
+  :root {
+    --bg: #f5f6fb;
+    --card: #ffffff;
+    --ink: #1e2a44;
+    --muted: #5b6b80;
+    --accent: #4f46e5;
+    --accent2: #6366f1;
+    --border: #e5e9f2;
+    --good: #059669;
+    --bad: #dc2626;
+    --shadow: 0 10px 30px rgba(79,70,229, .10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; border: 3px solid var(--bg); }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, rgba(79,70,229, .05), transparent 55%);
+    min-height: 100vh;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px 24px;
+    overflow-y: auto;
+  }
+  .lang-btn {
+    align-self: flex-end;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .lang-btn:hover { border-color: #cbd5e1; transform: translateY(-1px); }
+  .card {
+    width: 100%;
+    max-width: 940px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #e5e9f2;
+    padding: 30px 34px;
+    margin-top: 10px;
+    animation: fadeInUp .5s ease;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .title-badge {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #eef1f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 22px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .col-left { display: flex; flex-direction: column; }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+  .col-right {
+    position: sticky;
+    top: 16px;
+    border-left: 1px solid var(--border);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seg {
+    display: flex;
+    gap: 8px;
+  }
+  .seg button {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: #f7f8fc;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all .15s ease;
+  }
+  .seg button:hover:not(.active) { background: #eef1f7; }
+  .seg button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .field { margin-bottom: 30px; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+  }
+  .label-left { display: flex; align-items: center; gap: 7px; }
+  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
+  .label-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap input {
+    width: 100%;
+    padding: 12px 64px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .input-wrap input[type=number]::-webkit-outer-spin-button,
+  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-wrap input[type=number] { -moz-appearance: textfield; }
+  .input-wrap input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(79,70,229, .10);
+  }
+  .input-wrap input.invalid { border-color: #dc2626; }
+  .unit {
+    position: absolute;
+    right: 36px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .step-btns {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .step-btn {
+    width: 18px;
+    height: 11px;
+    border: none;
+    border-radius: 4px;
+    background: #eef1f7;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background .15s, color .15s;
+  }
+  .step-btn:hover { background: var(--accent); color: #fff; }
+  .err-msg {
+    display: none;
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .field.has-err .err-msg { display: block; }
+  .btn-main {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background .15s, transform .15s, box-shadow .15s;
+    margin-top: 2px;
+  }
+  .btn-main:hover { background: #4338ca; box-shadow: 0 6px 16px rgba(79,70,229, .2); transform: translateY(-1px); }
+  .btn-main:active { transform: scale(.99); }
+  .result {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .result.shown { animation: fadeInUp .4s ease; }
+  .hero-num {
+    text-align: center;
+    padding: 20px 16px;
+    border-radius: 14px;
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
+  }
+  .hero-num .big {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-num .big.good { color: var(--good); }
+  .hero-num .big.bad { color: var(--bad); }
+  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .stat {
+    text-align: center;
+    padding: 12px 6px;
+    background: #f7f8fc;
+    border-radius: 10px;
+    border: 1px solid #e5e9f2;
+    transition: border-color .15s;
+  }
+  .stat:hover { border-color: #cbd5e1; }
+  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .stat .val.good { color: var(--good); }
+  .stat .val.bad { color: var(--bad); }
+  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .fee-list {
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
+    border-radius: 10px;
+    padding: 6px 14px;
+  }
+  .fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #e5e9f2;
+    color: var(--muted);
+  }
+  .fee-row:last-child { border-bottom: none; }
+  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fee-row.total { border-top: 1px solid #cbd5e1; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total span { color: var(--ink); }
+  .bar-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .bar {
+    height: 12px;
+    border-radius: 999px;
+    background: #eef1f7;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-seg { height: 100%; transition: width .6s ease; }
+  .bar-cost { background: #475569; }
+  .bar-ship { background: #5b6b80; }
+  .bar-plat { background: #6366f1; }
+  .bar-pay { background: #a5b4fc; }
+  .bar-list { background: #94a3b8; }
+  .bar-profit { background: var(--good); }
+  .bar-loss { background: var(--bad); }
+  .tip {
+    font-size: 12px;
+    color: var(--muted);
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
+    border-radius: 10px;
+    padding: 10px 12px;
+    line-height: 1.6;
+  }
+  footer {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .col-right {
+      position: static;
+      border-left: none;
+      border-top: 1px solid var(--border);
+      padding-left: 0;
+      padding-top: 20px;
+    }
+    .result { display: none; }
+    .result.shown { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .card { padding: 20px 16px; }
+    h1 { font-size: 20px; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the 4% rule?","acceptedAnswer":{"@type":"Answer","text":"The 4% rule is a retirement planning guideline suggesting you withdraw about 4% of your nest egg in the first year of retirement, then adjust for inflation. It implies a portfolio roughly 25× your annual spending can fund a long retirement."}},{"@type":"Question","name":"Why target 25× your annual spending?","acceptedAnswer":{"@type":"Answer","text":"Because 1 ÷ 4% = 25. If you can safely withdraw 4% a year, then every dollar of annual income needs about 25 dollars of savings behind it. So spending $40,000 a year points to a $1,000,000 target."}},{"@type":"Question","name":"Does this calculator account for inflation?","acceptedAnswer":{"@type":"Answer","text":"Not directly. It uses a single annual return figure, so you can either enter a real (inflation-adjusted) return to work in today's money, or subtract expected inflation from your return before entering it."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolifyhub.site/"},{"@type":"ListItem","position":2,"name":"Retirement Calculator","item":"https://www.toolifyhub.site/retirement-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
+<link rel="stylesheet" href="../assets/css/base.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<button class="lang-btn" id="langBtn">中文</button>
+
+<div class="card" id="main">
+  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8h-1V6a2 2 0 0 0-2-2H5a3 3 0 0 0 0 6h1v8a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/><path d="M17 12h3"/><path d="M8 12v2"/></svg></div>
+  <h1 id="t-title">Retirement Calculator</h1>
+  <p class="subtitle" id="t-sub">Project your retirement nest egg and see whether you are on track</p>
+
+  <div class="layout">
+  <div class="col-left">
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
+      </label>
+      <div class="seg" id="currencySeg">
+        <button data-cur="$" class="active" id="c-dollar">$ USD</button>
+        <button data-cur="€" id="c-euro">€ EUR</button>
+        <button data-cur="£" id="c-pound">£ GBP</button>
+        <button data-cur="¥" id="c-yuan">¥ CNY</button>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-age">Current age</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="age" type="number" inputmode="decimal" min="16" max="80" placeholder="30">
+          <span class="unit" id="u-age"></span>
+        </div>
+        <p class="err-msg" id="e-age">Enter a valid age (16-80)</p>
+      </div>
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M5 3v4M3 5h4M6 17v4M4 19h4M13 3l2.5 5.5L21 11l-5.5 2.5L13 19l-2.5-5.5L5 11l5.5-2.5z"/></svg></span><span id="l-retAge">Retirement age</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="retAge" type="number" inputmode="decimal" min="17" max="100" placeholder="65">
+          <span class="unit" id="u-retAge"></span>
+        </div>
+        <p class="err-msg" id="e-retAge">Retirement age must be greater than current age</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M7 10h2v4H7z"/><path d="M12 9h5M12 12h5M12 15h3"/></svg></span><span id="l-savings">Current retirement savings</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="savings" type="number" inputmode="decimal" min="0" max="100000000" placeholder="50000">
+          <span class="unit" id="u-savings">$</span>
+        </div>
+        <p class="err-msg" id="e-savings">Enter a valid amount (0-100,000,000)</p>
+      </div>
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-monthly">Monthly contribution</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="monthly" type="number" inputmode="decimal" min="0" max="100000000" placeholder="500">
+          <span class="unit" id="u-monthly">$</span>
+        </div>
+        <p class="err-msg" id="e-monthly">Enter a valid amount (0-100,000,000)</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/></svg></span><span id="l-rate">Annual return %</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="rate" type="number" inputmode="decimal" min="0" max="20" placeholder="7">
+          <span class="unit" id="u-rate">%</span>
+        </div>
+        <p class="err-msg" id="e-rate">Enter a valid return rate (0-20)</p>
+      </div>
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span id="l-spend">Expected annual retirement spending</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="spend" type="number" inputmode="decimal" min="0" max="100000000" placeholder="40000">
+          <span class="unit" id="u-spend">$</span>
+        </div>
+        <p class="err-msg" id="e-spend">Enter a valid amount (0-100,000,000)</p>
+      </div>
+    </div>
+
+    <button class="btn-main" id="btnCalc">Calculate Nest Egg</button>
+  </div>
+
+  <div class="col-right">
+    <div class="result" id="result">
+      <div class="hero-num">
+        <div class="lbl" id="r-lbl">Projected nest egg at retirement</div>
+        <div class="big" id="r-hero">--</div>
+        <div class="sub" id="r-sub">Sustainable monthly income --</div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="val" id="s-years">--</div><div class="lbl" id="s-years-lbl">Years to retirement</div></div>
+        <div class="stat"><div class="val" id="s-target">--</div><div class="lbl" id="s-target-lbl">Target nest egg</div></div>
+        <div class="stat"><div class="val" id="s-gap">--</div><div class="lbl" id="s-gap-lbl">Surplus / gap</div></div>
+        <div class="stat"><div class="val" id="s-income">--</div><div class="lbl" id="s-income-lbl">Sustainable monthly income</div></div>
+      </div>
+      <div class="fee-list" id="feeList">
+        <div class="fee-row"><span id="fb-cur-lbl">Current savings</span><span class="amt" id="fb-cur">--</span></div>
+        <div class="fee-row"><span id="fb-monthly-lbl">Monthly contribution</span><span class="amt" id="fb-monthly">--</span></div>
+        <div class="fee-row"><span id="fb-contrib-lbl">Total contributions</span><span class="amt" id="fb-contrib">--</span></div>
+        <div class="fee-row"><span id="fb-growth-lbl">Investment growth</span><span class="amt" id="fb-growth">--</span></div>
+        <div class="fee-row"><span id="fb-target-lbl">Target nest egg</span><span class="amt" id="fb-target">--</span></div>
+        <div class="fee-row total"><span id="fb-gap-lbl">Surplus / gap</span><span class="amt" id="fb-gap">--</span></div>
+      </div>
+      <div class="bar-wrap">
+        <div class="bar" id="compBar"></div>
+      </div>
+      <div class="tip" id="r-tip"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+
+      <a href="../methodology/">Methodology</a>
+      <a href="#" role="button" data-cookie-prefs>Cookie settings</a></nav>
+<p id="t-footer">Estimates only and not financial advice. Returns and inflation may vary.</p>
+</footer>
+
+<script>
+  var i18n = {
+    zh: {
+      title: "退休储蓄计算器", sub: "预测你的退休资产，看看是否已经做好准备",
+      currency: "货币", cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      age: "当前年龄", ageErr: "请输入有效年龄 (16-80)",
+      retAge: "退休年龄", retAgeErr: "退休年龄必须大于当前年龄",
+      savings: "当前退休储蓄", savingsErr: "请输入有效金额 (0-100,000,000)",
+      monthly: "每月投入", monthlyErr: "请输入有效金额 (0-100,000,000)",
+      rate: "年化收益率", rateErr: "请输入有效收益率 (0-20)",
+      spend: "期望退休年支出", spendErr: "请输入有效金额 (0-100,000,000)",
+      btn: "计算退休资产",
+      rLbl: "退休时预计资产", rSubPre: "可支撑月收入 ",
+      sYears: "距离退休", sTarget: "目标资产", sGap: "盈余 / 缺口", sIncome: "可支撑月收入",
+      yearsUnit: " 年",
+      fbCur: "当前储蓄", fbMonthly: "每月投入", fbContrib: "累计投入", fbGrowth: "预计投资收益", fbTarget: "目标资产", fbGap: "盈余 / 缺口",
+      tipStart: "输入年龄、储蓄和收益率后自动计算。",
+      tipOk: "很棒！按当前计划，退休时预计积累 {fv}，超出目标 {gap}，你已走在正轨上。",
+      tipGap: "<i class=\"ic i-warn\" aria-hidden=\"true\"></i> 按当前计划预计短缺 {gap}，建议每月再多存 {extra} 才能达到目标。",
+      footer: "计算结果仅供参考，不构成投资建议；收益与通胀可能变化",
+      invalid: "请检查输入，存在无效数据"
+    },
+    en: {
+      title: "Retirement Calculator", sub: "Project your retirement nest egg and see whether you are on track",
+      currency: "Currency", cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      age: "Current age", ageErr: "Enter a valid age (16-80)",
+      retAge: "Retirement age", retAgeErr: "Retirement age must be greater than current age",
+      savings: "Current retirement savings", savingsErr: "Enter a valid amount (0-100,000,000)",
+      monthly: "Monthly contribution", monthlyErr: "Enter a valid amount (0-100,000,000)",
+      rate: "Annual return %", rateErr: "Enter a valid return rate (0-20)",
+      spend: "Expected annual retirement spending", spendErr: "Enter a valid amount (0-100,000,000)",
+      btn: "Calculate Nest Egg",
+      rLbl: "Projected nest egg at retirement", rSubPre: "Sustainable monthly income ",
+      sYears: "Years to retirement", sTarget: "Target nest egg", sGap: "Surplus / gap", sIncome: "Sustainable monthly income",
+      yearsUnit: " yrs",
+      fbCur: "Current savings", fbMonthly: "Monthly contribution", fbContrib: "Total contributions", fbGrowth: "Investment growth", fbTarget: "Target nest egg", fbGap: "Surplus / gap",
+      tipStart: "Enter your age, savings and return rate to get started.",
+      tipOk: "Great! On your current plan you are projected to reach {fv}, a surplus of {gap} above your target — you are on track.",
+      tipGap: "<i class=\"ic i-warn\" aria-hidden=\"true\"></i> Your current plan is short by {gap}. Contributing about {extra} more per month would close the gap.",
+      footer: "Estimates only and not financial advice. Returns and inflation may vary.",
+      invalid: "Please check your inputs, some values are invalid"
+    }
+  };
+
+  var lang = "en";
+  var cur = "$";
+
+  function t(key) { return i18n[lang][key] || key; }
+
+  function fmt(n, dec) {
+    if (isNaN(n) || n === null) return "--";
+    var opts = { maximumFractionDigits: dec === undefined ? 2 : dec, minimumFractionDigits: dec === undefined ? 2 : dec };
+    return cur + n.toLocaleString("en-US", opts);
+  }
+
+  function updateUnits() {
+    ["u-savings", "u-monthly", "u-spend"].forEach(function (id) {
+      document.getElementById(id).textContent = cur;
+    });
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.getElementById("t-title").textContent = t("title");
+    document.getElementById("t-sub").textContent = t("sub");
+    document.getElementById("t-footer").textContent = t("footer");
+    document.getElementById("c-dollar").textContent = t("cDollar");
+    document.getElementById("c-euro").textContent = t("cEuro");
+    document.getElementById("c-pound").textContent = t("cPound");
+    document.getElementById("c-yuan").textContent = t("cYuan");
+    document.getElementById("l-currency").textContent = t("currency");
+    document.getElementById("l-age").textContent = t("age");
+    document.getElementById("e-age").textContent = t("ageErr");
+    document.getElementById("l-retAge").textContent = t("retAge");
+    document.getElementById("e-retAge").textContent = t("retAgeErr");
+    document.getElementById("l-savings").textContent = t("savings");
+    document.getElementById("e-savings").textContent = t("savingsErr");
+    document.getElementById("l-monthly").textContent = t("monthly");
+    document.getElementById("e-monthly").textContent = t("monthlyErr");
+    document.getElementById("l-rate").textContent = t("rate");
+    document.getElementById("e-rate").textContent = t("rateErr");
+    document.getElementById("l-spend").textContent = t("spend");
+    document.getElementById("e-spend").textContent = t("spendErr");
+    document.getElementById("btnCalc").textContent = t("btn");
+    document.getElementById("r-lbl").textContent = t("rLbl");
+    document.getElementById("s-years-lbl").textContent = t("sYears");
+    document.getElementById("s-target-lbl").textContent = t("sTarget");
+    document.getElementById("s-gap-lbl").textContent = t("sGap");
+    document.getElementById("s-income-lbl").textContent = t("sIncome");
+    document.getElementById("fb-cur-lbl").textContent = t("fbCur");
+    document.getElementById("fb-monthly-lbl").textContent = t("fbMonthly");
+    document.getElementById("fb-contrib-lbl").textContent = t("fbContrib");
+    document.getElementById("fb-growth-lbl").textContent = t("fbGrowth");
+    document.getElementById("fb-target-lbl").textContent = t("fbTarget");
+    document.getElementById("fb-gap-lbl").textContent = t("fbGap");
+    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+    updateUnits();
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  }
+
+  function setErr(id, on) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var field = el.closest ? el.closest(".field") : null;
+    if (field) field.classList.toggle("has-err", on);
+    el.classList.toggle("invalid", on);
+  }
+
+  function bindSeg(container, cb) {
+    container.querySelectorAll("button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        container.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        cb(btn);
+      });
+    });
+  }
+
+  bindSeg(document.getElementById("currencySeg"), function (btn) {
+    cur = btn.dataset.cur;
+    updateUnits();
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  });
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    lang = lang === "zh" ? "en" : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    applyI18n();
+  });
+
+  function readNum(id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isNaN(v) ? null : v;
+  }
+
+  function animateValue(el, target, duration, formatter) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (startTime === null) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      progress = 1 - Math.pow(1 - progress, 3);
+      var curVal = start + progress * (target - start);
+      el.textContent = formatter ? formatter(curVal) : curVal;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function showResult() {
+    var r = document.getElementById("result");
+    r.classList.remove("shown");
+    void r.offsetWidth;
+    r.classList.add("shown");
+  }
+
+  function calc() {
+    var age = readNum("age");
+    var retAge = readNum("retAge");
+    var savings = readNum("savings");
+    var monthly = readNum("monthly");
+    var rate = readNum("rate");
+    var spend = readNum("spend");
+    var ok = true;
+
+    var checks = [
+      ["age", age === null || age < 16 || age > 80],
+      ["retAge", retAge === null || retAge <= age],
+      ["savings", savings === null || savings < 0 || savings > 100000000],
+      ["monthly", monthly === null || monthly < 0 || monthly > 100000000],
+      ["rate", rate === null || rate < 0 || rate > 20],
+      ["spend", spend === null || spend < 0 || spend > 100000000]
+    ];
+    checks.forEach(function (c) { setErr(c[0], c[1]); if (c[1]) ok = false; });
+    if (!ok) return;
+
+    var years = retAge - age;
+    var r = rate / 12 / 100;
+    var n = years * 12;
+    var fv;
+    var factor;
+    if (r === 0) {
+      fv = savings + monthly * n;
+      factor = n;
+    } else {
+      factor = (Math.pow(1 + r, n) - 1) / r;
+      fv = savings * Math.pow(1 + r, n) + monthly * factor;
+    }
+    var target = spend * 25;
+    var gap = fv - target;
+    var monthlyIncome = fv * 0.04 / 12;
+    var contributed = monthly * n;
+    var growth = fv - savings - contributed;
+
+    var isGood = gap >= 0;
+    var heroEl = document.getElementById("r-hero");
+    heroEl.className = "big " + (isGood ? "good" : "bad");
+    animateValue(heroEl, fv, 550, function (v) { return fmt(v, 0); });
+    document.getElementById("r-sub").textContent = t("rSubPre") + fmt(monthlyIncome, 0);
+
+    document.getElementById("s-years").textContent = years + t("yearsUnit");
+    document.getElementById("s-target").textContent = fmt(target, 0);
+    var gapEl = document.getElementById("s-gap");
+    gapEl.className = "val " + (isGood ? "good" : "bad");
+    gapEl.textContent = fmt(gap, 0);
+    document.getElementById("s-income").textContent = fmt(monthlyIncome, 0);
+
+    document.getElementById("fb-cur").textContent = fmt(savings, 0);
+    document.getElementById("fb-monthly").textContent = fmt(monthly, 0);
+    document.getElementById("fb-contrib").textContent = fmt(contributed, 0);
+    document.getElementById("fb-growth").textContent = fmt(growth, 0);
+    document.getElementById("fb-target").textContent = fmt(target, 0);
+    var gapRow = document.getElementById("fb-gap");
+    gapRow.textContent = fmt(gap, 0);
+    gapRow.style.color = isGood ? "var(--good)" : "var(--bad)";
+
+    var bar = document.getElementById("compBar");
+    var segs = [
+      ["bar-plat", savings],
+      ["bar-pay", contributed],
+      ["bar-profit", Math.max(growth, 0)]
+    ];
+    bar.innerHTML = "";
+    segs.forEach(function (s) {
+      var pct = fv > 0 ? s[1] / fv * 100 : 0;
+      if (pct > 0.5) {
+        var d = document.createElement("div");
+        d.className = "bar-seg " + s[0];
+        d.style.width = pct + "%";
+        bar.appendChild(d);
+      }
+    });
+
+    var tipEl = document.getElementById("r-tip");
+    if (isGood) {
+      tipEl.textContent = t("tipOk")
+        .replace("{fv}", fmt(fv, 0))
+        .replace("{gap}", fmt(gap, 0));
+    } else {
+      var requiredMonthly;
+      if (r === 0) {
+        requiredMonthly = (target - savings) / n;
+      } else {
+        requiredMonthly = (target - savings * Math.pow(1 + r, n)) / factor;
+      }
+      var extra = Math.max(requiredMonthly - monthly, 0);
+      tipEl.textContent = t("tipGap")
+        .replace("{gap}", fmt(Math.abs(gap), 0))
+        .replace("{extra}", fmt(extra, 0));
+    }
+
+    showResult();
+  }
+
+  function allValid() {
+    var ids = ["age", "retAge", "savings", "monthly", "rate", "spend"];
+    for (var i = 0; i < ids.length; i++) {
+      var v = readNum(ids[i]);
+      if (v === null) return false;
+    }
+    return true;
+  }
+
+  document.getElementById("btnCalc").addEventListener("click", calc);
+
+  document.querySelectorAll("input[type=number]").forEach(function (inp) {
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") calc();
+    });
+    inp.addEventListener("input", function () {
+      setErr(inp.id, false);
+      if (allValid()) calc();
+    });
+  });
+
+  function stepInput(inp, delta) {
+    var v = parseFloat(inp.value);
+    if (isNaN(v)) v = parseFloat(inp.placeholder) || 0;
+    var step = Math.abs(delta) < 1 ? 0.5 : 1;
+    inp.value = Math.round((v + delta) / step) * step;
+    inp.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+  function addSteppers(wrapId, step) {
+    var wrap = document.getElementById(wrapId).closest(".input-wrap");
+    if (!wrap) return;
+    var btns = document.createElement("div");
+    btns.className = "step-btns";
+    var up = document.createElement("button");
+    up.type = "button"; up.className = "step-btn"; up.textContent = "▲";
+    up.setAttribute("aria-label", "increase");
+    up.addEventListener("click", function () { stepInput(wrap.querySelector("input"), step); });
+    var down = document.createElement("button");
+    down.type = "button"; down.className = "step-btn"; down.textContent = "▼";
+    down.setAttribute("aria-label", "decrease");
+    down.addEventListener("click", function () { stepInput(wrap.querySelector("input"), -step); });
+    btns.appendChild(up);
+    btns.appendChild(down);
+    wrap.appendChild(btns);
+  }
+  addSteppers("age", 1);
+  addSteppers("retAge", 1);
+  addSteppers("savings", 1000);
+  addSteppers("monthly", 50);
+  addSteppers("rate", 0.5);
+  addSteppers("spend", 1000);
+
+  document.getElementById("r-tip").textContent = t("tipStart");
+
+  applyI18n();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en"><h2>Retirement Calculator — Complete Guide</h2>
+<h3>What this calculator does</h3>
+<p>The Retirement Calculator turns a handful of everyday numbers into a clear picture of your future: your current age, the age you want to stop working, the savings you already hold, the amount you add every month, an assumed annual return, and the income you hope to live on. It compounds all of that forward and shows the nest egg you are on track to build by the day you retire.</p>
+<p>From that single projection it derives three things people care about most. First, the target nest egg you would need to fund your desired lifestyle, estimated using the widely used 25× rule. Second, the surplus or gap between what you are projected to save and that target. Third, the sustainable monthly income your projected balance could support at a 4% withdrawal rate. Together they answer the only question that matters: <em>am I on track?</em></p>
+<h3>The formula</h3>
+<div class="formula">years = retirement age − current age
+r = annual return ÷ 12 ÷ 100
+n = years × 12
+future value = current savings × (1 + r)^n + monthly contribution × ((1 + r)^n − 1) ÷ r
+target nest egg = expected annual spending × 25
+gap = future value − target nest egg
+sustainable monthly income = future value × 4% ÷ 12</div>
+<p>The first term grows your existing savings with compound interest. The second term is an annuity: a steady stream of monthly contributions, each of which earns its own compounded return. Even modest monthly amounts become significant over decades, because the money you add in year one has thirty or more years to grow.</p>
+<h3>A worked example</h3>
+<p>Suppose you are 30, plan to retire at 65, already hold $50,000, add $500 a month, expect a 7% annual return, and want to spend $40,000 a year in retirement.</p>
+<ul>
+<li>Years to retirement: 65 − 30 = 35 years, so n = 420 months and r = 7% ÷ 12 ÷ 100 = 0.005833.</li>
+<li>Existing savings grow to: $50,000 × (1.005833)^420 ≈ $50,000 × 11.5 ≈ $575,000.</li>
+<li>Monthly contributions grow to: $500 × ((11.5 − 1) ÷ 0.005833) ≈ $500 × 1,800 = $900,000.</li>
+<li>Projected nest egg: $575,000 + $900,000 ≈ $1,475,000.</li>
+<li>Target nest egg: $40,000 × 25 = $1,000,000.</li>
+<li>Surplus: $1,475,000 − $1,000,000 = $475,000.</li>
+<li>Sustainable monthly income: $1,475,000 × 4% ÷ 12 ≈ $4,917.</li>
+</ul>
+<p>In this case the plan is comfortably ahead of the target. Notice how much of the final balance comes from investment growth: the money you personally contributed is only $50,000 + $500 × 420 = $260,000, while growth supplies the other $1.2 million. Time, not the size of each deposit, does most of the heavy lifting.</p>
+<table>
+<tr><th>Retirement age</th><th>Years to grow</th><th>Projected nest egg</th><th>Surplus / gap</th></tr>
+<tr><td>55</td><td>25</td><td>≈ $700,000</td><td>−$300,000</td></tr>
+<tr><td>60</td><td>30</td><td>≈ $1,020,000</td><td>+$20,000</td></tr>
+<tr><td>65</td><td>35</td><td>≈ $1,475,000</td><td>+$475,000</td></tr>
+<tr><td>70</td><td>40</td><td>≈ $2,120,000</td><td>+$1,120,000</td></tr>
+</table>
+<h3>Getting on track</h3>
+<ul>
+<li>Start early. Every extra year of compounding changes the result more than a large one-off deposit later on.</li>
+<li>Raise contributions with your income. Saving a fixed percentage instead of a fixed amount keeps your pace as pay rises.</li>
+<li>Keep fees low. A 1% annual fee can quietly remove a large slice of your final balance over 35 years.</li>
+<li>Re-run the numbers whenever your spending target changes; the 4% rule is a planning guideline, not a guarantee.</li>
+<li>Treat this as one scenario, not a forecast — real returns vary year to year.</li>
+</ul>
+</div>
+<div class="art-zh" hidden><h2>退休储蓄计算器完整使用指南</h2>
+<h3>这个计算器能做什么</h3>
+<p>退休储蓄计算器把几个日常数字，变成一幅清晰的未来图景：你现在的年龄、计划停止工作的年龄、已经拥有的储蓄、每月追加的金额、假设的年化收益率，以及你希望在退休后过上的生活所需支出。工具会把这一切向前复利，给出你在退休当天预计能积累的资产规模。</p>
+<p>基于这一个预测值，它接着推导出人们最关心的三件事。第一，为了支撑理想生活方式所需的目标资产，采用广为使用的 25 倍法则估算。第二，按当前计划预计能积累的资产与目标资产之间的盈余或缺口。第三，按 4% 提取率，你的资产预计能支撑的可支撑月收入。三者合起来，回答唯一真正重要的问题：<em>我是否已经走在正轨上？</em></p>
+<h3>计算公式</h3>
+<div class="formula">年数 = 退休年龄 − 当前年龄
+月收益率 r = 年化收益率 ÷ 12 ÷ 100
+月数 n = 年数 × 12
+未来资产 = 当前储蓄 × (1 + r)^n + 每月投入 × ((1 + r)^n − 1) ÷ r
+目标资产 = 期望退休年支出 × 25
+缺口 = 未来资产 − 目标资产
+可支撑月收入 = 未来资产 × 4% ÷ 12</div>
+<p>第一项让已有的储蓄随时间复利增长。第二项是一个年金：每月固定投入，每一笔都各自按复利累积收益。即使每月金额不大，经过几十年也会变得相当可观，因为第一年投入的钱有二三十年甚至更久的时间去滚雪球。</p>
+<h3>一个具体算例</h3>
+<p>假设你现在 30 岁，计划 65 岁退休，已有储蓄 50,000 元，每月追加 500 元，预期年化收益率 7%，希望退休后每年支出 40,000 元。</p>
+<ul>
+<li>距离退休：65 − 30 = 35 年，因此 n = 420 个月，r = 7% ÷ 12 ÷ 100 = 0.005833。</li>
+<li>现有储蓄增长为：50,000 × (1.005833)^420 ≈ 50,000 × 11.5 ≈ 575,000 元。</li>
+<li>每月投入增长为：500 × ((11.5 − 1) ÷ 0.005833) ≈ 500 × 1,800 = 900,000 元。</li>
+<li>预计退休资产：575,000 + 900,000 ≈ 1,475,000 元。</li>
+<li>目标资产：40,000 × 25 = 1,000,000 元。</li>
+<li>盈余：1,475,000 − 1,000,000 = 475,000 元。</li>
+<li>可支撑月收入：1,475,000 × 4% ÷ 12 ≈ 4,917 元。</li>
+</ul>
+<p>在这个例子里，计划明显领先于目标。请注意最终资产中有多大比例来自投资收益：你本人投入的资金只有 50,000 + 500 × 420 = 260,000 元，其余约 120 万元全部来自复利增长。真正出力的是时间，而不是每一次存款的多少。</p>
+<table>
+<tr><th>退休年龄</th><th>增长年数</th><th>预计退休资产</th><th>盈余 / 缺口</th></tr>
+<tr><td>55</td><td>25</td><td>≈ 700,000 元</td><td>−300,000 元</td></tr>
+<tr><td>60</td><td>30</td><td>≈ 1,020,000 元</td><td>+20,000 元</td></tr>
+<tr><td>65</td><td>35</td><td>≈ 1,475,000 元</td><td>+475,000 元</td></tr>
+<tr><td>70</td><td>40</td><td>≈ 2,120,000 元</td><td>+1,120,000 元</td></tr>
+</table>
+<h3>如何走上正轨</h3>
+<ul>
+<li>尽早开始。多一年复利，比日后追加一大笔钱更能改变结果。</li>
+<li>让投入随收入增长。按固定比例而非固定金额储蓄，收入上涨时节奏也能跟上。</li>
+<li>控制费用。1% 的年费在 35 年里会悄悄吃掉最终资产中相当大的一部分。</li>
+<li>当支出目标变化时重新测算；4% 法则只是规划参考，并非保证。</li>
+<li>把这当成一个情景，而不是预测——真实收益每年都会波动。</li>
+</ul>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>What is the 4% rule?</summary><p>The 4% rule is a retirement planning guideline suggesting you withdraw about 4% of your nest egg in the first year of retirement, then adjust for inflation. It implies a portfolio roughly 25× your annual spending can fund a long retirement.</p></details>
+      <details><summary>Why target 25× your annual spending?</summary><p>Because 1 ÷ 4% = 25. If you can safely withdraw 4% a year, then every dollar of annual income needs about 25 dollars of savings behind it. So spending $40,000 a year points to a $1,000,000 target.</p></details>
+      <details><summary>Does this calculator account for inflation?</summary><p>Not directly. It uses a single annual return figure, so you can either enter a real (inflation-adjusted) return to work in today's money, or subtract expected inflation from your return before entering it.</p></details>
+</section>
+<p class="trustline art-en">Last reviewed: October 5, 2026 &middot; <a href="../methodology/">How we calculate</a> &middot; Sources: IRS, CFPB, CDC, NIH and others</p>
+<p class="trustline art-zh" hidden>最近复核：2026 年 10 月 5 日 &middot; <a href="../methodology/">我们的计算方法</a> &middot; 来源：IRS、CFPB、CDC、NIH 等</p>
+
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/"><i class="ic i-card" aria-hidden="true"></i> Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/"><i class="ic i-flame" aria-hidden="true"></i> Weight Loss Calorie</a>
+      <a href="../profit-calculator/"><i class="ic i-profit" aria-hidden="true"></i> Profit</a>
+      <a href="../overtime-pay-calculator/"><i class="ic i-clock" aria-hidden="true"></i> Overtime Pay</a>
+      <a href="../tip-and-split-calculator/"><i class="ic i-receipt" aria-hidden="true"></i> Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/"><i class="ic i-mortgage" aria-hidden="true"></i> Mortgage</a>
+      <a href="../car-loan-calculator/"><i class="ic i-car" aria-hidden="true"></i> Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/"><i class="ic i-money" aria-hidden="true"></i> Hourly to Salary</a>
+      <a href="../estimated-tax-calculator/"><i class="ic i-globe" aria-hidden="true"></i> Freelancer Tax Estimator</a>
+      <a href="../percentage-calculator/"><i class="ic i-percent" aria-hidden="true"></i> Percentage</a>
+      <a href="../discount-calculator/"><i class="ic i-tag" aria-hidden="true"></i> Discount</a>
+      <a href="../compound-interest-calculator/"><i class="ic i-growth" aria-hidden="true"></i> Compound Interest</a>
+      <a href="../loan-calculator/"><i class="ic i-loan" aria-hidden="true"></i> Loan / EMI</a>
+      <a href="../bmi-calculator/"><i class="ic i-scale" aria-hidden="true"></i> BMI</a>
+      <a href="../bmr-calculator/"><i class="ic i-apple" aria-hidden="true"></i> BMR &amp; TDEE</a>
+      <a href="../age-calculator/"><i class="ic i-cake" aria-hidden="true"></i> Age</a>
+      <a href="../date-difference-calculator/"><i class="ic i-calendar" aria-hidden="true"></i> Date Difference</a>
+      <a href="../unit-converter/"><i class="ic i-ruler" aria-hidden="true"></i> Unit Converter</a>
+      <a href="../life-insurance-calculator/"><i class="ic i-shield" aria-hidden="true"></i> Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/"><i class="ic i-refi" aria-hidden="true"></i> Mortgage Refinance</a>
+      <a href="../savings-goal-calculator/"><i class="ic i-target" aria-hidden="true"></i> Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<script src="../assets/js/consent.js" defer></script>
+</body>
+</html>
