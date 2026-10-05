@@ -1,934 +1,937 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Freelancer Tax Estimator - Free Online Calculator</title>
-<meta name="description" content="Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.toolifyhub.site/estimated-tax-calculator/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Freelancer Tax Estimator - Free Online Calculator">
-<meta property="og:description" content="Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.">
-<meta property="og:url" content="https://www.toolifyhub.site/estimated-tax-calculator/">
-<meta property="og:image" content="https://www.toolifyhub.site/assets/og/estimated-tax-calculator.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Freelancer Tax Estimator - Free Online Calculator | Smart Tool Hub">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.toolifyhub.site/assets/og/estimated-tax-calculator.png">
-<meta name="twitter:image:alt" content="Freelancer Tax Estimator - Free Online Calculator | Smart Tool Hub">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Freelancer Tax Estimator","description":"Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.","url":"https://www.toolifyhub.site/estimated-tax-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
-</script>
-<style>
-.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
-.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
-.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
-.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
-.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
-.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
-.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
-.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
-.related-list .cur{opacity:.5;pointer-events:none}
-.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
-.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
-.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
-.hub-faq summary::-webkit-details-marker{display:none}
-.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
-.hub-faq details[open] summary::after{content:"–"}
-.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
-@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
-.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
-.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
-.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
-.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
-.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
-.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
-.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
-.hub-article li{margin-bottom:4px}
-.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
-.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
-.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
-.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
-</style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #f5f6fb;
-    --card: #ffffff;
-    --ink: #1e2a44;
-    --muted: #5b6b80;
-    --line: #e5e9f2;
-    --brand: #4f46e5;
-    --brand-2: #7c3aed;
-    --brand-soft: #eef0ff;
-    --good-soft: #ecfdf5;
-    --warn-soft: #fffbeb;
-    --warn-border: #fde68a;
-    --radius: 16px;
-    --shadow: 0 1px 2px rgba(30,42,68,.05), 0 12px 32px -12px rgba(30,42,68,.14);
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    background:
-      radial-gradient(900px 400px at 85% -10%, rgba(124,58,237,.10), transparent 60%),
-      radial-gradient(700px 380px at -5% 8%, rgba(79,70,229,.10), transparent 55%),
-      var(--bg);
-    color: var(--ink);
-    min-height: 100vh;
-  }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
-
-  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
-  .brand { display: flex; align-items: center; gap: 14px; }
-  .logo {
-    width: 46px; height: 46px; border-radius: 14px; flex: 0 0 auto;
-    background: linear-gradient(135deg, var(--brand), var(--brand-2));
-    display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 20px;
-    box-shadow: 0 8px 20px -6px rgba(79,70,229,.5);
-  }
-  h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
-  .sub { margin: 3px 0 0; color: var(--muted); font-size: 13.5px; }
-  .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .country-select, .lang-toggle {
-    border: 1px solid var(--line); background: var(--card); color: var(--ink);
-    padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer;
-    box-shadow: var(--shadow); transition: .18s; font-family: inherit;
-  }
-  .country-select:hover, .lang-toggle:hover { border-color: var(--brand); color: var(--brand); }
-
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    box-shadow: var(--shadow); padding: 22px;
-  }
-  .card h2 { margin: 0 0 16px; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 9px; }
-  .card h2 .n {
-    width: 24px; height: 24px; border-radius: 8px; background: var(--brand-soft); color: var(--brand);
-    display: grid; place-items: center; font-size: 12.5px; font-weight: 700;
-  }
-
-  .inputs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
-  @media (max-width: 640px) { .inputs-grid { grid-template-columns: 1fr; } }
-
-  .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #334155; }
-  .field .hint { font-weight: 400; color: var(--muted); font-size: 12px; }
-  .field input[type="number"], .field select {
-    width: 100%; padding: 10px 12px; font-size: 14.5px; font-weight: 500;
-    border: 1.5px solid var(--line); border-radius: 11px; background: #f7f8fc; color: var(--ink);
-    outline: none; transition: .15s; font-family: inherit;
-  }
-  .field input:focus, .field select:focus { border-color: var(--brand); background: #fff; box-shadow: 0 0 0 3px rgba(79,70,229,.12); }
-
-  .radio-group { display: flex; gap: 8px; flex-wrap: wrap; }
-  .radio-group label {
-    flex: 1; min-width: 110px; padding: 9px 10px; border: 1.5px solid var(--line); border-radius: 11px;
-    font-size: 13px; font-weight: 600; cursor: pointer; text-align: center; transition: .15s; background: #f7f8fc;
-  }
-  .radio-group input { display: none; }
-  .radio-group label:has(input:checked) { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
-
-  .divider { height: 1px; background: var(--line); margin: 16px 0; }
-
-  .result-hero {
-    background: linear-gradient(135deg, var(--brand), var(--brand-2));
-    color: #fff; border-radius: var(--radius); padding: 26px 26px 22px; box-shadow: 0 18px 40px -14px rgba(79,70,229,.55);
-    display: flex; flex-direction: column; gap: 18px; margin-top: 20px;
-  }
-  .hero-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
-  .hero-label { font-size: 13px; font-weight: 600; opacity: .85; }
-  .hero-num { font-size: 44px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
-  .chip { background: rgba(255,255,255,.18); padding: 8px 14px; border-radius: 12px; font-size: 13px; font-weight: 600; }
-  .chip b { font-size: 18px; display: block; margin-top: 2px; }
-
-  .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
-  @media (max-width: 640px) { .stat-row { grid-template-columns: 1fr; } }
-  .stat { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: var(--radius); padding: 16px; box-shadow: none; }
-  .stat .lbl { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,.75); }
-  .stat .val { font-size: 21px; font-weight: 800; margin-top: 4px; letter-spacing: -.02em; }
-
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
-  @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
-
-  .brow { display: flex; justify-content: space-between; font-size: 13.5px; padding: 5px 0; }
-  .brow.total { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 10px; font-weight: 700; }
-  .brow .amt { font-weight: 600; }
-
-  .q { display: grid; grid-template-columns: 90px 1fr 100px; align-items: center; gap: 12px; margin-bottom: 11px; }
-  .q .qname { font-size: 13px; font-weight: 700; color: #334155; line-height: 1.25; }
-  .q .qname small { display: block; font-weight: 500; color: var(--muted); }
-  .bar-bg { height: 20px; background: #eef1f8; border-radius: 8px; overflow: hidden; }
-  .bar-fill { height: 100%; border-radius: 8px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); transition: width .5s ease; }
-  .q .qamt { font-size: 13px; font-weight: 700; text-align: right; }
-  .q.done .qname, .q.done .qamt { color: var(--muted); font-weight: 600; }
-  .q.done .bar-fill { background: #cbd5e1; }
-
-  .note { margin-top: 16px; padding: 12px 14px; border-radius: 12px; font-size: 12.5px; line-height: 1.55; background: var(--warn-soft); color: #92400e; border: 1px solid var(--warn-border); }
-  .note.ok { background: var(--good-soft); color: #065f46; border-color: #a7f3d0; }
-
-  details.settings { margin-top: 20px; }
-  details.settings summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--muted); padding: 8px 2px; display: inline-flex; align-items: center; gap: 6px; }
-  details.settings summary:hover { color: var(--brand); }
-  details.settings .card { margin-top: 12px; }
-
-  .fineprint { margin-top: 26px; text-align: center; color: var(--muted); font-size: 12px; line-height: 1.6; }
-  input.range-num::-webkit-outer-spin-button, input.range-num::-webkit-inner-spin-button { -webkit-appearance: none; }
-  input.range-num { -moz-appearance: textfield; }
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do freelancers have to pay quarterly estimated taxes?","acceptedAnswer":{"@type":"Answer","text":"In most countries with self-employment taxes, yes. The US (1040-ES), UK (Payments on Account), Canada, Australia, Japan and New Zealand all use instalment payment systems."}},{"@type":"Question","name":"How much should I set aside for taxes?","acceptedAnswer":{"@type":"Answer","text":"A common rule of thumb is 25–30% of net income, but it varies by country and tax bracket. This tool estimates your specific liability."}},{"@type":"Question","name":"What if I underpay my estimated taxes?","acceptedAnswer":{"@type":"Answer","text":"Underpayment can trigger interest and penalties, though most countries provide a safe harbor (such as 90% of the current year or 100% of the prior year) that avoids them."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolifyhub.site/"},{"@type":"ListItem","position":2,"name":"Freelancer Tax Estimator","item":"https://www.toolifyhub.site/estimated-tax-calculator/"}]}</script>
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#4f46e5">
-<link rel="stylesheet" href="../assets/css/base.css">
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
-<div class="wrap" id="main">
-
-  <header>
-    <div class="brand">
-      <div class="logo">$</div>
-      <div>
-        <h1 data-i18n="title">Freelancer Tax Estimator</h1>
-        <p class="sub" data-i18n="subtitle">Estimate income-based taxes & payment instalments for freelancers worldwide</p>
-      </div>
-    </div>
-    <div class="controls">
-      <select class="country-select" id="country"></select>
-      <button class="lang-toggle" id="langToggle">中文</button>
-    </div>
-  </header>
-
-  <div class="card">
-    <h2><span class="n">1</span><span data-i18n="yourFigures">Your figures</span></h2>
-    <div class="inputs-grid" id="inputs"></div>
-  </div>
-
-  <div class="result-hero">
-    <div class="hero-top">
-      <div>
-        <div class="hero-label" data-i18n="totalTax">Estimated total tax for the year</div>
-        <div class="hero-num" id="totalTax">—</div>
-      </div>
-      <div class="chip" id="perInstChip"></div>
-    </div>
-    <div class="stat-row">
-      <div class="stat">
-        <div class="lbl" data-i18n="taxLiability">Total tax liability</div>
-        <div class="val" id="totalTax2">—</div>
-      </div>
-      <div class="stat">
-        <div class="lbl" data-i18n="stillToPay">Still to pay</div>
-        <div class="val" id="remaining">—</div>
-      </div>
-      <div class="stat">
-        <div class="lbl" data-i18n="perInst">Per instalment</div>
-        <div class="val" id="perInst">—</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="grid2">
-    <div class="card">
-      <h2><span class="n">2</span><span data-i18n="breakdown">Tax breakdown</span></h2>
-      <div id="breakdown"></div>
-      <div class="note" id="calcNote"></div>
-    </div>
-    <div class="card">
-      <h2><span class="n">3</span><span data-i18n="schedule">Payment schedule</span></h2>
-      <div id="quarters"></div>
-      <div class="note ok" id="planNote"></div>
-    </div>
-  </div>
-
-  <details class="settings" id="settingsWrap" style="display:none">
-    <summary id="settingsTitle">⚙ Advanced: IRS rates & limits</summary>
-    <div class="card">
-      <div class="inputs-grid" id="advanced"></div>
-      <div class="hint" id="settingsHint" style="color:var(--muted);font-size:12.5px;margin-top:10px"></div>
-    </div>
-  </details>
-
-  <footer>
-<nav class="foot-nav" aria-label="Site links">
-<a href="../">All Tools</a>
-<a href="../about/">About</a>
-<a href="../contact/">Contact</a>
-<a href="../privacy-policy/">Privacy Policy</a>
-<a href="../cookie-policy/">Cookie Policy</a>
-<a href="../terms/">Terms &amp; Disclaimer</a>
-</nav>
-<p class="fineprint" id="t-footer" data-i18n="disclaimer">For estimation only. Not tax, legal, or financial advice. Rates and rules change — consult a tax professional.</p>
-</footer>
-</div>
-
-<script>
-(function(){
-  "use strict";
-  var LANG = "en";
-  var COUNTRY = "us";
-  var V = {};
-
-  var CHROME = {
-    en: {
-      title: "Freelancer Tax Estimator",
-      subtitle: "Estimate income-based taxes & payment instalments for freelancers worldwide",
-      yourFigures: "Your figures", totalTax: "Estimated total tax for the year",
-      taxLiability: "Total tax liability", stillToPay: "Still to pay", perInst: "Per instalment",
-      breakdown: "Tax breakdown", schedule: "Payment schedule",
-      settings: "⚙ Advanced: IRS rates & limits",
-      disclaimer: "For estimation only. Not tax, legal, or financial advice. Rates and rules change — consult a tax professional."
-    },
-    zh: {
-      title: "自由职业者预估税计算器",
-      subtitle: "估算全球自由职业者的税负与分期缴款",
-      yourFigures: "你的数据", totalTax: "全年预估总税额",
-      taxLiability: "总税负", stillToPay: "还需缴纳", perInst: "每期应缴",
-      breakdown: "税款明细", schedule: "付款计划",
-      settings: "⚙ 高级：IRS 税率与限额",
-      disclaimer: "仅供参考，不构成税务、法律或财务建议。税率与规则会变化——请咨询税务专业人士。"
-    }
-  };
-
-  function progressive(taxable, brackets){
-    var prev = 0, tax = 0;
-    for (var i = 0; i < brackets.length; i++){
-      var cap = brackets[i][0], rate = brackets[i][1];
-      if (taxable > prev) tax += (Math.min(taxable, cap) - prev) * rate;
-      if (taxable <= cap) break;
-      prev = cap;
-    }
-    return tax;
-  }
-
-  var CURR = { USD:"$", GBP:"£", CAD:"C$", AUD:"A$", NZD:"NZ$", EUR:"€", JPY:"¥" };
-  function money(code, v){
-    var sym = CURR[code] || "$";
-    return sym + Math.round(v || 0).toLocaleString("en-US", {maximumFractionDigits:0});
-  }
-
-  var COUNTRIES = {
-    us: {
-      flag: "🇺🇸", currency: "USD",
-      name: { en: "United States", zh: "美国" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net self-employment income (profit)", zh:"自雇净收入（利润）"}, def:"60000" },
-        { k:"w2", t:"num", l:{en:"W-2 wages", zh:"W-2 工资"}, def:"0" },
-        { k:"w2withheld", t:"num", l:{en:"Tax withheld on W-2", zh:"W-2 已预扣税"}, def:"0" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"status", t:"select", l:{en:"Filing status", zh:"申报身份"},
-          opts:[{v:"single",l:{en:"Single",zh:"单身"}},{v:"mfj",l:{en:"Married jointly",zh:"已婚联合"}},{v:"hoh",l:{en:"Head of household",zh:"户主"}}], def:"single" },
-        { k:"ded", t:"radio", l:{en:"Deduction", zh:"扣除"},
-          opts:[{v:"std",l:{en:"Standard",zh:"标准"}},{v:"item",l:{en:"Itemized",zh:"分项"}}], def:"std" },
-        { k:"itemized", t:"num", l:{en:"Itemized deductions", zh:"分项扣除金额"}, def:"12000", show:{key:"ded",val:"item"} },
-        { k:"children", t:"num", l:{en:"Qualifying children (CTC $2,000)", zh:"合格子女（CTC $2,000）"}, def:"0" },
-        { k:"credits", t:"num", l:{en:"Other tax credits", zh:"其他税收抵免"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"Already paid this year", zh:"今年已缴预估税"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year total tax (safe harbor)", zh:"上年度总税额（安全港）"}, def:"0" }
-      ],
-      advanced: [
-        { k:"ssCap", t:"num", l:{en:"Social Security wage base", zh:"社保工资基数上限"}, def:"176100" },
-        { k:"medThreshold", t:"num", l:{en:"Additional Medicare threshold (single/HOH)", zh:"附加医疗税起征点（单身/户主）"}, def:"200000" },
-        { k:"stdSingle", t:"num", l:{en:"Standard deduction — Single", zh:"标准扣除 — 单身"}, def:"15000" },
-        { k:"stdMfj", t:"num", l:{en:"Standard deduction — MFJ", zh:"标准扣除 — 联合"}, def:"30000" },
-        { k:"stdHoh", t:"num", l:{en:"Standard deduction — HOH", zh:"标准扣除 — 户主"}, def:"22500" }
-      ],
-      advancedHint: { en:"2025 U.S. federal defaults. Adjust for your tax year.", zh:"2025 年美国联邦默认值，可按你的纳税年度调整。" },
-      schedule: [
-        { l:{en:"Q1",zh:"一季度"}, d:"Apr 15" }, { l:{en:"Q2",zh:"二季度"}, d:"Jun 15" },
-        { l:{en:"Q3",zh:"三季度"}, d:"Sep 15" }, { l:{en:"Q4",zh:"四季度"}, d:"Jan 15" }
-      ],
-      note: {
-        en: "To avoid the underpayment penalty, pay the lesser of 90% of this year's tax or 100% (110% if AGI > $150,000) of last year's tax.",
-        zh: "为避免少缴罚款，缴纳今年税款的 90% 与上年税款的 100%（若 AGI > $150,000 则为 110%）中的较小值。"
-      },
-      calc: function(){
-        var profit=n(V.profit), w2=n(V.w2), withheld=n(V.w2withheld), other=n(V.other);
-        var status=V.status||"single";
-        var itemized=(V.ded==="item"); var itemAmt=n(V.itemized);
-        var children=n(V.children); var credits=n(V.credits); var paid=n(V.paid); var prior=n(V.prior);
-        var ssCap=n(V.ssCap)||176100, medThr=n(V.medThreshold)||200000;
-        var std={single:n(V.stdSingle)||15000, mfj:n(V.stdMfj)||30000, hoh:n(V.stdHoh)||22500};
-        if (status==="mfj") medThr=250000; else if (status==="hoh") medThr=200000;
-
-        var gross=profit+w2+other;
-        var seE=profit*0.9235;
-        var ss=Math.min(seE,ssCap)*0.124;
-        var med=seE*0.029;
-        var addMed=Math.max(0,seE-medThr)*0.009;
-        var seTax=ss+med+addMed;
-        var half=seTax/2;
-        var ded=itemized?itemAmt:std[status];
-        var taxable=Math.max(0,gross-half-ded);
-        var BR={single:[[11925,.10],[48475,.12],[103350,.22],[197300,.24],[250525,.32],[626350,.35],[Infinity,.37]],
-                mfj:[[23850,.10],[96950,.12],[206700,.22],[394600,.24],[501050,.32],[751600,.35],[Infinity,.37]],
-                hoh:[[17000,.10],[64850,.12],[103350,.22],[197300,.24],[250525,.32],[626350,.35],[Infinity,.37]]};
-        var incTax=progressive(taxable,BR[status]);
-        var creditsApplied=children*2000+credits;
-        var incFinal=Math.max(0,incTax-creditsApplied);
-        var total=seTax+incFinal;
-        var ninety=total*0.9;
-        var agi=gross-half;
-        var mult=agi>150000?1.1:1.0;
-        var safe=prior*mult;
-        var target=Math.min(ninety, safe>0?safe:Infinity);
-        var remaining=Math.max(0, target-(paid+withheld));
-        var breakdown=[
-          {l:{en:"Social Security (12.4%)",zh:"社会保障税（12.4%）"},a:ss},
-          {l:{en:"Medicare (2.9%)",zh:"医疗保险税（2.9%）"},a:med},
-          {l:{en:"Additional Medicare (0.9%)",zh:"附加医疗保险税（0.9%）"},a:addMed},
-          {l:{en:"Income tax after credits",zh:"扣除抵免后的所得税"},a:incFinal},
-          {l:{en:"Credits applied",zh:"已用抵免额"},a:-creditsApplied}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan:{en:"Split the amount evenly across the quarters still left this year.", zh:"将剩余应缴额平均分配到今年剩余的季度。"} };
-      }
-    },
-
-    uk: {
-      flag: "🇬🇧", currency: "GBP",
-      name: { en: "United Kingdom", zh: "英国" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net self-employment profit", zh:"自雇净利润"}, def:"40000" },
-        { k:"other", t:"num", l:{en:"Other income (savings, property...)", zh:"其他收入（利息、房租等）"}, def:"0" },
-        { k:"pension", t:"num", l:{en:"Pension contributions", zh:"养老金缴款"}, def:"0" },
-        { k:"giftAid", t:"num", l:{en:"Gift Aid charitable donations", zh:"Gift Aid 慈善捐赠"}, def:"0" },
-        { k:"tradingAllow", t:"select", l:{en:"Trading allowance (£1,000)", zh:"贸易津贴（£1,000）"},
-          opts:[{v:"no",l:{en:"Not using",zh:"不使用"}},{v:"yes",l:{en:"Use it",zh:"使用"}}], def:"no" },
-        { k:"paid", t:"num", l:{en:"Payments on account already made", zh:"已缴账户预付款"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Previous year tax bill (income tax + Class 4)", zh:"上年度税款（所得税 + 第4类NIC）"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"POA 1",zh:"账户预缴①"}, d:"31 Jan" },
-        { l:{en:"POA 2",zh:"账户预缴②"}, d:"31 Jul" },
-        { l:{en:"Balancing",zh:"结清差额"}, d:"31 Jan next yr" }
-      ],
-      note: {
-        en: "If your liability exceeds £1,000, HMRC requires two Payments on Account of 50% of last year's liability each (31 Jan & 31 Jul), then any balance on 31 Jan. Pension contributions get 20% relief at source.",
-        zh: "若年度税款超过 £1,000，HMRC 要求分两期预缴上年税款的 50%（1月31日与7月31日），余额于次年1月31日结清。养老金缴款享 20% 源头减免。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var pension=n(V.pension), giftAid=n(V.giftAid);
-        var trade=(V.tradingAllow==="yes")?1000:0;
-        var profit2=Math.max(0,profit-trade);
-        var net=Math.max(0, profit2+other-pension-giftAid);
-        var allow=12570;
-        var incTax=progressive(net, [[allow,0],[50270,.20],[125140,.40],[Infinity,.45]]);
-        var class4=0.06*Math.max(0,Math.min(profit2,50270)-allow)+0.02*Math.max(0,profit2-50270);
-        var total=incTax+class4;
-        var poaEach=prior>0?prior*0.5:total*0.5;
-        var remaining=Math.max(0,total-paid);
-        var breakdown=[
-          {l:{en:"Income tax",zh:"所得税"},a:incTax},
-          {l:{en:"Class 4 National Insurance (6% / 2%)",zh:"第4类国民保险（6% / 2%）"},a:class4},
-          {l:{en:"Deductions (pension + Gift Aid)",zh:"扣除（养老金+捐赠）"},a:-(pension+giftAid)},
-          {l:{en:"Trading allowance",zh:"贸易津贴"},a:-trade}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan: prior>0
-            ? {en:"Each POA is 50% of last year's bill ("+money("GBP",poaEach)+"); balance due 31 Jan.", zh:"每期账户预缴为上年度税款的 50%（"+money("GBP",poaEach)+"）；差额于1月31日结清。"}
-            : {en:"No prior-year figure — POAs shown as 50% of this year's estimate.", zh:"未提供上年度税款——账户预缴按今年预估的 50% 显示。"} };
-      }
-    },
-
-    ca: {
-      flag: "🇨🇦", currency: "CAD",
-      name: { en: "Canada", zh: "加拿大" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net self-employment income", zh:"自雇净收入"}, def:"50000" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"province", t:"select", l:{en:"Province", zh:"省份"},
-          opts:[{v:"on",l:{en:"Ontario",zh:"安大略"}},{v:"bc",l:{en:"British Columbia",zh:"不列颠哥伦比亚"}},{v:"ab",l:{en:"Alberta",zh:"阿尔伯塔"}},{v:"other",l:{en:"Other (approx.)",zh:"其他（约）"}}], def:"on" },
-        { k:"rrsp", t:"num", l:{en:"RRSP contributions", zh:"RRSP 退休储蓄缴款"}, def:"0" },
-        { k:"donations", t:"num", l:{en:"Charitable donations", zh:"慈善捐赠"}, def:"0" },
-        { k:"medical", t:"num", l:{en:"Medical expenses", zh:"医疗费用"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"Instalments already paid", zh:"已缴分期款"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year tax (federal + CPP)", zh:"上年度税款（联邦税 + CPP）"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"Instalment 1",zh:"第一期"}, d:"Mar 15" }, { l:{en:"Instalment 2",zh:"第二期"}, d:"Jun 15" },
-        { l:{en:"Instalment 3",zh:"第三期"}, d:"Sep 15" }, { l:{en:"Instalment 4",zh:"第四期"}, d:"Dec 15" }
-      ],
-      note: {
-        en: "Instalments are required only if net tax owing exceeds C$3,000. Each instalment is 25% of your prior-year tax (CRA no-calculation method). Provincial tax uses 2024 brackets; Ontario surtax and Quebec (QPP) are not modeled.",
-        zh: "仅当净欠税额超过 C$3,000 时需分期预缴。每期为上年税款的 25%（CRA 免计算法）。省税按 2024 税率表估算；未含安大略附加税与魁北克（QPP）。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var rrsp=n(V.rrsp), don=n(V.donations), med=n(V.medical);
-        var prov=V.province||"on";
-        var net=profit+other;
-        var rrspDed=Math.min(rrsp, 0.18*profit, 32490);
-        var taxable=Math.max(0, net-16129-rrspDed);
-        var federal=progressive(taxable, [[57375,.15],[114750,.205],[177882,.26],[253414,.29],[Infinity,.33]]);
-        var PB={
-          on:[[51446,.0505],[102894,.0915],[150000,.1116],[220000,.1216],[Infinity,.1316]],
-          bc:[[47937,.0506],[95875,.077],[110076,.105],[133664,.1229],[181232,.147],[252752,.168],[Infinity,.205]],
-          ab:[[148269,.10],[177922,.12],[237230,.13],[355845,.14],[Infinity,.15]],
-          other:[[100000,.10],[Infinity,.14]]
-        };
-        var provTax=progressive(taxable, PB[prov]||PB.other);
-        var cpp1=0.119*Math.max(0,Math.min(profit,71300)-3500);
-        var cpp2=0.04*Math.max(0,Math.min(profit,82700)-71300);
-        var donCredit=0.15*Math.min(don,200)+0.29*Math.max(0,don-200);
-        var medCredit=0.15*Math.max(0, med-Math.min(0.03*net,2759));
-        var total=Math.max(0, federal+provTax+cpp1+cpp2-donCredit-medCredit);
-        var target=prior>0?prior:total;
-        var remaining=Math.max(0,target-paid);
-        var breakdown=[
-          {l:{en:"Federal income tax",zh:"联邦所得税"},a:federal},
-          {l:{en:"Provincial tax ("+prov.toUpperCase()+")",zh:"省所得税（"+prov.toUpperCase()+"）"},a:provTax},
-          {l:{en:"CPP (self-employed, 11.9%)",zh:"CPP（自雇 11.9%）"},a:cpp1},
-          {l:{en:"CPP2 (4% above first ceiling)",zh:"CPP2（超上限部分 4%）"},a:cpp2},
-          {l:{en:"Donation & medical credits",zh:"捐赠与医疗抵免"},a:-(donCredit+medCredit)},
-          {l:{en:"RRSP deduction",zh:"RRSP 扣除"},a:-rrspDed}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan:{en:"Pay 25% of prior-year tax each quarter (or your current-year estimate).", zh:"每季度缴纳上年税款的 25%（或按本年度估算）。"} };
-      }
-    },
-
-    de: {
-      flag: "🇩🇪", currency: "EUR",
-      name: { en: "Germany", zh: "德国" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net freelance income", zh:"自雇净收入"}, def:"40000" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"status", t:"select", l:{en:"Filing status", zh:"申报身份"},
-          opts:[{v:"single",l:{en:"Single",zh:"单身"}},{v:"mfj",l:{en:"Married / joint",zh:"已婚/联合"}}], def:"single" },
-        { k:"churchTax", t:"select", l:{en:"Church tax (Kirchensteuer)", zh:"教会税（Kirchensteuer）"},
-          opts:[{v:"none",l:{en:"None",zh:"无"}},{v:"8",l:{en:"8% (BY/BW)",zh:"8%（巴伐利亚/巴符）"}},{v:"9",l:{en:"9% (most states)",zh:"9%（多数州）"}}], def:"9" },
-        { k:"healthIns", t:"num", l:{en:"Health insurance premiums", zh:"医疗保险缴费"}, def:"0" },
-        { k:"pension", t:"num", l:{en:"Pension contributions (Altersvorsorge)", zh:"养老金缴款（Altersvorsorge）"}, def:"0" },
-        { k:"children", t:"num", l:{en:"Children (Kindergeld €3,000/yr)", zh:"子女（儿童金 €3,000/年）"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"Vorauszahlungen already paid", zh:"已缴预付款"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year tax (per last assessment)", zh:"上年度税款（按上次核定）"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"Payment 1",zh:"第一期"}, d:"10 Mar" }, { l:{en:"Payment 2",zh:"第二期"}, d:"10 Jun" },
-        { l:{en:"Payment 3",zh:"第三期"}, d:"10 Sep" }, { l:{en:"Payment 4",zh:"第四期"}, d:"10 Dec" }
-      ],
-      note: {
-        en: "Quarterly Vorauszahlungen are set by the Finanzamt, usually 4 equal instalments based on your last assessment. Health & pension premiums are deductible as Sonderausgaben (enter what you actually paid).",
-        zh: "季度预缴税（Vorauszahlungen）由税务局核定，通常按上次核定的税款分 4 期等额缴纳。医保与养老金缴款作为特别支出（Sonderausgaben）扣除，请填实际缴纳额。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var health=n(V.healthIns), pension=n(V.pension);
-        var children=n(V.children);
-        var status=V.status||"single";
-        var church=parseFloat(V.churchTax)||0;
-        var x=profit+other, grf=12096;
-        var taxable=Math.max(0,x-grf-health-pension);
-        var incTax=germanTax(taxable);
-        var solid=(x>(status==="mfj"?36260:18130))?incTax*0.055:0;
-        var churchTax=incTax*(church/100);
-        var total=Math.max(0, incTax+solid+churchTax-children*3000);
-        var target=prior>0?prior:total;
-        var remaining=Math.max(0,target-paid);
-        var breakdown=[
-          {l:{en:"Income tax (ESt)",zh:"所得税（ESt）"},a:incTax},
-          {l:{en:"Solidarity surcharge (5.5%)",zh:"团结附加税（5.5%）"},a:solid},
-          {l:{en:"Church tax ("+church+"%)",zh:"教会税（"+church+"%）"},a:churchTax},
-          {l:{en:"Deductions (health + pension)",zh:"扣除（医保+养老金）"},a:-(health+pension)},
-          {l:{en:"Kindergeld offset",zh:"儿童金抵减"},a:-children*3000}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan:{en:"Pay the prior year's tax in 4 equal instalments (or this year's estimate).", zh:"将上年税款分 4 期等额缴纳（或按本年度估算）。"} };
-      }
-    },
-
-    au: {
-      flag: "🇦🇺", currency: "AUD",
-      name: { en: "Australia", zh: "澳大利亚" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net business income (PSI)", zh:"自雇净收入（PSI）"}, def:"70000" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"super", t:"num", l:{en:"Personal super contributions (deductible)", zh:"个人养老金缴款（可扣除）"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"PAYG instalments already paid", zh:"已缴 PAYG 分期款"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year tax (for PAYG rate)", zh:"上年度税款（用于 PAYG 比率）"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"Instalment 1",zh:"第一期"}, d:"21 Oct" }, { l:{en:"Instalment 2",zh:"第二期"}, d:"21 Feb" },
-        { l:{en:"Instalment 3",zh:"第三期"}, d:"21 Apr" }, { l:{en:"Instalment 4",zh:"第四期"}, d:"21 Jul" }
-      ],
-      note: {
-        en: "The ATO sets your PAYG instalments from your prior-year tax; each instalment is roughly ¼ of last year's liability. The Low Income Tax Offset (LITO) is applied automatically. GST is not included.",
-        zh: "ATO 按上年度税款核定 PAYG 分期额，每期约为上年度税款的 1/4。自动应用低收入税收抵免（LITO）。不含 GST。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var superD=Math.min(n(V.super),30000);
-        var ti=Math.max(0,profit+other-18200-superD);
-        var incTax=progressive(ti, [[45000,.16],[135000,.30],[190000,.37],[Infinity,.45]]);
-        var medicare=0.02*(profit+other);
-        var lito=ti<=37500?700:(ti<=45000?700-(ti-37500)*0.05:(ti<=66667?325-(ti-45000)*0.015:0));
-        var total=Math.max(0,incTax+medicare-lito);
-        var target=prior>0?prior:total;
-        var remaining=Math.max(0,target-paid);
-        var breakdown=[
-          {l:{en:"Income tax",zh:"所得税"},a:incTax},
-          {l:{en:"Medicare levy (2%)",zh:"医保税（2%）"},a:medicare},
-          {l:{en:"Super deduction",zh:"养老金扣除"},a:-superD},
-          {l:{en:"Low Income Tax Offset",zh:"低收入税收抵免"},a:-lito}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan:{en:"Pay ¼ of prior-year tax each quarter (based on the ATO instalment rate).", zh:"每季度缴纳上年度税款的 1/4（按 ATO 分期比率）。"} };
-      }
-    },
-
-    jp: {
-      flag: "🇯🇵", currency: "JPY",
-      name: { en: "Japan", zh: "日本" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net freelance income", zh:"自雇净收入"}, def:"5000000" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"blueForm", t:"select", l:{en:"Blue-form deduction (青色申告控除)", zh:"青色申告控除"},
-          opts:[{v:"none",l:{en:"None / white form",zh:"无/白色申告"}},{v:"550000",l:{en:"¥550,000 (books)",zh:"¥550,000（记账）"}},{v:"650000",l:{en:"¥650,000 (e-tax)",zh:"¥650,000（电子申报）"}}], def:"550000" },
-        { k:"socialIns", t:"num", l:{en:"Social insurance premiums", zh:"社会保险费"}, def:"0" },
-        { k:"dependents", t:"num", l:{en:"Dependents (¥380,000 each)", zh:"扶养亲属（每人 ¥380,000）"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"予定納税 already paid", zh:"已缴予定纳税款"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year national income tax", zh:"上年度所得税（国税）"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"予定納税 ①",zh:"予定納税①"}, d:"31 Jul" },
-        { l:{en:"予定納税 ②",zh:"予定納税②"}, d:"30 Nov" },
-        { l:{en:"Final (確定申告)",zh:"確定申告 结清"}, d:"15 Mar" }
-      ],
-      note: {
-        en: "予定納税 prepayments are 2 instalments of ½ your prior-year national income tax (31 Jul & 30 Nov). Final balance is paid via 確定申告 by 15 Mar. Reconstruction surtax (2.1%) and resident tax (10%) are included.",
-        zh: "予定納税按上年度国税（所得税）的 1/2 分两期缴纳（7月31日、11月30日）。余额通过確定申告于次年3月15日前缴纳。含复兴特别所得税（2.1%）与住民税（10%）。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var social=n(V.socialIns), dependents=n(V.dependents);
-        var blue=parseInt(V.blueForm,10)||0;
-        var taxable=Math.max(0, profit+other-480000-blue-social-dependents*380000);
-        var national=progressive(taxable, [[1950000,.05],[3300000,.10],[6950000,.20],[9000000,.23],[18000000,.33],[40000000,.40],[Infinity,.45]]);
-        var recon=national*0.021;
-        var resident=0.10*taxable;
-        var total=national+recon+resident;
-        var poaEach=prior>0?prior*0.5:0;
-        var remaining=Math.max(0,total-paid);
-        var breakdown=[
-          {l:{en:"National income tax",zh:"所得税（国税）"},a:national},
-          {l:{en:"Reconstruction surtax (2.1%)",zh:"复兴特别所得税（2.1%）"},a:recon},
-          {l:{en:"Resident tax (10%)",zh:"住民税（10%）"},a:resident},
-          {l:{en:"Deductions (blue/social/dependents)",zh:"扣除（青色/社保/扶养）"},a:-(blue+social+dependents*380000)}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan: prior>0
-            ? {en:"Each 予定納税 is ½ of prior-year national tax ("+money("JPY",poaEach)+"); balance via 確定申告.", zh:"每期予定納税为上年度国税的 1/2（"+money("JPY",poaEach)+"）；余额通过確定申告结清。"}
-            : {en:"No prior-year figure — prepayments shown as 0; pay via 確定申告.", zh:"未提供上年度国税——预缴显示为 0；通过確定申告缴纳。"} };
-      }
-    },
-
-    nz: {
-      flag: "🇳🇿", currency: "NZD",
-      name: { en: "New Zealand", zh: "新西兰" },
-      fields: [
-        { k:"profit", t:"num", l:{en:"Net self-employment income", zh:"自雇净收入"}, def:"60000" },
-        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
-        { k:"donations", t:"num", l:{en:"Donations (33.33% credit)", zh:"捐赠（33.33% 抵免）"}, def:"0" },
-        { k:"paid", t:"num", l:{en:"Provisional tax already paid", zh:"已缴预估税"}, def:"0" },
-        { k:"prior", t:"num", l:{en:"Prior year residual income tax", zh:"上年度剩余所得税"}, def:"0" }
-      ],
-      schedule: [
-        { l:{en:"Instalment 1",zh:"第一期"}, d:"28 Aug" },
-        { l:{en:"Instalment 2",zh:"第二期"}, d:"15 Jan" },
-        { l:{en:"Instalment 3",zh:"第三期"}, d:"7 May" }
-      ],
-      note: {
-        en: "Provisional tax is 3 instalments of ⅓ of your prior-year residual income tax (standard uplift 5%). ACC earner levy (1.43%, capped) and the Independent Earner Tax Credit are included.",
-        zh: "预估税分 3 期，每期为上年度剩余所得税的 1/3（标准上浮 5%）。含 ACC 劳动者税（1.43%，有上限）与独立劳动者税收抵免（IETC）。"
-      },
-      calc: function(){
-        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
-        var donations=n(V.donations);
-        var income=profit+other;
-        var incTax=progressive(income, [[14000,.105],[48000,.175],[70000,.30],[180000,.33],[Infinity,.39]]);
-        var acc=0.0143*Math.min(income,139384);
-        var ietc=income<24000?0:(income<=48000?520:Math.max(0,520-(income-48000)*0.013));
-        var donCredit=0.3333*Math.min(donations,73000);
-        var total=Math.max(0, incTax+acc-ietc-donCredit);
-        var target=prior>0?prior*1.05:total;
-        var remaining=Math.max(0,target-paid);
-        var breakdown=[
-          {l:{en:"Income tax",zh:"所得税"},a:incTax},
-          {l:{en:"ACC earner levy (1.43%)",zh:"ACC 劳动者税（1.43%）"},a:acc},
-          {l:{en:"Independent Earner Tax Credit",zh:"独立劳动者税收抵免"},a:-ietc},
-          {l:{en:"Donation credit",zh:"捐赠抵免"},a:-donCredit}
-        ];
-        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
-          plan:{en:"Pay ⅓ of prior-year tax (×1.05 uplift) each instalment.", zh:"每期缴纳上年度税款的 1/3（×1.05 上浮）。"} };
-      }
-    }
-  };
-
-  function n(v){ var x=parseFloat(v); return isNaN(x)||x<0 ? 0 : x; }
-
-  function germanTax(x){
-    if (x<=12096) return 0;
-    if (x<=17443) return (x-12096)*0.14;
-    if (x<=68480) return 748.6+(x-17443)*0.24;
-    if (x<=277825) return 12997.5+(x-68480)*0.42;
-    return 100922.4+(x-277825)*0.45;
-  }
-
-  function $(id){ return document.getElementById(id); }
-  function l(obj){ return (obj && obj[LANG]) || (obj && obj.en) || ""; }
-
-  function renderCountrySelect(){
-    var html="";
-    for (var key in COUNTRIES){
-      var c=COUNTRIES[key];
-      html+='<option value="'+key+'"'+(key===COUNTRY?' selected':'')+'>'+c.flag+' '+l(c.name)+'</option>';
-    }
-    $("country").innerHTML=html;
-  }
-
-  function resetValues(){
-    V={};
-    var c=COUNTRIES[COUNTRY];
-    c.fields.forEach(function(f){ V[f.k]=f.def; });
-    if (c.advanced) c.advanced.forEach(function(f){ V[f.k]=f.def; });
-    V.period="1";
-  }
-
-  function fieldHTML(f){
-    var visible = !f.show || V[f.show.key]===f.show.val;
-    if (!visible) return "";
-    if (f.t==="select"){
-      var o="";
-      f.opts.forEach(function(op){ o+='<option value="'+op.v+'"'+(V[f.k]===op.v?' selected':'')+'>'+l(op.l)+'</option>'; });
-      return '<div class="field"><label>'+l(f.l)+'</label><select data-k="'+f.k+'">'+o+'</select></div>';
-    }
-    if (f.t==="radio"){
-      var r="";
-      f.opts.forEach(function(op){
-        r+='<label><input type="radio" name="'+f.k+'" value="'+op.v+'"'+(V[f.k]===op.v?' checked':'')+'><span>'+l(op.l)+'</span></label>';
-      });
-      return '<div class="field" style="grid-column:1/-1"><label>'+l(f.l)+'</label><div class="radio-group">'+r+'</div></div>';
-    }
-    return '<div class="field"><label>'+l(f.l)+'</label><input type="number" class="range-num" data-k="'+f.k+'" min="0" step="1" value="'+V[f.k]+'"></div>';
-  }
-
-  function renderForm(){
-    var c=COUNTRIES[COUNTRY];
-    var html=c.fields.map(fieldHTML).join("");
-    $("inputs").innerHTML=html;
-
-    var adv=c.advanced, wrap=$("settingsWrap"), ahtml="", hint="";
-    if (adv && adv.length){
-      ahtml=adv.map(fieldHTML).join("");
-      hint=l(c.advancedHint||{en:"",zh:""});
-      wrap.style.display="block";
-    } else { wrap.style.display="none"; }
-    $("advanced").innerHTML=ahtml;
-    $("settingsHint").textContent=hint;
-  }
-
-  function compute(){
-    var c=COUNTRIES[COUNTRY];
-    var r=c.calc();
-
-    var moneyFmt=function(v){ return money(c.currency, v); };
-    $("totalTax").textContent=moneyFmt(r.total);
-    $("totalTax2").textContent=moneyFmt(r.total);
-    $("remaining").textContent=moneyFmt(r.remaining);
-
-    // per instalment
-    var period=parseInt(V.period,10)||1;
-    var totalRows=c.schedule.length;
-    var upcoming=totalRows-(period-1);
-    var perInst=upcoming>0?Math.max(0,r.remaining)/upcoming:0;
-    $("perInst").textContent=moneyFmt(perInst);
-    $("perInstChip").innerHTML=l({en:"per instalment",zh:"每期应缴"})+"<br><b>"+moneyFmt(perInst)+"</b>";
-
-    // breakdown
-    var bhtml="";
-    r.breakdown.forEach(function(b){
-      bhtml+='<div class="brow"><span>'+l(b.l)+'</span><span class="amt">'+moneyFmt(b.a)+'</span></div>';
-    });
-    bhtml+='<div class="brow total"><span>'+l({en:"Total",zh:"合计"})+'</span><span class="amt">'+moneyFmt(r.total)+'</span></div>';
-    $("breakdown").innerHTML=bhtml;
-    $("calcNote").textContent=l(r.note);
-
-    // schedule
-    var qhtml="";
-    for (var i=0;i<c.schedule.length;i++){
-      var row=c.schedule[i];
-      var done=i<(period-1);
-      var amt=done?0:perInst;
-      var pct=perInst>0?100:0;
-      if (amt<=0 && !done) pct=0;
-      var label=l(row.l)+' <small>'+row.d+'</small>';
-      qhtml+='<div class="q'+(done?' done':'')+'">'
-        +'<div class="qname">'+label+'</div>'
-        +'<div class="bar-bg"><div class="bar-fill" style="width:'+pct+'%"></div></div>'
-        +'<div class="qamt">'+(done?'—':moneyFmt(amt))+'</div></div>';
-    }
-    $("quarters").innerHTML=qhtml;
-    $("planNote").textContent=l(r.plan);
-  }
-
-  function applyI18n(){
-    document.documentElement.lang=LANG;
-    var ch=CHROME[LANG];
-    document.querySelectorAll("[data-i18n]").forEach(function(el){
-      el.textContent=ch[el.getAttribute("data-i18n")]||el.getAttribute("data-i18n");
-    });
-    $("settingsTitle").textContent=ch.settings;
-    $("langToggle").textContent=LANG==="en"?"中文":"English";
-    renderCountrySelect();
-    renderForm();
-    compute();
-  }
-
-  // Events (delegated so dynamically rendered inputs work)
-  $("inputs").addEventListener("input", function(e){
-    var el=e.target, k=el.getAttribute("data-k");
-    if (k){ V[k]=el.value; compute(); }
-  });
-  $("inputs").addEventListener("change", function(e){
-    var el=e.target, k=el.getAttribute("data-k");
-    if (k){
-      V[k]=el.value;
-      renderForm();
-      compute();
-    }
-  });
-  $("advanced").addEventListener("input", function(e){
-    var el=e.target, k=el.getAttribute("data-k");
-    if (k){ V[k]=el.value; compute(); }
-  });
-
-  $("country").addEventListener("change", function(){
-    COUNTRY=this.value;
-    resetValues();
-    applyI18n();
-  });
-
-  $("langToggle").addEventListener("click", function(){
-    LANG=LANG==="en"?"zh":"en";
-    applyI18n();
-  });
-
-  resetValues();
-  applyI18n();
-})();
-</script>
-
-<section class="hub-article" aria-label="Guide">
-<div class="art-en">
-<h2>Freelancer Tax Estimator — Complete Guide</h2>
-<p>Freelancing often means you are your own payroll department. Nobody withholds tax for you, so you must estimate what you owe, set money aside and pay it on the right dates. This estimator models income tax, self-employment or social contributions and instalment schedules for several countries, so you can see your likely annual liability and how much to keep in reserve.</p>
-<h3>What this calculator does</h3>
-<p>Enter your net self-employment profit, any other income and the amount you have already paid. The tool then applies the relevant progressive income-tax brackets, adds self-employment or social-security contributions, subtracts the deduction for employer-equivalent contributions where the rules allow, and reports a total liability plus a quarterly payment plan.</p>
-<ul>
-<li>Progressive income tax on taxable profit.</li>
-<li>Self-employment tax or equivalent social contributions.</li>
-<li>Instalment (advance-payment) schedule for the year.</li>
-<li>Safe-harbour tests that help you avoid underpayment penalties.</li>
-</ul>
-<h3>The formulas behind the estimate</h3>
-<p>The core is a progressive tax function applied to taxable income:</p>
-<div class="formula">tax = Σ ( min(income, bracketCap) − prevCap ) × bracketRate</div>
-<p>For the United States, self-employment tax is charged on 92.35% of net profit, then split into Social Security and Medicare:</p>
-<div class="formula">seEarnings = profit × 0.9235
-selfEmploymentTax = min(seEarnings, wageBase) × 12.4% + seEarnings × 2.9%</div>
-<p>Half of that self-employment tax is deductible, and the remaining taxable income is reduced by the standard or itemized deduction before the brackets are applied.</p>
-<h3>A worked example (US, single filer)</h3>
-<p>Suppose net self-employment profit is $60,000 with the 2025 defaults. Self-employment earnings are 60,000 × 0.9235 = $55,410, giving roughly $6,871 of Social Security and $1,607 of Medicare, or about $8,478. Half of that ($4,239) is deductible; after the $15,000 standard deduction, taxable income is $40,761, producing about $4,653 of federal income tax. Combined liability is therefore about $13,131, and the safe-harbour target is 90% of it.</p>
-<table>
-<tr><th>Item</th><th>Amount</th></tr>
-<tr><td>Net profit</td><td>$60,000</td></tr>
-<tr><td>Self-employment tax</td><td>≈ $8,478</td></tr>
-<tr><td>Federal income tax</td><td>≈ $4,653</td></tr>
-<tr><td>Estimated total</td><td>≈ $13,131</td></tr>
-</table>
-<h3>Tips, mistakes and edge cases</h3>
-<p>The most common error is spending the whole profit and then struggling when the quarterly deadline arrives. Reserve 25–30% of every payment and review the estimate whenever income changes. Remember that advance-payment rules differ between countries: the UK uses 50% Payments on Account, Canada exempts instalments below C$3,000, and pension or retirement contributions may reduce the taxable base. Treat the output as a planning figure, not a filed return.</p>
-</div>
-<div class="art-zh" hidden>
-<h2>自由职业者预估税计算器完整使用指南</h2>
-<p>自由职业意味着自己就是自己的"发薪部门"：没有人替你代扣税款，你必须自己估算全年应缴税额、预留资金并在正确的日期缴款。本工具为多个国家建模，涵盖累进所得税、自雇税或社保缴款以及分期预缴计划，帮助你了解全年大致税负以及需要预留多少现金。</p>
-<h3>这个计算器能做什么</h3>
-<p>输入自雇净收入（利润）、其他收入以及已经缴纳的金额，工具会套用相应的累进所得税率表，加上自雇税或社会保障缴款，在规则允许时扣除雇主对等缴款部分，并给出总税负与季度缴款计划。</p>
-<ul>
-<li>对可税利润征收的累进所得税。</li>
-<li>自雇税或等价的社保缴款。</li>
-<li>全年分期预缴时间表。</li>
-<li>帮助避免少缴罚款的安全港测试。</li>
-</ul>
-<h3>估算背后的公式</h3>
-<p>核心是把累进税率应用到可税收入上：</p>
-<div class="formula">税额 = Σ ( min(收入, 该档上限) − 上一档上限 ) × 该档税率</div>
-<p>以美国为例，自雇税按净利润的 92.35% 计征，再拆分为社会保障税与医疗保险税：</p>
-<div class="formula">自雇计税基数 = 利润 × 0.9235
-自雇税 = min(基数, 社保工资上限) × 12.4% + 基数 × 2.9%</div>
-<p>其中自雇税的一半可以扣除，剩余可税收入再减去标准扣除或分项扣除，然后才套用税率档次。</p>
-<h3>一个具体算例（美国，单身申报）</h3>
-<p>假设自雇净利润为 60,000 美元，使用 2025 默认参数。自雇计税基数 = 60,000 × 0.9235 = 55,410 美元，社会保障税约 6,871 美元，医疗保险税约 1,607 美元，合计约 8,478 美元。其一半（约 4,239 美元）可扣除；再减去 15,000 美元标准扣除后，可税收入为 40,761 美元，对应联邦所得税约 4,653 美元。全年合计税负约 13,131 美元，安全港目标为其中的 90%。</p>
-<table>
-<tr><th>项目</th><th>金额</th></tr>
-<tr><td>净利润</td><td>$60,000</td></tr>
-<tr><td>自雇税</td><td>≈ $8,478</td></tr>
-<tr><td>联邦所得税</td><td>≈ $4,653</td></tr>
-<tr><td>预估总额</td><td>≈ $13,131</td></tr>
-</table>
-<h3>提示、常见错误与边界情况</h3>
-<p>最常见的错误是把手里的利润全部花掉，等到季度截止日才发现缴不出税。建议每笔收入预留 25%–30%，并在收入变化时重新估算。要注意各国的预缴规则差异很大：英国采用 50% 的账户预付款，加拿大净欠税低于 3,000 加元可免分期，养老金或退休账户缴款可能降低计税基数。请把结果当作规划参考，而不是最终申报表。</p>
-</div>
-</section>
-<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
-  <h2>Frequently Asked Questions</h2>
-  <details><summary>Do freelancers have to pay quarterly estimated taxes?</summary><p>In most countries with self-employment taxes, yes. The US (1040-ES), UK (Payments on Account), Canada, Australia, Japan and New Zealand all use instalment payment systems.</p></details>
-      <details><summary>How much should I set aside for taxes?</summary><p>A common rule of thumb is 25–30% of net income, but it varies by country and tax bracket. This tool estimates your specific liability.</p></details>
-      <details><summary>What if I underpay my estimated taxes?</summary><p>Underpayment can trigger interest and penalties, though most countries provide a safe harbor (such as 90% of the current year or 100% of the prior year) that avoids them.</p></details>
-</section>
-<section class="related" aria-label="More calculators">
-  <div class="related-title">More calculators</div>
-  <div class="related-list">
-      <a href="../credit-card-payoff-calculator/">💳 Credit Card Payoff</a>
-      <a href="../weight-loss-calculator/">🔥 Weight Loss Calorie</a>
-      <a href="../profit-calculator/">📈 Profit</a>
-      <a href="../overtime-pay-calculator/">⏰ Overtime Pay</a>
-      <a href="../tip-and-split-calculator/">🧾 Tip &amp; Bill Split</a>
-      <a href="../mortgage-calculator/">🏠 Mortgage</a>
-      <a href="../car-loan-calculator/">🚗 Car Loan &amp; Depreciation</a>
-      <a href="../hourly-to-salary-calculator/">💰 Hourly to Salary</a>
-      <a href="../percentage-calculator/">➗ Percentage</a>
-      <a href="../discount-calculator/">🏷️ Discount</a>
-      <a href="../compound-interest-calculator/">💹 Compound Interest</a>
-      <a href="../loan-calculator/">🏦 Loan / EMI</a>
-      <a href="../bmi-calculator/">⚖️ BMI</a>
-      <a href="../bmr-calculator/">🍎 BMR &amp; TDEE</a>
-      <a href="../age-calculator/">🎂 Age</a>
-      <a href="../date-difference-calculator/">📅 Date Difference</a>
-      <a href="../unit-converter/">📐 Unit Converter</a>
-      <a href="../life-insurance-calculator/">🛡️ Life Insurance</a>
-      <a href="../mortgage-refinance-calculator/">🔄 Mortgage Refinance</a>
-      <a href="../retirement-calculator/">🏖️ Retirement</a>
-      <a href="../savings-goal-calculator/">🎯 Savings Goal</a>
-  </div>
-</section>
-<script>
-(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
-</script>
-<!-- Google Analytics (GA4): replace G-XXXXXXXXXX with your Measurement ID, or delete this block -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
-</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelancer Tax Estimator - Free Online Calculator</title>
+<meta name="description" content="Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.toolifyhub.site/estimated-tax-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="Freelancer Tax Estimator - Free Online Calculator">
+<meta property="og:description" content="Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.">
+<meta property="og:url" content="https://www.toolifyhub.site/estimated-tax-calculator/">
+<meta property="og:image" content="https://www.toolifyhub.site/assets/og/estimated-tax-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Freelancer Tax Estimator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.toolifyhub.site/assets/og/estimated-tax-calculator.png">
+<meta name="twitter:image:alt" content="Freelancer Tax Estimator - Free Online Calculator | Smart Tool Hub">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Freelancer Tax Estimator","description":"Free freelancer tax estimator: estimate quarterly estimated taxes for freelancers and self-employed workers in the US, UK, Canada, Germany, Australia, Japan and New Zealand.","url":"https://www.toolifyhub.site/estimated-tax-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5f6fb;
+    --card: #ffffff;
+    --ink: #1e2a44;
+    --muted: #5b6b80;
+    --line: #e5e9f2;
+    --brand: #4f46e5;
+    --brand-2: #7c3aed;
+    --brand-soft: #eef0ff;
+    --good-soft: #ecfdf5;
+    --warn-soft: #fffbeb;
+    --warn-border: #fde68a;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(30,42,68,.05), 0 12px 32px -12px rgba(30,42,68,.14);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background:
+      radial-gradient(900px 400px at 85% -10%, rgba(124,58,237,.10), transparent 60%),
+      radial-gradient(700px 380px at -5% 8%, rgba(79,70,229,.10), transparent 55%),
+      var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
+
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 14px; flex: 0 0 auto;
+    background: linear-gradient(135deg, var(--brand), var(--brand-2));
+    display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 20px;
+    box-shadow: 0 8px 20px -6px rgba(79,70,229,.5);
+  }
+  h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+  .sub { margin: 3px 0 0; color: var(--muted); font-size: 13.5px; }
+  .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .country-select, .lang-toggle {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer;
+    box-shadow: var(--shadow); transition: .18s; font-family: inherit;
+  }
+  .country-select:hover, .lang-toggle:hover { border-color: var(--brand); color: var(--brand); }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow); padding: 22px;
+  }
+  .card h2 { margin: 0 0 16px; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 9px; }
+  .card h2 .n {
+    width: 24px; height: 24px; border-radius: 8px; background: var(--brand-soft); color: var(--brand);
+    display: grid; place-items: center; font-size: 12.5px; font-weight: 700;
+  }
+
+  .inputs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+  @media (max-width: 640px) { .inputs-grid { grid-template-columns: 1fr; } }
+
+  .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #334155; }
+  .field .hint { font-weight: 400; color: var(--muted); font-size: 12px; }
+  .field input[type="number"], .field select {
+    width: 100%; padding: 10px 12px; font-size: 14.5px; font-weight: 500;
+    border: 1.5px solid var(--line); border-radius: 11px; background: #f7f8fc; color: var(--ink);
+    outline: none; transition: .15s; font-family: inherit;
+  }
+  .field input:focus, .field select:focus { border-color: var(--brand); background: #fff; box-shadow: 0 0 0 3px rgba(79,70,229,.12); }
+
+  .radio-group { display: flex; gap: 8px; flex-wrap: wrap; }
+  .radio-group label {
+    flex: 1; min-width: 110px; padding: 9px 10px; border: 1.5px solid var(--line); border-radius: 11px;
+    font-size: 13px; font-weight: 600; cursor: pointer; text-align: center; transition: .15s; background: #f7f8fc;
+  }
+  .radio-group input { display: none; }
+  .radio-group label:has(input:checked) { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
+
+  .divider { height: 1px; background: var(--line); margin: 16px 0; }
+
+  .result-hero {
+    background: linear-gradient(135deg, var(--brand), var(--brand-2));
+    color: #fff; border-radius: var(--radius); padding: 26px 26px 22px; box-shadow: 0 18px 40px -14px rgba(79,70,229,.55);
+    display: flex; flex-direction: column; gap: 18px; margin-top: 20px;
+  }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+  .hero-label { font-size: 13px; font-weight: 600; opacity: .85; }
+  .hero-num { font-size: 44px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+  .chip { background: rgba(255,255,255,.18); padding: 8px 14px; border-radius: 12px; font-size: 13px; font-weight: 600; }
+  .chip b { font-size: 18px; display: block; margin-top: 2px; }
+
+  .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+  @media (max-width: 640px) { .stat-row { grid-template-columns: 1fr; } }
+  .stat { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: var(--radius); padding: 16px; box-shadow: none; }
+  .stat .lbl { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,.75); }
+  .stat .val { font-size: 21px; font-weight: 800; margin-top: 4px; letter-spacing: -.02em; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+  @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+
+  .brow { display: flex; justify-content: space-between; font-size: 13.5px; padding: 5px 0; }
+  .brow.total { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 10px; font-weight: 700; }
+  .brow .amt { font-weight: 600; }
+
+  .q { display: grid; grid-template-columns: 90px 1fr 100px; align-items: center; gap: 12px; margin-bottom: 11px; }
+  .q .qname { font-size: 13px; font-weight: 700; color: #334155; line-height: 1.25; }
+  .q .qname small { display: block; font-weight: 500; color: var(--muted); }
+  .bar-bg { height: 20px; background: #eef1f8; border-radius: 8px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 8px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); transition: width .5s ease; }
+  .q .qamt { font-size: 13px; font-weight: 700; text-align: right; }
+  .q.done .qname, .q.done .qamt { color: var(--muted); font-weight: 600; }
+  .q.done .bar-fill { background: #cbd5e1; }
+
+  .note { margin-top: 16px; padding: 12px 14px; border-radius: 12px; font-size: 12.5px; line-height: 1.55; background: var(--warn-soft); color: #92400e; border: 1px solid var(--warn-border); }
+  .note.ok { background: var(--good-soft); color: #065f46; border-color: #a7f3d0; }
+
+  details.settings { margin-top: 20px; }
+  details.settings summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--muted); padding: 8px 2px; display: inline-flex; align-items: center; gap: 6px; }
+  details.settings summary:hover { color: var(--brand); }
+  details.settings .card { margin-top: 12px; }
+
+  .fineprint { margin-top: 26px; text-align: center; color: var(--muted); font-size: 12px; line-height: 1.6; }
+  input.range-num::-webkit-outer-spin-button, input.range-num::-webkit-inner-spin-button { -webkit-appearance: none; }
+  input.range-num { -moz-appearance: textfield; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do freelancers have to pay quarterly estimated taxes?","acceptedAnswer":{"@type":"Answer","text":"In most countries with self-employment taxes, yes. The US (1040-ES), UK (Payments on Account), Canada, Australia, Japan and New Zealand all use instalment payment systems."}},{"@type":"Question","name":"How much should I set aside for taxes?","acceptedAnswer":{"@type":"Answer","text":"A common rule of thumb is 25–30% of net income, but it varies by country and tax bracket. This tool estimates your specific liability."}},{"@type":"Question","name":"What if I underpay my estimated taxes?","acceptedAnswer":{"@type":"Answer","text":"Underpayment can trigger interest and penalties, though most countries provide a safe harbor (such as 90% of the current year or 100% of the prior year) that avoids them."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.toolifyhub.site/"},{"@type":"ListItem","position":2,"name":"Freelancer Tax Estimator","item":"https://www.toolifyhub.site/estimated-tax-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
+<link rel="stylesheet" href="../assets/css/base.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<div class="wrap" id="main">
+
+  <header>
+    <div class="brand">
+      <div class="logo">$</div>
+      <div>
+        <h1 data-i18n="title">Freelancer Tax Estimator</h1>
+        <p class="sub" data-i18n="subtitle">Estimate income-based taxes & payment instalments for freelancers worldwide</p>
+      </div>
+    </div>
+    <div class="controls">
+      <select class="country-select" id="country"></select>
+      <button class="lang-toggle" id="langToggle">中文</button>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2><span class="n">1</span><span data-i18n="yourFigures">Your figures</span></h2>
+    <div class="inputs-grid" id="inputs"></div>
+  </div>
+
+  <div class="result-hero">
+    <div class="hero-top">
+      <div>
+        <div class="hero-label" data-i18n="totalTax">Estimated total tax for the year</div>
+        <div class="hero-num" id="totalTax">—</div>
+      </div>
+      <div class="chip" id="perInstChip"></div>
+    </div>
+    <div class="stat-row">
+      <div class="stat">
+        <div class="lbl" data-i18n="taxLiability">Total tax liability</div>
+        <div class="val" id="totalTax2">—</div>
+      </div>
+      <div class="stat">
+        <div class="lbl" data-i18n="stillToPay">Still to pay</div>
+        <div class="val" id="remaining">—</div>
+      </div>
+      <div class="stat">
+        <div class="lbl" data-i18n="perInst">Per instalment</div>
+        <div class="val" id="perInst">—</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2><span class="n">2</span><span data-i18n="breakdown">Tax breakdown</span></h2>
+      <div id="breakdown"></div>
+      <div class="note" id="calcNote"></div>
+    </div>
+    <div class="card">
+      <h2><span class="n">3</span><span data-i18n="schedule">Payment schedule</span></h2>
+      <div id="quarters"></div>
+      <div class="note ok" id="planNote"></div>
+    </div>
+  </div>
+
+  <details class="settings" id="settingsWrap" style="display:none">
+    <summary id="settingsTitle"><i class="ic i-gear" aria-hidden="true"></i> Advanced: IRS rates & limits</summary>
+    <div class="card">
+      <div class="inputs-grid" id="advanced"></div>
+      <div class="hint" id="settingsHint" style="color:var(--muted);font-size:12.5px;margin-top:10px"></div>
+    </div>
+  </details>
+
+  <footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+
+      <a href="../methodology/">Methodology</a>
+      <a href="#" role="button" data-cookie-prefs>Cookie settings</a></nav>
+<p class="fineprint" id="t-footer" data-i18n="disclaimer">For estimation only. Not tax, legal, or financial advice. Rates and rules change — consult a tax professional.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var LANG = "en";
+  var COUNTRY = "us";
+  var V = {};
+
+  var CHROME = {
+    en: {
+      title: "Freelancer Tax Estimator",
+      subtitle: "Estimate income-based taxes & payment instalments for freelancers worldwide",
+      yourFigures: "Your figures", totalTax: "Estimated total tax for the year",
+      taxLiability: "Total tax liability", stillToPay: "Still to pay", perInst: "Per instalment",
+      breakdown: "Tax breakdown", schedule: "Payment schedule",
+      settings: "<i class=\"ic i-gear\" aria-hidden=\"true\"></i> Advanced: IRS rates & limits",
+      disclaimer: "For estimation only. Not tax, legal, or financial advice. Rates and rules change — consult a tax professional."
+    },
+    zh: {
+      title: "自由职业者预估税计算器",
+      subtitle: "估算全球自由职业者的税负与分期缴款",
+      yourFigures: "你的数据", totalTax: "全年预估总税额",
+      taxLiability: "总税负", stillToPay: "还需缴纳", perInst: "每期应缴",
+      breakdown: "税款明细", schedule: "付款计划",
+      settings: "<i class=\"ic i-gear\" aria-hidden=\"true\"></i> 高级：IRS 税率与限额",
+      disclaimer: "仅供参考，不构成税务、法律或财务建议。税率与规则会变化——请咨询税务专业人士。"
+    }
+  };
+
+  function progressive(taxable, brackets){
+    var prev = 0, tax = 0;
+    for (var i = 0; i < brackets.length; i++){
+      var cap = brackets[i][0], rate = brackets[i][1];
+      if (taxable > prev) tax += (Math.min(taxable, cap) - prev) * rate;
+      if (taxable <= cap) break;
+      prev = cap;
+    }
+    return tax;
+  }
+
+  var CURR = { USD:"$", GBP:"£", CAD:"C$", AUD:"A$", NZD:"NZ$", EUR:"€", JPY:"¥" };
+  function money(code, v){
+    var sym = CURR[code] || "$";
+    return sym + Math.round(v || 0).toLocaleString("en-US", {maximumFractionDigits:0});
+  }
+
+  var COUNTRIES = {
+    us: {
+      flag: "US", currency: "USD",
+      name: { en: "United States", zh: "美国" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net self-employment income (profit)", zh:"自雇净收入（利润）"}, def:"60000" },
+        { k:"w2", t:"num", l:{en:"W-2 wages", zh:"W-2 工资"}, def:"0" },
+        { k:"w2withheld", t:"num", l:{en:"Tax withheld on W-2", zh:"W-2 已预扣税"}, def:"0" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"status", t:"select", l:{en:"Filing status", zh:"申报身份"},
+          opts:[{v:"single",l:{en:"Single",zh:"单身"}},{v:"mfj",l:{en:"Married jointly",zh:"已婚联合"}},{v:"hoh",l:{en:"Head of household",zh:"户主"}}], def:"single" },
+        { k:"ded", t:"radio", l:{en:"Deduction", zh:"扣除"},
+          opts:[{v:"std",l:{en:"Standard",zh:"标准"}},{v:"item",l:{en:"Itemized",zh:"分项"}}], def:"std" },
+        { k:"itemized", t:"num", l:{en:"Itemized deductions", zh:"分项扣除金额"}, def:"12000", show:{key:"ded",val:"item"} },
+        { k:"children", t:"num", l:{en:"Qualifying children (CTC $2,000)", zh:"合格子女（CTC $2,000）"}, def:"0" },
+        { k:"credits", t:"num", l:{en:"Other tax credits", zh:"其他税收抵免"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"Already paid this year", zh:"今年已缴预估税"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year total tax (safe harbor)", zh:"上年度总税额（安全港）"}, def:"0" }
+      ],
+      advanced: [
+        { k:"ssCap", t:"num", l:{en:"Social Security wage base", zh:"社保工资基数上限"}, def:"176100" },
+        { k:"medThreshold", t:"num", l:{en:"Additional Medicare threshold (single/HOH)", zh:"附加医疗税起征点（单身/户主）"}, def:"200000" },
+        { k:"stdSingle", t:"num", l:{en:"Standard deduction — Single", zh:"标准扣除 — 单身"}, def:"15000" },
+        { k:"stdMfj", t:"num", l:{en:"Standard deduction — MFJ", zh:"标准扣除 — 联合"}, def:"30000" },
+        { k:"stdHoh", t:"num", l:{en:"Standard deduction — HOH", zh:"标准扣除 — 户主"}, def:"22500" }
+      ],
+      advancedHint: { en:"2025 U.S. federal defaults. Adjust for your tax year.", zh:"2025 年美国联邦默认值，可按你的纳税年度调整。" },
+      schedule: [
+        { l:{en:"Q1",zh:"一季度"}, d:"Apr 15" }, { l:{en:"Q2",zh:"二季度"}, d:"Jun 15" },
+        { l:{en:"Q3",zh:"三季度"}, d:"Sep 15" }, { l:{en:"Q4",zh:"四季度"}, d:"Jan 15" }
+      ],
+      note: {
+        en: "To avoid the underpayment penalty, pay the lesser of 90% of this year's tax or 100% (110% if AGI > $150,000) of last year's tax.",
+        zh: "为避免少缴罚款，缴纳今年税款的 90% 与上年税款的 100%（若 AGI > $150,000 则为 110%）中的较小值。"
+      },
+      calc: function(){
+        var profit=n(V.profit), w2=n(V.w2), withheld=n(V.w2withheld), other=n(V.other);
+        var status=V.status||"single";
+        var itemized=(V.ded==="item"); var itemAmt=n(V.itemized);
+        var children=n(V.children); var credits=n(V.credits); var paid=n(V.paid); var prior=n(V.prior);
+        var ssCap=n(V.ssCap)||176100, medThr=n(V.medThreshold)||200000;
+        var std={single:n(V.stdSingle)||15000, mfj:n(V.stdMfj)||30000, hoh:n(V.stdHoh)||22500};
+        if (status==="mfj") medThr=250000; else if (status==="hoh") medThr=200000;
+
+        var gross=profit+w2+other;
+        var seE=profit*0.9235;
+        var ss=Math.min(seE,ssCap)*0.124;
+        var med=seE*0.029;
+        var addMed=Math.max(0,seE-medThr)*0.009;
+        var seTax=ss+med+addMed;
+        var half=seTax/2;
+        var ded=itemized?itemAmt:std[status];
+        var taxable=Math.max(0,gross-half-ded);
+        var BR={single:[[11925,.10],[48475,.12],[103350,.22],[197300,.24],[250525,.32],[626350,.35],[Infinity,.37]],
+                mfj:[[23850,.10],[96950,.12],[206700,.22],[394600,.24],[501050,.32],[751600,.35],[Infinity,.37]],
+                hoh:[[17000,.10],[64850,.12],[103350,.22],[197300,.24],[250525,.32],[626350,.35],[Infinity,.37]]};
+        var incTax=progressive(taxable,BR[status]);
+        var creditsApplied=children*2000+credits;
+        var incFinal=Math.max(0,incTax-creditsApplied);
+        var total=seTax+incFinal;
+        var ninety=total*0.9;
+        var agi=gross-half;
+        var mult=agi>150000?1.1:1.0;
+        var safe=prior*mult;
+        var target=Math.min(ninety, safe>0?safe:Infinity);
+        var remaining=Math.max(0, target-(paid+withheld));
+        var breakdown=[
+          {l:{en:"Social Security (12.4%)",zh:"社会保障税（12.4%）"},a:ss},
+          {l:{en:"Medicare (2.9%)",zh:"医疗保险税（2.9%）"},a:med},
+          {l:{en:"Additional Medicare (0.9%)",zh:"附加医疗保险税（0.9%）"},a:addMed},
+          {l:{en:"Income tax after credits",zh:"扣除抵免后的所得税"},a:incFinal},
+          {l:{en:"Credits applied",zh:"已用抵免额"},a:-creditsApplied}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan:{en:"Split the amount evenly across the quarters still left this year.", zh:"将剩余应缴额平均分配到今年剩余的季度。"} };
+      }
+    },
+
+    uk: {
+      flag: "UK", currency: "GBP",
+      name: { en: "United Kingdom", zh: "英国" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net self-employment profit", zh:"自雇净利润"}, def:"40000" },
+        { k:"other", t:"num", l:{en:"Other income (savings, property...)", zh:"其他收入（利息、房租等）"}, def:"0" },
+        { k:"pension", t:"num", l:{en:"Pension contributions", zh:"养老金缴款"}, def:"0" },
+        { k:"giftAid", t:"num", l:{en:"Gift Aid charitable donations", zh:"Gift Aid 慈善捐赠"}, def:"0" },
+        { k:"tradingAllow", t:"select", l:{en:"Trading allowance (£1,000)", zh:"贸易津贴（£1,000）"},
+          opts:[{v:"no",l:{en:"Not using",zh:"不使用"}},{v:"yes",l:{en:"Use it",zh:"使用"}}], def:"no" },
+        { k:"paid", t:"num", l:{en:"Payments on account already made", zh:"已缴账户预付款"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Previous year tax bill (income tax + Class 4)", zh:"上年度税款（所得税 + 第4类NIC）"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"POA 1",zh:"账户预缴①"}, d:"31 Jan" },
+        { l:{en:"POA 2",zh:"账户预缴②"}, d:"31 Jul" },
+        { l:{en:"Balancing",zh:"结清差额"}, d:"31 Jan next yr" }
+      ],
+      note: {
+        en: "If your liability exceeds £1,000, HMRC requires two Payments on Account of 50% of last year's liability each (31 Jan & 31 Jul), then any balance on 31 Jan. Pension contributions get 20% relief at source.",
+        zh: "若年度税款超过 £1,000，HMRC 要求分两期预缴上年税款的 50%（1月31日与7月31日），余额于次年1月31日结清。养老金缴款享 20% 源头减免。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var pension=n(V.pension), giftAid=n(V.giftAid);
+        var trade=(V.tradingAllow==="yes")?1000:0;
+        var profit2=Math.max(0,profit-trade);
+        var net=Math.max(0, profit2+other-pension-giftAid);
+        var allow=12570;
+        var incTax=progressive(net, [[allow,0],[50270,.20],[125140,.40],[Infinity,.45]]);
+        var class4=0.06*Math.max(0,Math.min(profit2,50270)-allow)+0.02*Math.max(0,profit2-50270);
+        var total=incTax+class4;
+        var poaEach=prior>0?prior*0.5:total*0.5;
+        var remaining=Math.max(0,total-paid);
+        var breakdown=[
+          {l:{en:"Income tax",zh:"所得税"},a:incTax},
+          {l:{en:"Class 4 National Insurance (6% / 2%)",zh:"第4类国民保险（6% / 2%）"},a:class4},
+          {l:{en:"Deductions (pension + Gift Aid)",zh:"扣除（养老金+捐赠）"},a:-(pension+giftAid)},
+          {l:{en:"Trading allowance",zh:"贸易津贴"},a:-trade}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan: prior>0
+            ? {en:"Each POA is 50% of last year's bill ("+money("GBP",poaEach)+"); balance due 31 Jan.", zh:"每期账户预缴为上年度税款的 50%（"+money("GBP",poaEach)+"）；差额于1月31日结清。"}
+            : {en:"No prior-year figure — POAs shown as 50% of this year's estimate.", zh:"未提供上年度税款——账户预缴按今年预估的 50% 显示。"} };
+      }
+    },
+
+    ca: {
+      flag: "CA", currency: "CAD",
+      name: { en: "Canada", zh: "加拿大" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net self-employment income", zh:"自雇净收入"}, def:"50000" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"province", t:"select", l:{en:"Province", zh:"省份"},
+          opts:[{v:"on",l:{en:"Ontario",zh:"安大略"}},{v:"bc",l:{en:"British Columbia",zh:"不列颠哥伦比亚"}},{v:"ab",l:{en:"Alberta",zh:"阿尔伯塔"}},{v:"other",l:{en:"Other (approx.)",zh:"其他（约）"}}], def:"on" },
+        { k:"rrsp", t:"num", l:{en:"RRSP contributions", zh:"RRSP 退休储蓄缴款"}, def:"0" },
+        { k:"donations", t:"num", l:{en:"Charitable donations", zh:"慈善捐赠"}, def:"0" },
+        { k:"medical", t:"num", l:{en:"Medical expenses", zh:"医疗费用"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"Instalments already paid", zh:"已缴分期款"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year tax (federal + CPP)", zh:"上年度税款（联邦税 + CPP）"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"Instalment 1",zh:"第一期"}, d:"Mar 15" }, { l:{en:"Instalment 2",zh:"第二期"}, d:"Jun 15" },
+        { l:{en:"Instalment 3",zh:"第三期"}, d:"Sep 15" }, { l:{en:"Instalment 4",zh:"第四期"}, d:"Dec 15" }
+      ],
+      note: {
+        en: "Instalments are required only if net tax owing exceeds C$3,000. Each instalment is 25% of your prior-year tax (CRA no-calculation method). Provincial tax uses 2024 brackets; Ontario surtax and Quebec (QPP) are not modeled.",
+        zh: "仅当净欠税额超过 C$3,000 时需分期预缴。每期为上年税款的 25%（CRA 免计算法）。省税按 2024 税率表估算；未含安大略附加税与魁北克（QPP）。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var rrsp=n(V.rrsp), don=n(V.donations), med=n(V.medical);
+        var prov=V.province||"on";
+        var net=profit+other;
+        var rrspDed=Math.min(rrsp, 0.18*profit, 32490);
+        var taxable=Math.max(0, net-16129-rrspDed);
+        var federal=progressive(taxable, [[57375,.15],[114750,.205],[177882,.26],[253414,.29],[Infinity,.33]]);
+        var PB={
+          on:[[51446,.0505],[102894,.0915],[150000,.1116],[220000,.1216],[Infinity,.1316]],
+          bc:[[47937,.0506],[95875,.077],[110076,.105],[133664,.1229],[181232,.147],[252752,.168],[Infinity,.205]],
+          ab:[[148269,.10],[177922,.12],[237230,.13],[355845,.14],[Infinity,.15]],
+          other:[[100000,.10],[Infinity,.14]]
+        };
+        var provTax=progressive(taxable, PB[prov]||PB.other);
+        var cpp1=0.119*Math.max(0,Math.min(profit,71300)-3500);
+        var cpp2=0.04*Math.max(0,Math.min(profit,82700)-71300);
+        var donCredit=0.15*Math.min(don,200)+0.29*Math.max(0,don-200);
+        var medCredit=0.15*Math.max(0, med-Math.min(0.03*net,2759));
+        var total=Math.max(0, federal+provTax+cpp1+cpp2-donCredit-medCredit);
+        var target=prior>0?prior:total;
+        var remaining=Math.max(0,target-paid);
+        var breakdown=[
+          {l:{en:"Federal income tax",zh:"联邦所得税"},a:federal},
+          {l:{en:"Provincial tax ("+prov.toUpperCase()+")",zh:"省所得税（"+prov.toUpperCase()+"）"},a:provTax},
+          {l:{en:"CPP (self-employed, 11.9%)",zh:"CPP（自雇 11.9%）"},a:cpp1},
+          {l:{en:"CPP2 (4% above first ceiling)",zh:"CPP2（超上限部分 4%）"},a:cpp2},
+          {l:{en:"Donation & medical credits",zh:"捐赠与医疗抵免"},a:-(donCredit+medCredit)},
+          {l:{en:"RRSP deduction",zh:"RRSP 扣除"},a:-rrspDed}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan:{en:"Pay 25% of prior-year tax each quarter (or your current-year estimate).", zh:"每季度缴纳上年税款的 25%（或按本年度估算）。"} };
+      }
+    },
+
+    de: {
+      flag: "DE", currency: "EUR",
+      name: { en: "Germany", zh: "德国" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net freelance income", zh:"自雇净收入"}, def:"40000" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"status", t:"select", l:{en:"Filing status", zh:"申报身份"},
+          opts:[{v:"single",l:{en:"Single",zh:"单身"}},{v:"mfj",l:{en:"Married / joint",zh:"已婚/联合"}}], def:"single" },
+        { k:"churchTax", t:"select", l:{en:"Church tax (Kirchensteuer)", zh:"教会税（Kirchensteuer）"},
+          opts:[{v:"none",l:{en:"None",zh:"无"}},{v:"8",l:{en:"8% (BY/BW)",zh:"8%（巴伐利亚/巴符）"}},{v:"9",l:{en:"9% (most states)",zh:"9%（多数州）"}}], def:"9" },
+        { k:"healthIns", t:"num", l:{en:"Health insurance premiums", zh:"医疗保险缴费"}, def:"0" },
+        { k:"pension", t:"num", l:{en:"Pension contributions (Altersvorsorge)", zh:"养老金缴款（Altersvorsorge）"}, def:"0" },
+        { k:"children", t:"num", l:{en:"Children (Kindergeld €3,000/yr)", zh:"子女（儿童金 €3,000/年）"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"Vorauszahlungen already paid", zh:"已缴预付款"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year tax (per last assessment)", zh:"上年度税款（按上次核定）"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"Payment 1",zh:"第一期"}, d:"10 Mar" }, { l:{en:"Payment 2",zh:"第二期"}, d:"10 Jun" },
+        { l:{en:"Payment 3",zh:"第三期"}, d:"10 Sep" }, { l:{en:"Payment 4",zh:"第四期"}, d:"10 Dec" }
+      ],
+      note: {
+        en: "Quarterly Vorauszahlungen are set by the Finanzamt, usually 4 equal instalments based on your last assessment. Health & pension premiums are deductible as Sonderausgaben (enter what you actually paid).",
+        zh: "季度预缴税（Vorauszahlungen）由税务局核定，通常按上次核定的税款分 4 期等额缴纳。医保与养老金缴款作为特别支出（Sonderausgaben）扣除，请填实际缴纳额。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var health=n(V.healthIns), pension=n(V.pension);
+        var children=n(V.children);
+        var status=V.status||"single";
+        var church=parseFloat(V.churchTax)||0;
+        var x=profit+other, grf=12096;
+        var taxable=Math.max(0,x-grf-health-pension);
+        var incTax=germanTax(taxable);
+        var solid=(x>(status==="mfj"?36260:18130))?incTax*0.055:0;
+        var churchTax=incTax*(church/100);
+        var total=Math.max(0, incTax+solid+churchTax-children*3000);
+        var target=prior>0?prior:total;
+        var remaining=Math.max(0,target-paid);
+        var breakdown=[
+          {l:{en:"Income tax (ESt)",zh:"所得税（ESt）"},a:incTax},
+          {l:{en:"Solidarity surcharge (5.5%)",zh:"团结附加税（5.5%）"},a:solid},
+          {l:{en:"Church tax ("+church+"%)",zh:"教会税（"+church+"%）"},a:churchTax},
+          {l:{en:"Deductions (health + pension)",zh:"扣除（医保+养老金）"},a:-(health+pension)},
+          {l:{en:"Kindergeld offset",zh:"儿童金抵减"},a:-children*3000}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan:{en:"Pay the prior year's tax in 4 equal instalments (or this year's estimate).", zh:"将上年税款分 4 期等额缴纳（或按本年度估算）。"} };
+      }
+    },
+
+    au: {
+      flag: "AU", currency: "AUD",
+      name: { en: "Australia", zh: "澳大利亚" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net business income (PSI)", zh:"自雇净收入（PSI）"}, def:"70000" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"super", t:"num", l:{en:"Personal super contributions (deductible)", zh:"个人养老金缴款（可扣除）"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"PAYG instalments already paid", zh:"已缴 PAYG 分期款"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year tax (for PAYG rate)", zh:"上年度税款（用于 PAYG 比率）"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"Instalment 1",zh:"第一期"}, d:"21 Oct" }, { l:{en:"Instalment 2",zh:"第二期"}, d:"21 Feb" },
+        { l:{en:"Instalment 3",zh:"第三期"}, d:"21 Apr" }, { l:{en:"Instalment 4",zh:"第四期"}, d:"21 Jul" }
+      ],
+      note: {
+        en: "The ATO sets your PAYG instalments from your prior-year tax; each instalment is roughly ¼ of last year's liability. The Low Income Tax Offset (LITO) is applied automatically. GST is not included.",
+        zh: "ATO 按上年度税款核定 PAYG 分期额，每期约为上年度税款的 1/4。自动应用低收入税收抵免（LITO）。不含 GST。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var superD=Math.min(n(V.super),30000);
+        var ti=Math.max(0,profit+other-18200-superD);
+        var incTax=progressive(ti, [[45000,.16],[135000,.30],[190000,.37],[Infinity,.45]]);
+        var medicare=0.02*(profit+other);
+        var lito=ti<=37500?700:(ti<=45000?700-(ti-37500)*0.05:(ti<=66667?325-(ti-45000)*0.015:0));
+        var total=Math.max(0,incTax+medicare-lito);
+        var target=prior>0?prior:total;
+        var remaining=Math.max(0,target-paid);
+        var breakdown=[
+          {l:{en:"Income tax",zh:"所得税"},a:incTax},
+          {l:{en:"Medicare levy (2%)",zh:"医保税（2%）"},a:medicare},
+          {l:{en:"Super deduction",zh:"养老金扣除"},a:-superD},
+          {l:{en:"Low Income Tax Offset",zh:"低收入税收抵免"},a:-lito}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan:{en:"Pay ¼ of prior-year tax each quarter (based on the ATO instalment rate).", zh:"每季度缴纳上年度税款的 1/4（按 ATO 分期比率）。"} };
+      }
+    },
+
+    jp: {
+      flag: "JP", currency: "JPY",
+      name: { en: "Japan", zh: "日本" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net freelance income", zh:"自雇净收入"}, def:"5000000" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"blueForm", t:"select", l:{en:"Blue-form deduction (青色申告控除)", zh:"青色申告控除"},
+          opts:[{v:"none",l:{en:"None / white form",zh:"无/白色申告"}},{v:"550000",l:{en:"¥550,000 (books)",zh:"¥550,000（记账）"}},{v:"650000",l:{en:"¥650,000 (e-tax)",zh:"¥650,000（电子申报）"}}], def:"550000" },
+        { k:"socialIns", t:"num", l:{en:"Social insurance premiums", zh:"社会保险费"}, def:"0" },
+        { k:"dependents", t:"num", l:{en:"Dependents (¥380,000 each)", zh:"扶养亲属（每人 ¥380,000）"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"予定納税 already paid", zh:"已缴予定纳税款"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year national income tax", zh:"上年度所得税（国税）"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"予定納税 ①",zh:"予定納税①"}, d:"31 Jul" },
+        { l:{en:"予定納税 ②",zh:"予定納税②"}, d:"30 Nov" },
+        { l:{en:"Final (確定申告)",zh:"確定申告 结清"}, d:"15 Mar" }
+      ],
+      note: {
+        en: "予定納税 prepayments are 2 instalments of ½ your prior-year national income tax (31 Jul & 30 Nov). Final balance is paid via 確定申告 by 15 Mar. Reconstruction surtax (2.1%) and resident tax (10%) are included.",
+        zh: "予定納税按上年度国税（所得税）的 1/2 分两期缴纳（7月31日、11月30日）。余额通过確定申告于次年3月15日前缴纳。含复兴特别所得税（2.1%）与住民税（10%）。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var social=n(V.socialIns), dependents=n(V.dependents);
+        var blue=parseInt(V.blueForm,10)||0;
+        var taxable=Math.max(0, profit+other-480000-blue-social-dependents*380000);
+        var national=progressive(taxable, [[1950000,.05],[3300000,.10],[6950000,.20],[9000000,.23],[18000000,.33],[40000000,.40],[Infinity,.45]]);
+        var recon=national*0.021;
+        var resident=0.10*taxable;
+        var total=national+recon+resident;
+        var poaEach=prior>0?prior*0.5:0;
+        var remaining=Math.max(0,total-paid);
+        var breakdown=[
+          {l:{en:"National income tax",zh:"所得税（国税）"},a:national},
+          {l:{en:"Reconstruction surtax (2.1%)",zh:"复兴特别所得税（2.1%）"},a:recon},
+          {l:{en:"Resident tax (10%)",zh:"住民税（10%）"},a:resident},
+          {l:{en:"Deductions (blue/social/dependents)",zh:"扣除（青色/社保/扶养）"},a:-(blue+social+dependents*380000)}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan: prior>0
+            ? {en:"Each 予定納税 is ½ of prior-year national tax ("+money("JPY",poaEach)+"); balance via 確定申告.", zh:"每期予定納税为上年度国税的 1/2（"+money("JPY",poaEach)+"）；余额通过確定申告结清。"}
+            : {en:"No prior-year figure — prepayments shown as 0; pay via 確定申告.", zh:"未提供上年度国税——预缴显示为 0；通过確定申告缴纳。"} };
+      }
+    },
+
+    nz: {
+      flag: "NZ", currency: "NZD",
+      name: { en: "New Zealand", zh: "新西兰" },
+      fields: [
+        { k:"profit", t:"num", l:{en:"Net self-employment income", zh:"自雇净收入"}, def:"60000" },
+        { k:"other", t:"num", l:{en:"Other income", zh:"其他收入"}, def:"0" },
+        { k:"donations", t:"num", l:{en:"Donations (33.33% credit)", zh:"捐赠（33.33% 抵免）"}, def:"0" },
+        { k:"paid", t:"num", l:{en:"Provisional tax already paid", zh:"已缴预估税"}, def:"0" },
+        { k:"prior", t:"num", l:{en:"Prior year residual income tax", zh:"上年度剩余所得税"}, def:"0" }
+      ],
+      schedule: [
+        { l:{en:"Instalment 1",zh:"第一期"}, d:"28 Aug" },
+        { l:{en:"Instalment 2",zh:"第二期"}, d:"15 Jan" },
+        { l:{en:"Instalment 3",zh:"第三期"}, d:"7 May" }
+      ],
+      note: {
+        en: "Provisional tax is 3 instalments of ⅓ of your prior-year residual income tax (standard uplift 5%). ACC earner levy (1.43%, capped) and the Independent Earner Tax Credit are included.",
+        zh: "预估税分 3 期，每期为上年度剩余所得税的 1/3（标准上浮 5%）。含 ACC 劳动者税（1.43%，有上限）与独立劳动者税收抵免（IETC）。"
+      },
+      calc: function(){
+        var profit=n(V.profit), other=n(V.other), paid=n(V.paid), prior=n(V.prior);
+        var donations=n(V.donations);
+        var income=profit+other;
+        var incTax=progressive(income, [[14000,.105],[48000,.175],[70000,.30],[180000,.33],[Infinity,.39]]);
+        var acc=0.0143*Math.min(income,139384);
+        var ietc=income<24000?0:(income<=48000?520:Math.max(0,520-(income-48000)*0.013));
+        var donCredit=0.3333*Math.min(donations,73000);
+        var total=Math.max(0, incTax+acc-ietc-donCredit);
+        var target=prior>0?prior*1.05:total;
+        var remaining=Math.max(0,target-paid);
+        var breakdown=[
+          {l:{en:"Income tax",zh:"所得税"},a:incTax},
+          {l:{en:"ACC earner levy (1.43%)",zh:"ACC 劳动者税（1.43%）"},a:acc},
+          {l:{en:"Independent Earner Tax Credit",zh:"独立劳动者税收抵免"},a:-ietc},
+          {l:{en:"Donation credit",zh:"捐赠抵免"},a:-donCredit}
+        ];
+        return { total:total, remaining:remaining, breakdown:breakdown, note:this.note,
+          plan:{en:"Pay ⅓ of prior-year tax (×1.05 uplift) each instalment.", zh:"每期缴纳上年度税款的 1/3（×1.05 上浮）。"} };
+      }
+    }
+  };
+
+  function n(v){ var x=parseFloat(v); return isNaN(x)||x<0 ? 0 : x; }
+
+  function germanTax(x){
+    if (x<=12096) return 0;
+    if (x<=17443) return (x-12096)*0.14;
+    if (x<=68480) return 748.6+(x-17443)*0.24;
+    if (x<=277825) return 12997.5+(x-68480)*0.42;
+    return 100922.4+(x-277825)*0.45;
+  }
+
+  function $(id){ return document.getElementById(id); }
+  function l(obj){ return (obj && obj[LANG]) || (obj && obj.en) || ""; }
+
+  function renderCountrySelect(){
+    var html="";
+    for (var key in COUNTRIES){
+      var c=COUNTRIES[key];
+      html+='<option value="'+key+'"'+(key===COUNTRY?' selected':'')+'>'+c.flag+' '+l(c.name)+'</option>';
+    }
+    $("country").innerHTML=html;
+  }
+
+  function resetValues(){
+    V={};
+    var c=COUNTRIES[COUNTRY];
+    c.fields.forEach(function(f){ V[f.k]=f.def; });
+    if (c.advanced) c.advanced.forEach(function(f){ V[f.k]=f.def; });
+    V.period="1";
+  }
+
+  function fieldHTML(f){
+    var visible = !f.show || V[f.show.key]===f.show.val;
+    if (!visible) return "";
+    if (f.t==="select"){
+      var o="";
+      f.opts.forEach(function(op){ o+='<option value="'+op.v+'"'+(V[f.k]===op.v?' selected':'')+'>'+l(op.l)+'</option>'; });
+      return '<div class="field"><label>'+l(f.l)+'</label><select data-k="'+f.k+'">'+o+'</select></div>';
+    }
+    if (f.t==="radio"){
+      var r="";
+      f.opts.forEach(function(op){
+        r+='<label><input type="radio" name="'+f.k+'" value="'+op.v+'"'+(V[f.k]===op.v?' checked':'')+'><span>'+l(op.l)+'</span></label>';
+      });
+      return '<div class="field" style="grid-column:1/-1"><label>'+l(f.l)+'</label><div class="radio-group">'+r+'</div></div>';
+    }
+    return '<div class="field"><label>'+l(f.l)+'</label><input type="number" class="range-num" data-k="'+f.k+'" min="0" step="1" value="'+V[f.k]+'"></div>';
+  }
+
+  function renderForm(){
+    var c=COUNTRIES[COUNTRY];
+    var html=c.fields.map(fieldHTML).join("");
+    $("inputs").innerHTML=html;
+
+    var adv=c.advanced, wrap=$("settingsWrap"), ahtml="", hint="";
+    if (adv && adv.length){
+      ahtml=adv.map(fieldHTML).join("");
+      hint=l(c.advancedHint||{en:"",zh:""});
+      wrap.style.display="block";
+    } else { wrap.style.display="none"; }
+    $("advanced").innerHTML=ahtml;
+    $("settingsHint").textContent=hint;
+  }
+
+  function compute(){
+    var c=COUNTRIES[COUNTRY];
+    var r=c.calc();
+
+    var moneyFmt=function(v){ return money(c.currency, v); };
+    $("totalTax").textContent=moneyFmt(r.total);
+    $("totalTax2").textContent=moneyFmt(r.total);
+    $("remaining").textContent=moneyFmt(r.remaining);
+
+    // per instalment
+    var period=parseInt(V.period,10)||1;
+    var totalRows=c.schedule.length;
+    var upcoming=totalRows-(period-1);
+    var perInst=upcoming>0?Math.max(0,r.remaining)/upcoming:0;
+    $("perInst").textContent=moneyFmt(perInst);
+    $("perInstChip").innerHTML=l({en:"per instalment",zh:"每期应缴"})+"<br><b>"+moneyFmt(perInst)+"</b>";
+
+    // breakdown
+    var bhtml="";
+    r.breakdown.forEach(function(b){
+      bhtml+='<div class="brow"><span>'+l(b.l)+'</span><span class="amt">'+moneyFmt(b.a)+'</span></div>';
+    });
+    bhtml+='<div class="brow total"><span>'+l({en:"Total",zh:"合计"})+'</span><span class="amt">'+moneyFmt(r.total)+'</span></div>';
+    $("breakdown").innerHTML=bhtml;
+    $("calcNote").textContent=l(r.note);
+
+    // schedule
+    var qhtml="";
+    for (var i=0;i<c.schedule.length;i++){
+      var row=c.schedule[i];
+      var done=i<(period-1);
+      var amt=done?0:perInst;
+      var pct=perInst>0?100:0;
+      if (amt<=0 && !done) pct=0;
+      var label=l(row.l)+' <small>'+row.d+'</small>';
+      qhtml+='<div class="q'+(done?' done':'')+'">'
+        +'<div class="qname">'+label+'</div>'
+        +'<div class="bar-bg"><div class="bar-fill" style="width:'+pct+'%"></div></div>'
+        +'<div class="qamt">'+(done?'—':moneyFmt(amt))+'</div></div>';
+    }
+    $("quarters").innerHTML=qhtml;
+    $("planNote").textContent=l(r.plan);
+  }
+
+  function applyI18n(){
+    document.documentElement.lang=LANG;
+    var ch=CHROME[LANG];
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      el.textContent=ch[el.getAttribute("data-i18n")]||el.getAttribute("data-i18n");
+    });
+    $("settingsTitle").textContent=ch.settings;
+    $("langToggle").textContent=LANG==="en"?"中文":"English";
+    renderCountrySelect();
+    renderForm();
+    compute();
+  }
+
+  // Events (delegated so dynamically rendered inputs work)
+  $("inputs").addEventListener("input", function(e){
+    var el=e.target, k=el.getAttribute("data-k");
+    if (k){ V[k]=el.value; compute(); }
+  });
+  $("inputs").addEventListener("change", function(e){
+    var el=e.target, k=el.getAttribute("data-k");
+    if (k){
+      V[k]=el.value;
+      renderForm();
+      compute();
+    }
+  });
+  $("advanced").addEventListener("input", function(e){
+    var el=e.target, k=el.getAttribute("data-k");
+    if (k){ V[k]=el.value; compute(); }
+  });
+
+  $("country").addEventListener("change", function(){
+    COUNTRY=this.value;
+    resetValues();
+    applyI18n();
+  });
+
+  $("langToggle").addEventListener("click", function(){
+    LANG=LANG==="en"?"zh":"en";
+    applyI18n();
+  });
+
+  resetValues();
+  applyI18n();
+})();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en">
+<h2>Freelancer Tax Estimator — Complete Guide</h2>
+<p>Freelancing often means you are your own payroll department. Nobody withholds tax for you, so you must estimate what you owe, set money aside and pay it on the right dates. This estimator models income tax, self-employment or social contributions and instalment schedules for several countries, so you can see your likely annual liability and how much to keep in reserve.</p>
+<h3>What this calculator does</h3>
+<p>Enter your net self-employment profit, any other income and the amount you have already paid. The tool then applies the relevant progressive income-tax brackets, adds self-employment or social-security contributions, subtracts the deduction for employer-equivalent contributions where the rules allow, and reports a total liability plus a quarterly payment plan.</p>
+<ul>
+<li>Progressive income tax on taxable profit.</li>
+<li>Self-employment tax or equivalent social contributions.</li>
+<li>Instalment (advance-payment) schedule for the year.</li>
+<li>Safe-harbour tests that help you avoid underpayment penalties.</li>
+</ul>
+<h3>The formulas behind the estimate</h3>
+<p>The core is a progressive tax function applied to taxable income:</p>
+<div class="formula">tax = Σ ( min(income, bracketCap) − prevCap ) × bracketRate</div>
+<p>For the United States, self-employment tax is charged on 92.35% of net profit, then split into Social Security and Medicare:</p>
+<div class="formula">seEarnings = profit × 0.9235
+selfEmploymentTax = min(seEarnings, wageBase) × 12.4% + seEarnings × 2.9%</div>
+<p>Half of that self-employment tax is deductible, and the remaining taxable income is reduced by the standard or itemized deduction before the brackets are applied.</p>
+<h3>A worked example (US, single filer)</h3>
+<p>Suppose net self-employment profit is $60,000 with the 2025 defaults. Self-employment earnings are 60,000 × 0.9235 = $55,410, giving roughly $6,871 of Social Security and $1,607 of Medicare, or about $8,478. Half of that ($4,239) is deductible; after the $15,000 standard deduction, taxable income is $40,761, producing about $4,653 of federal income tax. Combined liability is therefore about $13,131, and the safe-harbour target is 90% of it.</p>
+<table>
+<tr><th>Item</th><th>Amount</th></tr>
+<tr><td>Net profit</td><td>$60,000</td></tr>
+<tr><td>Self-employment tax</td><td>≈ $8,478</td></tr>
+<tr><td>Federal income tax</td><td>≈ $4,653</td></tr>
+<tr><td>Estimated total</td><td>≈ $13,131</td></tr>
+</table>
+<h3>Tips, mistakes and edge cases</h3>
+<p>The most common error is spending the whole profit and then struggling when the quarterly deadline arrives. Reserve 25–30% of every payment and review the estimate whenever income changes. Remember that advance-payment rules differ between countries: the UK uses 50% Payments on Account, Canada exempts instalments below C$3,000, and pension or retirement contributions may reduce the taxable base. Treat the output as a planning figure, not a filed return.</p>
+</div>
+<div class="art-zh" hidden>
+<h2>自由职业者预估税计算器完整使用指南</h2>
+<p>自由职业意味着自己就是自己的"发薪部门"：没有人替你代扣税款，你必须自己估算全年应缴税额、预留资金并在正确的日期缴款。本工具为多个国家建模，涵盖累进所得税、自雇税或社保缴款以及分期预缴计划，帮助你了解全年大致税负以及需要预留多少现金。</p>
+<h3>这个计算器能做什么</h3>
+<p>输入自雇净收入（利润）、其他收入以及已经缴纳的金额，工具会套用相应的累进所得税率表，加上自雇税或社会保障缴款，在规则允许时扣除雇主对等缴款部分，并给出总税负与季度缴款计划。</p>
+<ul>
+<li>对可税利润征收的累进所得税。</li>
+<li>自雇税或等价的社保缴款。</li>
+<li>全年分期预缴时间表。</li>
+<li>帮助避免少缴罚款的安全港测试。</li>
+</ul>
+<h3>估算背后的公式</h3>
+<p>核心是把累进税率应用到可税收入上：</p>
+<div class="formula">税额 = Σ ( min(收入, 该档上限) − 上一档上限 ) × 该档税率</div>
+<p>以美国为例，自雇税按净利润的 92.35% 计征，再拆分为社会保障税与医疗保险税：</p>
+<div class="formula">自雇计税基数 = 利润 × 0.9235
+自雇税 = min(基数, 社保工资上限) × 12.4% + 基数 × 2.9%</div>
+<p>其中自雇税的一半可以扣除，剩余可税收入再减去标准扣除或分项扣除，然后才套用税率档次。</p>
+<h3>一个具体算例（美国，单身申报）</h3>
+<p>假设自雇净利润为 60,000 美元，使用 2025 默认参数。自雇计税基数 = 60,000 × 0.9235 = 55,410 美元，社会保障税约 6,871 美元，医疗保险税约 1,607 美元，合计约 8,478 美元。其一半（约 4,239 美元）可扣除；再减去 15,000 美元标准扣除后，可税收入为 40,761 美元，对应联邦所得税约 4,653 美元。全年合计税负约 13,131 美元，安全港目标为其中的 90%。</p>
+<table>
+<tr><th>项目</th><th>金额</th></tr>
+<tr><td>净利润</td><td>$60,000</td></tr>
+<tr><td>自雇税</td><td>≈ $8,478</td></tr>
+<tr><td>联邦所得税</td><td>≈ $4,653</td></tr>
+<tr><td>预估总额</td><td>≈ $13,131</td></tr>
+</table>
+<h3>提示、常见错误与边界情况</h3>
+<p>最常见的错误是把手里的利润全部花掉，等到季度截止日才发现缴不出税。建议每笔收入预留 25%–30%，并在收入变化时重新估算。要注意各国的预缴规则差异很大：英国采用 50% 的账户预付款，加拿大净欠税低于 3,000 加元可免分期，养老金或退休账户缴款可能降低计税基数。请把结果当作规划参考，而不是最终申报表。</p>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>Do freelancers have to pay quarterly estimated taxes?</summary><p>In most countries with self-employment taxes, yes. The US (1040-ES), UK (Payments on Account), Canada, Australia, Japan and New Zealand all use instalment payment systems.</p></details>
+      <details><summary>How much should I set aside for taxes?</summary><p>A common rule of thumb is 25–30% of net income, but it varies by country and tax bracket. This tool estimates your specific liability.</p></details>
+      <details><summary>What if I underpay my estimated taxes?</summary><p>Underpayment can trigger interest and penalties, though most countries provide a safe harbor (such as 90% of the current year or 100% of the prior year) that avoids them.</p></details>
+</section>
+<p class="trustline art-en">Last reviewed: October 5, 2026 &middot; <a href="../methodology/">How we calculate</a> &middot; Sources: IRS, CFPB, CDC, NIH and others</p>
+<p class="trustline art-zh" hidden>最近复核：2026 年 10 月 5 日 &middot; <a href="../methodology/">我们的计算方法</a> &middot; 来源：IRS、CFPB、CDC、NIH 等</p>
+
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/"><i class="ic i-card" aria-hidden="true"></i> Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/"><i class="ic i-flame" aria-hidden="true"></i> Weight Loss Calorie</a>
+      <a href="../profit-calculator/"><i class="ic i-profit" aria-hidden="true"></i> Profit</a>
+      <a href="../overtime-pay-calculator/"><i class="ic i-clock" aria-hidden="true"></i> Overtime Pay</a>
+      <a href="../tip-and-split-calculator/"><i class="ic i-receipt" aria-hidden="true"></i> Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/"><i class="ic i-mortgage" aria-hidden="true"></i> Mortgage</a>
+      <a href="../car-loan-calculator/"><i class="ic i-car" aria-hidden="true"></i> Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/"><i class="ic i-money" aria-hidden="true"></i> Hourly to Salary</a>
+      <a href="../percentage-calculator/"><i class="ic i-percent" aria-hidden="true"></i> Percentage</a>
+      <a href="../discount-calculator/"><i class="ic i-tag" aria-hidden="true"></i> Discount</a>
+      <a href="../compound-interest-calculator/"><i class="ic i-growth" aria-hidden="true"></i> Compound Interest</a>
+      <a href="../loan-calculator/"><i class="ic i-loan" aria-hidden="true"></i> Loan / EMI</a>
+      <a href="../bmi-calculator/"><i class="ic i-scale" aria-hidden="true"></i> BMI</a>
+      <a href="../bmr-calculator/"><i class="ic i-apple" aria-hidden="true"></i> BMR &amp; TDEE</a>
+      <a href="../age-calculator/"><i class="ic i-cake" aria-hidden="true"></i> Age</a>
+      <a href="../date-difference-calculator/"><i class="ic i-calendar" aria-hidden="true"></i> Date Difference</a>
+      <a href="../unit-converter/"><i class="ic i-ruler" aria-hidden="true"></i> Unit Converter</a>
+      <a href="../life-insurance-calculator/"><i class="ic i-shield" aria-hidden="true"></i> Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/"><i class="ic i-refi" aria-hidden="true"></i> Mortgage Refinance</a>
+      <a href="../retirement-calculator/"><i class="ic i-retire" aria-hidden="true"></i> Retirement</a>
+      <a href="../savings-goal-calculator/"><i class="ic i-target" aria-hidden="true"></i> Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<script src="../assets/js/consent.js" defer></script>
+</body>
 </html>

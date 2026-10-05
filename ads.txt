@@ -1,0 +1,10 @@
+# ads.txt — https://www.toolifyhub.site/ads.txt
+#
+# Google AdSense is not enabled on this site yet. When it is:
+#   1. sign in to AdSense → Account → Account information
+#   2. copy your publisher ID (format: pub-0000000000000000)
+#   3. delete the "#" at the start of the line below and paste your ID
+#
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Do not add other lines until another ad network is actually in use.
