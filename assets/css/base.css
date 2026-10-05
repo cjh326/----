@@ -1,4 +1,40 @@
+/* ==========================================================================
+   Smart Tool Hub — base layer
+   Injected after each page's own inline <style>, so it wins on ties.
+   ========================================================================== */
 
+/* ---------- Design tokens ------------------------------------------------
+   These --stb-* variables were referenced by the blocks below (consent bar,
+   trust line, primary button gradient) but were never defined anywhere, so
+   every one of those declarations silently resolved to nothing: the consent
+   card had no background or border and "Accept all" lost its brand gradient.
+   Defined once, here, for the whole site. Values match the unified palette. */
+:root{
+  --stb-brand:#4f46e5;
+  --stb-brand-2:#7c3aed;
+  --stb-brand-3:#4f46e5;
+  --stb-ink:#1e2a44;
+  --stb-ink-2:#5b6b80;
+  --stb-muted:#5b6b80;
+  --stb-line:#e5e9f2;
+  --stb-card:#ffffff;
+  --stb-page-w:980px;
+}
+
+/* ---------- One page width for the whole site ----------------------------
+   Every outer frame (nav.hubbar, .hub-article, .hub-faq, .trustline,
+   .related) is already 980px. The main content block was not — it measured
+   860 / 920 / 940 / 960 / 1000 / 1080 / 1120 / 1180 across pages, so its
+   edges visibly jumped when navigating (on mortgage pages the body was a
+   full 200px wider than the nav above it). An ID rule outranks each page's
+   .wrap / .container / .card class, so this one block aligns all 60 pages. */
+#main{
+  max-width:var(--stb-page-w);
+  width:100%;
+  margin-left:auto;
+  margin-right:auto;
+  box-sizing:border-box;
+}
 
 /* ==========================================================================
    Smart Tool Hub — consent layer + icon system  (appended to base.css)
