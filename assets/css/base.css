@@ -36,6 +36,68 @@
   box-sizing:border-box;
 }
 
+/* ---------- Language switch: one style, one position, whole site ----------
+   Measured before this rule, the toggle was three different things:
+     · 46 pages  — a pill styled inside <body> (56x33), sitting one row BELOW
+                   the hubbar and 6px OUTSIDE the 980px content column
+     · 12 mortgage pages — unstyled inside header>.tools (31x23), at y=97
+     · homepage  — unstyled inside header (31x23), at y=38
+   So it changed size, height and horizontal anchor from page to page.
+   Fixed positioning pins every page's toggle to the same spot: the top-right
+   corner of the 980px content column, level with the sticky hubbar.
+     · right: calc(50% - half the page width) lands exactly on the content
+       column's right edge. `%` on a fixed element resolves against the
+       initial containing block (excluding the scrollbar), unlike 100vw,
+       so the toggle does not drift when a scrollbar appears.
+     · z-index 10001 sits above the sticky hubbar (9999).
+   Also note: the 46 pages' own inline .lang-btn rules were removed in the
+   same pass, so this is genuinely the single source of truth. */
+.lang-btn{
+  position:fixed;
+  top:18px;
+  right:max(16px,calc(50% - var(--stb-page-w) / 2));
+  z-index:10001;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font:600 13px/1.1 inherit;
+  color:var(--stb-brand);
+  background:rgba(255,255,255,.94);
+  border:1px solid var(--stb-line);
+  border-radius:999px;
+  padding:8px 15px;
+  cursor:pointer;
+  white-space:nowrap;
+  box-shadow:0 2px 10px rgba(16,24,40,.10);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  transition:border-color .15s ease,color .15s ease,box-shadow .15s ease,transform .15s ease;
+}
+/* Small globe glyph, drawn as a mask so it inherits the button's colour
+   (the same technique the .ic icon set uses) without touching any JS. */
+.lang-btn::before{
+  content:"";
+  width:1.05em;
+  height:1.05em;
+  flex:0 0 auto;
+  background-color:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%23000'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='8.5'/%3E%3Cpath%20d='M3.5%2012h17'/%3E%3Cpath%20d='M12%203.5c2.3%202.5%203.5%205.3%203.5%208.5S14.3%2018%2012%2020.5c-2.3-2.5-3.5-5.3-3.5-8.5S9.7%206%2012%203.5z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%23000'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='8.5'/%3E%3Cpath%20d='M3.5%2012h17'/%3E%3Cpath%20d='M12%203.5c2.3%202.5%203.5%205.3%203.5%208.5S14.3%2018%2012%2020.5c-2.3-2.5-3.5-5.3-3.5-8.5S9.7%206%2012%203.5z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.lang-btn:hover{
+  border-color:var(--stb-brand);
+  color:#4338ca;
+  box-shadow:0 8px 22px rgba(79,70,229,.22);
+  transform:translateY(-1px);
+}
+.lang-btn:active{transform:translateY(0);}
+.lang-btn:focus-visible{outline:2px solid var(--stb-brand);outline-offset:2px;}
+@media (max-width:640px){
+  /* 16px matches the body padding every page uses, so the toggle's right edge
+     still lines up with the content column instead of overshooting it by 4px. */
+  .lang-btn{top:12px;right:16px;padding:7px 13px;}
+}
+
 /* ---------- Narrow-screen overflow guards ---------------------------------
    Three page families still scrolled sideways on phones because a flex row of
    segmented buttons could neither shrink nor wrap: every button carried
@@ -129,7 +191,7 @@
 
 /* ---------- Print / motion ------------------------------------------------- */
 @media print{
-  .sth-consent,.trustline,.ad-slot{display:none !important;}
+  .sth-consent,.trustline,.ad-slot,.lang-btn{display:none !important;}
 }
 
 /* ---------- Icon geometry (generated) ---------- */

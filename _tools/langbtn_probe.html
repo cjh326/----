@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>DIAG</title>
+<style>body{margin:0;font:12px monospace}iframe{border:0;width:1024px;height:768px;position:absolute;left:-9999px}</style>
+</head><body>
+<div id="out">running</div><div id="host"></div>
+<script>
+var targets = __TARGETS__;
+var W = parseInt((location.search.match(/[?&]w=(\d+)/)||[])[1]||"1024",10);
+var H = parseInt((location.search.match(/[?&]h=(\d+)/)||[])[1]||"768",10);
+var out = [], host = document.getElementById("host"), idx = 0, box = document.getElementById("out");
+function flush(){ box.textContent = out.join(" ;; "); }
+function next(){
+  if (idx >= targets.length){ flush(); document.title = "DONE"; return; }
+  var t = targets[idx++];
+  var f = document.createElement("iframe");
+  f.style.width = W + "px"; f.style.height = H + "px";
+  f.src = t;
+  f.onload = function(){
+    try {
+      var d = f.contentDocument, w = f.contentWindow;
+      var b = d.querySelector(".lang-btn");
+      var nav = d.querySelector("nav.hubbar");
+      var hdr = d.querySelector("header");
+      var r = b ? b.getBoundingClientRect() : null;
+      var nr = nav ? nav.getBoundingClientRect() : null;
+      var hr = hdr ? hdr.getBoundingClientRect() : null;
+      // page horizontal centre of the 980 content column
+      var mainEl = d.getElementById("main");
+      var mr = mainEl ? mainEl.getBoundingClientRect() : null;
+      out.push(t.replace(/\/index\.html$/,"/") +
+        " | btn=" + (r ? Math.round(r.left)+","+Math.round(r.top)+","+Math.round(r.width)+"x"+Math.round(r.height) : "MISSING") +
+        " right=" + (r ? Math.round(r.right) : "-") +
+        " | pos=" + (b ? w.getComputedStyle(b).position : "-") +
+        " | hub=" + (nr ? Math.round(nr.top)+"~"+Math.round(nr.bottom) : "-") +
+        " | hdr=" + (hr ? Math.round(hr.top)+"~"+Math.round(hr.bottom) : "-") +
+        " | mainR=" + (mr ? Math.round(mr.right) : "-") +
+        " | vw=" + w.innerWidth);
+      flush();
+    } catch(e){ out.push(t + " | ERR " + e.message); flush(); }
+    f.remove(); setTimeout(next, 30);
+  };
+  host.appendChild(f);
+}
+next();
+</script>
+</body></html>

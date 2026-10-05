@@ -97,12 +97,12 @@
   h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
   .sub { margin: 3px 0 0; color: var(--muted); font-size: 13.5px; }
   .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .country-select, .lang-toggle {
+  .country-select {
     border: 1px solid var(--line); background: var(--card); color: var(--ink);
     padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer;
     box-shadow: var(--shadow); transition: .18s; font-family: inherit;
   }
-  .country-select:hover, .lang-toggle:hover { border-color: var(--brand); color: var(--brand); }
+  .country-select:hover { border-color: var(--brand); color: var(--brand); }
 
   .card {
     background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
@@ -204,7 +204,7 @@
     </div>
     <div class="controls">
       <select class="country-select" id="country"></select>
-      <button class="lang-toggle" id="langToggle">中文</button>
+      <button class="lang-btn" id="langToggle">中文</button>
     </div>
   </header>
 
@@ -791,7 +791,7 @@
       el.textContent=ch[el.getAttribute("data-i18n")]||el.getAttribute("data-i18n");
     });
     $("settingsTitle").textContent=ch.settings;
-    $("langToggle").textContent=LANG==="en"?"中文":"English";
+    $("langToggle").textContent=LANG==="en"?"中文":"EN";
     renderCountrySelect();
     renderForm();
     compute();
