@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Overtime Pay Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>Overtime Pay Calculator - Free Online Calculator</title>
 <meta name="description" content="Free overtime pay calculator: work out your overtime earnings for extra hours worked at your hourly rate.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/overtime-pay-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Overtime Pay Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="Overtime Pay Calculator - Free Online Calculator">
 <meta property="og:description" content="Free overtime pay calculator: work out your overtime earnings for extra hours worked at your hourly rate.">
 <meta property="og:url" content="https://tools.example.com/overtime-pay-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/overtime-pay-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Overtime Pay Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/overtime-pay-calculator.png">
+<meta name="twitter:image:alt" content="Overtime Pay Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Overtime Pay Calculator","description":"Free overtime pay calculator: work out your overtime earnings for extra hours worked at your hourly rate.","url":"https://tools.example.com/overtime-pay-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -392,6 +398,13 @@
     .grid2 { grid-template-columns: 1fr; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is overtime usually paid?","acceptedAnswer":{"@type":"Answer","text":"Many regions require 1.5× the normal hourly rate for hours over 40 per week (time-and-a-half), and some employers pay 2× on holidays."}},{"@type":"Question","name":"What are common overtime thresholds?","acceptedAnswer":{"@type":"Answer","text":"Common thresholds are 40 hours per week (US Fair Labor Standards Act) or 8 hours per day in some countries. Always check your local labor law."}},{"@type":"Question","name":"Does the result include taxes?","acceptedAnswer":{"@type":"Answer","text":"No — the calculator shows gross overtime pay before tax, insurance and other deductions."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"Overtime Pay Calculator","item":"https://tools.example.com/overtime-pay-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
@@ -399,14 +412,14 @@
 
 <div class="card">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M13 3.5L16 2l-.6 3"/></svg></div>
-  <h1 id="t-title">加班费计算器</h1>
-  <p class="subtitle" id="t-sub">计算标准工时以外的加班工资（1.5 倍 / 2 倍）</p>
+  <h1 id="t-title">Overtime Pay Calculator</h1>
+  <p class="subtitle" id="t-sub">Calculate pay for hours worked beyond your standard week</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">货币</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
       </label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
@@ -419,82 +432,82 @@
     <div class="grid2">
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">时薪</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">Hourly Rate</span></span>
         </label>
         <div class="input-wrap">
           <input id="rate" type="number" inputmode="decimal" min="1" max="500" placeholder="25">
           <span class="unit" id="u-rate">/hr</span>
         </div>
-        <p class="err-msg" id="e-rate">请输入有效时薪 (1-500)</p>
+        <p class="err-msg" id="e-rate">Enter a valid hourly rate (1-500)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-std">标准工时</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-std">Standard Hours</span></span>
         </label>
         <div class="input-wrap">
           <input id="std" type="number" inputmode="numeric" min="0" max="168" placeholder="40">
           <span class="unit" id="u-std">h</span>
         </div>
-        <p class="err-msg" id="e-std">请输入有效工时 (0-168)</p>
+        <p class="err-msg" id="e-std">Enter valid hours (0-168)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M13 2L4.5 12.5H11L9.5 22 19 10.5h-6.5L13 2z"/></svg></span><span id="l-ot">加班工时</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M13 2L4.5 12.5H11L9.5 22 19 10.5h-6.5L13 2z"/></svg></span><span id="l-ot">Overtime Hours</span></span>
         </label>
         <div class="input-wrap">
           <input id="ot" type="number" inputmode="numeric" min="0" max="168" placeholder="6">
           <span class="unit" id="u-ot">h</span>
         </div>
-        <p class="err-msg" id="e-ot">请输入有效加班工时 (0-168)</p>
+        <p class="err-msg" id="e-ot">Enter valid OT hours (0-168)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span><span id="l-mult">加班倍率</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span><span id="l-mult">OT Multiplier</span></span>
         </label>
         <div class="input-wrap">
           <input id="mult" type="number" inputmode="decimal" min="1" max="3" step="0.1" placeholder="1.5">
           <span class="unit" id="u-mult">x</span>
         </div>
-        <p class="err-msg" id="e-mult">请输入有效倍率 (1.0-3.0)</p>
+        <p class="err-msg" id="e-mult">Enter a valid multiplier (1.0-3.0)</p>
       </div>
     </div>
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-preset">常用倍率</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-preset">Common Multipliers</span></span>
         <span class="mult-val" id="mult-val">1.5x</span>
       </label>
       <div class="seg" id="presetSeg">
-        <button data-mult="1.5" class="active">1.5x 半倍</button>
-        <button data-mult="2">2x 双倍</button>
+        <button data-mult="1.5" class="active">1.5x</button>
+        <button data-mult="2">2x</button>
         <button data-mult="1.25">1.25x</button>
-        <button data-mult="3">3x 三倍</button>
+        <button data-mult="3">3x</button>
       </div>
     </div>
 
-    <button class="btn-main" id="btnCalc">计算加班费</button>
+    <button class="btn-main" id="btnCalc">Calculate OT Pay</button>
   </div>
 
   <div class="col-right">
     <div class="result" id="result">
       <div class="hero-num">
         <div class="time-panel">
-          <div class="tp-item"><div class="tp-num" id="tp-std">--</div><div class="tp-lbl" id="tp-std-lbl">标准工时</div></div>
-          <div class="tp-item"><div class="tp-num" id="tp-ot">--</div><div class="tp-lbl" id="tp-ot-lbl">加班工时</div></div>
-          <div class="tp-item"><div class="tp-num" id="tp-total">--</div><div class="tp-lbl" id="tp-total-lbl">总工时</div></div>
+          <div class="tp-item"><div class="tp-num" id="tp-std">--</div><div class="tp-lbl" id="tp-std-lbl">Standard</div></div>
+          <div class="tp-item"><div class="tp-num" id="tp-ot">--</div><div class="tp-lbl" id="tp-ot-lbl">Overtime</div></div>
+          <div class="tp-item"><div class="tp-num" id="tp-total">--</div><div class="tp-lbl" id="tp-total-lbl">Total</div></div>
         </div>
-        <div class="lbl" id="r-lbl">加班费</div>
+        <div class="lbl" id="r-lbl">Overtime Pay</div>
         <div class="big"><span id="r-otpay">--</span></div>
         <div class="sub" id="r-sub">--</div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-regular">--</div><div class="lbl" id="s-regular-lbl">常规工资</div></div>
-        <div class="stat"><div class="val" id="s-total">--</div><div class="lbl" id="s-total-lbl">总工资</div></div>
-        <div class="stat"><div class="val" id="s-eff">--</div><div class="lbl" id="s-eff-lbl">有效时薪</div></div>
-        <div class="stat"><div class="val" id="s-share">--</div><div class="lbl" id="s-share-lbl">加班费占比</div></div>
+        <div class="stat"><div class="val" id="s-regular">--</div><div class="lbl" id="s-regular-lbl">Regular Pay</div></div>
+        <div class="stat"><div class="val" id="s-total">--</div><div class="lbl" id="s-total-lbl">Total Pay</div></div>
+        <div class="stat"><div class="val" id="s-eff">--</div><div class="lbl" id="s-eff-lbl">Effective Hourly</div></div>
+        <div class="stat"><div class="val" id="s-share">--</div><div class="lbl" id="s-share-lbl">OT Share</div></div>
       </div>
       <div class="bar-wrap">
-        <div class="bar-info"><span id="b-reg">常规 0%</span><span id="b-ot">加班 0%</span></div>
+        <div class="bar-info"><span id="b-reg">Regular </span><span id="b-ot">OT </span></div>
         <div class="bar"><div class="bar-reg" id="barReg"></div><div class="bar-ot" id="barOt"></div></div>
       </div>
       <div class="tip" id="r-tip"></div>
@@ -512,7 +525,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">计算仅供参考，实际倍率请遵循劳动合同或当地法规</p>
+<p id="t-footer">Estimates only. Always follow your contract or local labor law.</p>
 </footer>
 
 <script>

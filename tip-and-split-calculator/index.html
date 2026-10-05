@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tip &amp; Bill Split Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>Tip &amp; Bill Split Calculator - Free Online Calculator</title>
 <meta name="description" content="Free tip and bill split calculator: work out the tip amount and divide the bill fairly among any number of people.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/tip-and-split-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Tip &amp; Bill Split Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="Tip &amp; Bill Split Calculator - Free Online Calculator">
 <meta property="og:description" content="Free tip and bill split calculator: work out the tip amount and divide the bill fairly among any number of people.">
 <meta property="og:url" content="https://tools.example.com/tip-and-split-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/tip-and-split-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tip &amp; Bill Split Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/tip-and-split-calculator.png">
+<meta name="twitter:image:alt" content="Tip &amp; Bill Split Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Tip & Bill Split Calculator","description":"Free tip and bill split calculator: work out the tip amount and divide the bill fairly among any number of people.","url":"https://tools.example.com/tip-and-split-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -507,6 +513,13 @@
     h1 { font-size: 22px; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much tip should I leave?","acceptedAnswer":{"@type":"Answer","text":"In the US, 15–20% is customary for good service. Use the percentage to instantly compute the tip and each person’s share."}},{"@type":"Question","name":"How do I split the bill fairly?","acceptedAnswer":{"@type":"Answer","text":"Enter the total, the tip percentage and the number of people. The calculator divides the bill equally and shows the per-person amount."}},{"@type":"Question","name":"Should I tip on the pre-tax or post-tax total?","acceptedAnswer":{"@type":"Answer","text":"Most people tip on the pre-tax subtotal, but you can use whichever total you prefer — the calculator works either way."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"Tip & Bill Split Calculator","item":"https://tools.example.com/tip-and-split-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
@@ -514,14 +527,14 @@
 
 <div class="card">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></div>
-  <h1 id="t-title">小费与分账计算器</h1>
-  <p class="subtitle" id="t-sub">一键计算小费、总费用和每人应付金额</p>
+  <h1 id="t-title">Tip & Bill Split Calculator</h1>
+  <p class="subtitle" id="t-sub">Calculate tip, total and how much each person pays</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#f97316"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">货币</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#f97316"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
       </label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
@@ -533,18 +546,18 @@
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#14b8a6"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-bill">消费总额</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#14b8a6"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-bill">Bill Amount</span></span>
       </label>
       <div class="input-wrap">
         <input id="bill" type="number" inputmode="decimal" min="1" max="1000000" placeholder="86.50">
         <span class="unit" id="u-bill">$</span>
       </div>
-      <p class="err-msg" id="e-bill">请输入有效消费金额 (1-1,000,000)</p>
+      <p class="err-msg" id="e-bill">Enter a valid bill amount (1-1,000,000)</p>
     </div>
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#f43f5e"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-tip">小费比例</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#f43f5e"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-tip">Tip Percentage</span></span>
         <span class="tip-val" id="tip-val">18%</span>
       </label>
       <div class="seg" id="tipSeg" style="margin-bottom:8px">
@@ -560,21 +573,21 @@
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#fbbf24"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M4 21c0-3 2.5-4.5 5-4.5s5 1.5 5 4.5"/><path d="M16 17c2.5 0 4 1.5 4 4"/></svg></span><span id="l-people">用餐人数</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#fbbf24"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M4 21c0-3 2.5-4.5 5-4.5s5 1.5 5 4.5"/><path d="M16 17c2.5 0 4 1.5 4 4"/></svg></span><span id="l-people">Number of People</span></span>
       </label>
       <div class="input-wrap">
         <input id="people" type="number" inputmode="numeric" min="1" max="100" placeholder="4">
         <span class="unit" id="u-people"></span>
       </div>
-      <p class="err-msg" id="e-people">请输入有效人数 (1-100)</p>
+      <p class="err-msg" id="e-people">Enter a valid count (1-100)</p>
     </div>
 
     <div class="switch-row">
-      <span id="l-round">每人向上取整</span>
+      <span id="l-round">Round up per person</span>
       <label class="switch"><input type="checkbox" id="roundup"><span class="knob"></span></label>
     </div>
 
-    <button class="btn-main" id="btnCalc">计算</button>
+    <button class="btn-main" id="btnCalc">Calculate</button>
   </div>
 
   <div class="col-right">
@@ -582,23 +595,23 @@
       <div class="hero-num">
         <div class="receipt">
           <div class="rc-title">RECEIPT</div>
-          <div class="rc-row muted"><span id="rc-bill-lbl">消费</span><span id="rc-bill">--</span></div>
-          <div class="rc-row muted"><span id="rc-tip-lbl">小费</span><span id="rc-tip">--</span></div>
+          <div class="rc-row muted"><span id="rc-bill-lbl">Subtotal</span><span id="rc-bill">--</span></div>
+          <div class="rc-row muted"><span id="rc-tip-lbl">Tip</span><span id="rc-tip">--</span></div>
           <div class="rc-divider"></div>
-          <div class="rc-total"><span id="rc-total-lbl">总计</span><span id="rc-total">--</span></div>
+          <div class="rc-total"><span id="rc-total-lbl">Total</span><span id="rc-total">--</span></div>
         </div>
-        <div class="lbl" id="r-lbl">每人应付</div>
+        <div class="lbl" id="r-lbl">Per Person</div>
         <div class="big"><span id="r-pp">--</span></div>
         <div class="sub" id="r-sub">--</div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-tip">--</div><div class="lbl" id="s-tip-lbl">小费金额</div></div>
-        <div class="stat"><div class="val" id="s-total">--</div><div class="lbl" id="s-total-lbl">总费用</div></div>
-        <div class="stat"><div class="val" id="s-billpp">--</div><div class="lbl" id="s-billpp-lbl">人均消费</div></div>
-        <div class="stat"><div class="val" id="s-tippp">--</div><div class="lbl" id="s-tippp-lbl">人均小费</div></div>
+        <div class="stat"><div class="val" id="s-tip">--</div><div class="lbl" id="s-tip-lbl">Tip Amount</div></div>
+        <div class="stat"><div class="val" id="s-total">--</div><div class="lbl" id="s-total-lbl">Total</div></div>
+        <div class="stat"><div class="val" id="s-billpp">--</div><div class="lbl" id="s-billpp-lbl">Bill / Person</div></div>
+        <div class="stat"><div class="val" id="s-tippp">--</div><div class="lbl" id="s-tippp-lbl">Tip / Person</div></div>
       </div>
       <div class="bar-wrap">
-        <div class="bar-info"><span id="b-bill">消费 0%</span><span id="b-tip">小费 0%</span></div>
+        <div class="bar-info"><span id="b-bill">Bill </span><span id="b-tip">Tip </span></div>
         <div class="bar"><div class="bar-bill" id="barBill"></div><div class="bar-tip" id="barTip"></div></div>
       </div>
       <div class="tip" id="r-tip"></div>
@@ -616,7 +629,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">小费比例与分账仅供参考，实际以餐厅账单为准</p>
+<p id="t-footer">Tip & split estimates only. Always follow your restaurant bill.</p>
 </footer>
 
 <script>

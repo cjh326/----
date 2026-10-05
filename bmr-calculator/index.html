@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>BMR &amp; TDEE Calculator - Free Online Calculator</title>
 <meta name="description" content="Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/bmr-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="BMR &amp; TDEE Calculator - Free Online Calculator">
 <meta property="og:description" content="Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.">
 <meta property="og:url" content="https://tools.example.com/bmr-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/bmr-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/bmr-calculator.png">
+<meta name="twitter:image:alt" content="BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"BMR & TDEE Calculator","description":"Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.","url":"https://tools.example.com/bmr-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -387,6 +393,13 @@
   }
   .stat-grid .stat.full { grid-column: 1 / -1; }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between BMR and TDEE?","acceptedAnswer":{"@type":"Answer","text":"BMR is the calories your body burns at complete rest to stay alive. TDEE is your total daily burn including exercise and normal movement — it is BMR multiplied by an activity factor."}},{"@type":"Question","name":"Which formula does this calculator use?","acceptedAnswer":{"@type":"Answer","text":"It uses the Mifflin-St Jeor equation, which is widely regarded as one of the most accurate for estimating resting energy needs in healthy adults."}},{"@type":"Question","name":"How many calories should I eat to lose fat or gain muscle?","acceptedAnswer":{"@type":"Answer","text":"A common approach is to eat about 500 kcal below your TDEE to lose fat, or about 300 kcal above it to build muscle. Adjust gradually based on your results."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"BMR & TDEE Calculator","item":"https://tools.example.com/bmr-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
@@ -394,45 +407,45 @@
 
 <div class="card">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 6 7 8.5 7 12.5a5 5 0 0 0 10 0C17 8.5 15 6 12 2Z"/><path d="M12 9c-1 1.5-2 2.5-2 4a2 2 0 0 0 4 0c0-1.5-1-2.5-2-4Z"/></svg></div>
-  <h1 id="t-title">基础代谢与每日消耗计算器</h1>
-  <p class="subtitle" id="t-sub">用 Mifflin-St Jeor 公式计算 BMR 与 TDEE，规划减脂 / 增肌热量</p>
+  <h1 id="t-title">BMR & TDEE Calculator</h1>
+  <p class="subtitle" id="t-sub">Estimate BMR and TDEE with the Mifflin-St Jeor equation to plan cutting or bulking calories</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="14" r="5"/><path d="M14 10l6-6M15 4h5v5"/></svg></span><span id="l-gender">性别</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="14" r="5"/><path d="M14 10l6-6M15 4h5v5"/></svg></span><span id="l-gender">Gender</span></span>
       </label>
       <div class="seg" id="genderSeg">
-        <button data-gender="male" class="active" id="gMale">男</button>
-        <button data-gender="female" id="gFemale">女</button>
+        <button data-gender="male" class="active" id="gMale">Male</button>
+        <button data-gender="female" id="gFemale">Female</button>
       </div>
     </div>
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span id="l-unit">单位</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span id="l-unit">Units</span></span>
       </label>
       <div class="seg" id="unitSeg">
-        <button data-unit="metric" class="active" id="segMetric">公制</button>
-        <button data-unit="imperial" id="segImperial">英制</button>
+        <button data-unit="metric" class="active" id="segMetric">Metric</button>
+        <button data-unit="imperial" id="segImperial">Imperial</button>
       </div>
     </div>
 
     <div class="field" id="f-age">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/></svg></span><span id="l-age">年龄</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/></svg></span><span id="l-age">Age</span></span>
       </label>
       <div class="input-wrap">
         <input id="age" type="number" inputmode="numeric" min="10" max="120" placeholder="25">
-        <span class="unit" id="u-age">岁</span>
+        <span class="unit" id="u-age">yrs</span>
       </div>
-      <p class="err-msg" id="e-age">请输入有效年龄 (10-120)</p>
+      <p class="err-msg" id="e-age">Enter a valid age (10-120)</p>
     </div>
 
     <div class="field" id="f-height">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1"/><path d="M7 8v3M11 8v3M15 8v3M19 8v3"/></svg></span><span id="l-height">身高</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1"/><path d="M7 8v3M11 8v3M15 8v3M19 8v3"/></svg></span><span id="l-height">Height</span></span>
       </label>
       <div class="input-wrap" id="metricHeight">
         <input id="heightCm" type="number" inputmode="decimal" min="50" max="272" placeholder="170">
@@ -448,12 +461,12 @@
           <span class="unit" id="u-heightIn">in</span>
         </div>
       </div>
-      <p class="err-msg" id="e-height">请输入有效身高</p>
+      <p class="err-msg" id="e-height">Enter a valid height (metric 50-272cm / imperial 1-9ft)</p>
     </div>
 
     <div class="field" id="f-weight">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M6 12h12"/><rect x="2" y="6" width="2" height="12" rx="1"/><rect x="20" y="6" width="2" height="12" rx="1"/></svg></span><span id="l-weight">体重</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M6 12h12"/><rect x="2" y="6" width="2" height="12" rx="1"/><rect x="20" y="6" width="2" height="12" rx="1"/></svg></span><span id="l-weight">Weight</span></span>
       </label>
       <div class="input-wrap" id="metricWeight">
         <input id="weightKg" type="number" inputmode="decimal" min="10" max="500" placeholder="70">
@@ -463,36 +476,36 @@
         <input id="weightLb" type="number" inputmode="decimal" min="20" max="1100" placeholder="154">
         <span class="unit" id="u-weightLb">lb</span>
       </div>
-      <p class="err-msg" id="e-weight">请输入有效体重</p>
+      <p class="err-msg" id="e-weight">Enter a valid weight (metric 10-500kg / imperial 20-1100lb)</p>
     </div>
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><span id="l-activity">活动水平</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><span id="l-activity">Activity Level</span></span>
       </label>
       <div class="seg" id="activitySeg">
-        <button data-act="1.2" class="active" id="actSed">久坐</button>
-        <button data-act="1.375" id="actLight">轻度</button>
-        <button data-act="1.55" id="actMod">中度</button>
-        <button data-act="1.725" id="actActive">活跃</button>
-        <button data-act="1.9" id="actVActive">非常活跃</button>
+        <button data-act="1.2" class="active" id="actSed">Sedentary</button>
+        <button data-act="1.375" id="actLight">Light</button>
+        <button data-act="1.55" id="actMod">Moderate</button>
+        <button data-act="1.725" id="actActive">Active</button>
+        <button data-act="1.9" id="actVActive">Very Active</button>
       </div>
     </div>
 
-    <button class="btn-main" id="btnCalc">计算 TDEE</button>
+    <button class="btn-main" id="btnCalc">Calculate TDEE</button>
   </div>
 
   <div class="col-right">
     <div class="result" id="result">
       <div class="hero-num">
-        <div class="lbl" id="r-lbl">每日总消耗 TDEE</div>
+        <div class="lbl" id="r-lbl">Total Daily Energy Expenditure</div>
         <div class="big" id="r-tdee">--</div>
-        <div class="sub" id="r-sub">请填写信息后计算</div>
+        <div class="sub" id="r-sub">Fill in your details to calculate</div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-bmr">--</div><div class="lbl" id="s-bmr-lbl">基础代谢 BMR</div></div>
-        <div class="stat"><div class="val" id="s-cut">--</div><div class="lbl" id="s-cut-lbl">减脂参考热量 (−500)</div></div>
-        <div class="stat full"><div class="val" id="s-bulk">--</div><div class="lbl" id="s-bulk-lbl">增肌参考热量 (+300)</div></div>
+        <div class="stat"><div class="val" id="s-bmr">--</div><div class="lbl" id="s-bmr-lbl">BMR</div></div>
+        <div class="stat"><div class="val" id="s-cut">--</div><div class="lbl" id="s-cut-lbl">Cut target (−500)</div></div>
+        <div class="stat full"><div class="val" id="s-bulk">--</div><div class="lbl" id="s-bulk-lbl">Bulk target (+300)</div></div>
       </div>
       <div class="tip" id="r-tip"></div>
     </div>
@@ -509,7 +522,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">基于 Mifflin-St Jeor 公式，结果仅供参考，不构成医疗建议</p>
+<p id="t-footer">Based on the Mifflin-St Jeor equation. Estimates only, not medical advice.</p>
 </footer>
 
 <script>

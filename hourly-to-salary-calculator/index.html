@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hourly to Salary Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>Hourly to Salary Calculator - Free Online Calculator</title>
 <meta name="description" content="Free hourly to salary calculator: convert your hourly wage to annual, monthly, weekly or biweekly income for any work schedule.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/hourly-to-salary-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Hourly to Salary Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="Hourly to Salary Calculator - Free Online Calculator">
 <meta property="og:description" content="Free hourly to salary calculator: convert your hourly wage to annual, monthly, weekly or biweekly income for any work schedule.">
 <meta property="og:url" content="https://tools.example.com/hourly-to-salary-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/hourly-to-salary-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hourly to Salary Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/hourly-to-salary-calculator.png">
+<meta name="twitter:image:alt" content="Hourly to Salary Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Hourly to Salary Calculator","description":"Free hourly to salary calculator: convert your hourly wage to annual, monthly, weekly or biweekly income for any work schedule.","url":"https://tools.example.com/hourly-to-salary-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -376,19 +382,26 @@
     h1 { font-size: 22px; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert hourly pay to annual salary?","acceptedAnswer":{"@type":"Answer","text":"Annual income = hourly rate × hours per week × weeks per year. The calculator uses a standard 40-hour, 52-week year, or your own schedule."}},{"@type":"Question","name":"What about unpaid time off and holidays?","acceptedAnswer":{"@type":"Answer","text":"If you do not get paid vacation, use fewer weeks per year (for example 50) to reflect your real income."}},{"@type":"Question","name":"Is this gross or net income?","acceptedAnswer":{"@type":"Answer","text":"All results are gross income before tax and deductions. Your take-home pay will be lower."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"Hourly to Salary Calculator","item":"https://tools.example.com/hourly-to-salary-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
 <button class="lang-btn" id="langBtn">EN</button>
 
 <div class="card">
-  <h1 id="t-title">时薪转年薪计算器</h1>
-  <p class="subtitle" id="t-sub">根据时薪与假期，快速换算月薪和年薪</p>
+  <h1 id="t-title">Hourly to Salary Calculator</h1>
+  <p class="subtitle" id="t-sub">Convert your hourly rate to monthly & annual salary</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
-      <label><span class="label-icon" style="--ic:#2f80ed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-currency">货币</span></label>
+      <label><span class="label-icon" style="--ic:#2f80ed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-currency">Currency</span></label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
         <button data-cur="€" id="c-euro">€ EUR</button>
@@ -399,70 +412,70 @@
 
     <div class="grid2">
       <div class="field">
-        <label><span class="label-icon" style="--ic:#0ba360"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">时薪</span></label>
+        <label><span class="label-icon" style="--ic:#0ba360"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">Hourly Rate</span></label>
         <div class="input-wrap">
           <input id="rate" type="number" inputmode="decimal" min="1" max="500" placeholder="25">
           <span class="unit" id="u-rate">/hr</span>
         </div>
-        <p class="err-msg" id="e-rate">请输入有效时薪 (1-500)</p>
+        <p class="err-msg" id="e-rate">Enter a valid hourly rate (1-500)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#56ccf2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-hours">每周工时</span></label>
+        <label><span class="label-icon" style="--ic:#56ccf2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-hours">Hours / Week</span></label>
         <div class="input-wrap">
           <input id="hours" type="number" inputmode="numeric" min="1" max="168" placeholder="40">
           <span class="unit" id="u-hours">h</span>
         </div>
-        <p class="err-msg" id="e-hours">请输入有效工时 (1-168)</p>
+        <p class="err-msg" id="e-hours">Enter valid hours (1-168)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#c77a1a"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6c0 4 2.5 5.5 2.5 9h7c0-3.5 2.5-5 2.5-9a6 6 0 0 0-6-6z"/><path d="M10 3h4"/></svg></span><span id="l-vacation">假期周数</span></label>
+        <label><span class="label-icon" style="--ic:#c77a1a"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6c0 4 2.5 5.5 2.5 9h7c0-3.5 2.5-5 2.5-9a6 6 0 0 0-6-6z"/><path d="M10 3h4"/></svg></span><span id="l-vacation">Vacation Weeks</span></label>
         <div class="input-wrap">
           <input id="vacation" type="number" inputmode="numeric" min="0" max="52" placeholder="2">
-          <span class="unit" id="u-vacation">周</span>
+          <span class="unit" id="u-vacation">wk</span>
         </div>
-        <p class="err-msg" id="e-vacation">请输入有效假期 (0-52)</p>
+        <p class="err-msg" id="e-vacation">Enter valid vacation (0-52)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#7b8a99"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg></span><span id="l-tax">预估税率（可选）</span></label>
+        <label><span class="label-icon" style="--ic:#7b8a99"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg></span><span id="l-tax">Est. Tax Rate (optional)</span></label>
         <div class="input-wrap">
           <input id="tax" type="number" inputmode="numeric" min="0" max="90" placeholder="0">
           <span class="unit" id="u-tax">%</span>
         </div>
-        <p class="err-msg" id="e-tax">请输入有效税率 (0-90)</p>
+        <p class="err-msg" id="e-tax">Enter a valid tax rate (0-90)</p>
       </div>
     </div>
 
     <div class="field">
-      <label id="l-vac-pay">假期类型</label>
+      <label id="l-vac-pay">Vacation Type</label>
       <div class="seg" id="vacSeg">
-        <button data-pay="1" class="active" id="v-paid">带薪假期</button>
-        <button data-pay="0" id="v-unpaid">无薪假期</button>
+        <button data-pay="1" class="active" id="v-paid">Paid</button>
+        <button data-pay="0" id="v-unpaid">Unpaid</button>
       </div>
     </div>
 
-    <button class="btn-main" id="btnCalc">计算薪酬</button>
+    <button class="btn-main" id="btnCalc">Calculate Salary</button>
   </div>
 
   <div class="col-right">
     <div class="result" id="result">
       <div class="hero-num">
-        <div class="lbl" id="r-lbl">税前年薪</div>
+        <div class="lbl" id="r-lbl">Gross Annual Salary</div>
         <div class="big"><span id="r-annual">--</span></div>
-        <div class="sub" id="r-sub">≈ 月薪 -- · 周薪 --</div>
+        <div class="sub" id="r-sub">≈ </div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-monthly">--</div><div class="lbl" id="s-monthly-lbl">月薪</div></div>
-        <div class="stat"><div class="val" id="s-weekly">--</div><div class="lbl" id="s-weekly-lbl">周薪</div></div>
-        <div class="stat"><div class="val" id="s-eff">--</div><div class="lbl" id="s-eff-lbl">有效时薪</div></div>
-        <div class="stat"><div class="val" id="s-weeks">--</div><div class="lbl" id="s-weeks-lbl">年工作周数</div></div>
+        <div class="stat"><div class="val" id="s-monthly">--</div><div class="lbl" id="s-monthly-lbl">Monthly</div></div>
+        <div class="stat"><div class="val" id="s-weekly">--</div><div class="lbl" id="s-weekly-lbl">Weekly</div></div>
+        <div class="stat"><div class="val" id="s-eff">--</div><div class="lbl" id="s-eff-lbl">Effective Hourly</div></div>
+        <div class="stat"><div class="val" id="s-weeks">--</div><div class="lbl" id="s-weeks-lbl">Working Weeks/Year</div></div>
       </div>
       <div class="net-box" id="netBox" style="display:none">
-        <div id="net-title">税后收入</div>
-        <div class="stat"><div class="val" id="s-net-monthly">--</div><div class="lbl" id="s-net-monthly-lbl">税后月薪</div></div>
-        <div class="stat"><div class="val" id="s-net-annual">--</div><div class="lbl" id="s-net-annual-lbl">税后年薪</div></div>
+        <div id="net-title">After Tax (Net)</div>
+        <div class="stat"><div class="val" id="s-net-monthly">--</div><div class="lbl" id="s-net-monthly-lbl">Net Monthly</div></div>
+        <div class="stat"><div class="val" id="s-net-annual">--</div><div class="lbl" id="s-net-annual-lbl">Net Annual</div></div>
       </div>
       <div class="bar-wrap">
-        <div class="bar-info"><span id="b-paid">工作 0 周</span><span id="b-pct">0%</span><span id="b-vac">假期 0 周</span></div>
+        <div class="bar-info"><span id="b-paid">Working </span><span id="b-pct">0%</span><span id="b-vac">Vacation </span></div>
         <div class="bar"><div class="bar-paid" id="barPaid"></div><div class="bar-vac" id="barVac"></div></div>
       </div>
       <div class="tip" id="r-tip"></div>
@@ -480,7 +493,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">估算仅供参考，不含加班、奖金、社保与地区税率差异</p>
+<p id="t-footer">Estimates only. Excludes overtime, bonuses, social security and regional tax differences.</p>
 </footer>
 
 <script>

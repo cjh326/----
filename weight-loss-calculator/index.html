@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Weight Loss Calorie Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>Weight Loss Calorie Calculator - Free Online Calculator</title>
 <meta name="description" content="Free weight loss calorie calculator: estimate the daily calories needed to reach your target weight based on age, gender, height, weight and activity level.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/weight-loss-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Weight Loss Calorie Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="Weight Loss Calorie Calculator - Free Online Calculator">
 <meta property="og:description" content="Free weight loss calorie calculator: estimate the daily calories needed to reach your target weight based on age, gender, height, weight and activity level.">
 <meta property="og:url" content="https://tools.example.com/weight-loss-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/weight-loss-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Weight Loss Calorie Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/weight-loss-calculator.png">
+<meta name="twitter:image:alt" content="Weight Loss Calorie Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Weight Loss Calorie Calculator","description":"Free weight loss calorie calculator: estimate the daily calories needed to reach your target weight based on age, gender, height, weight and activity level.","url":"https://tools.example.com/weight-loss-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -365,90 +371,97 @@
     h1 { font-size: 22px; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many calories should I eat to lose weight?","acceptedAnswer":{"@type":"Answer","text":"Your total daily energy expenditure (TDEE) is estimated from your age, gender, height, weight and activity level. Eating about 500 kcal below it typically loses about 0.5 kg (1 lb) per week."}},{"@type":"Question","name":"What is a safe calorie deficit?","acceptedAnswer":{"@type":"Answer","text":"A deficit of 300–500 kcal per day is generally considered safe and sustainable. Very large deficits can slow your metabolism and cause muscle loss."}},{"@type":"Question","name":"How do I lose fat and not muscle?","acceptedAnswer":{"@type":"Answer","text":"Combine a moderate deficit with enough protein and strength training to preserve lean muscle while losing body fat."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"Weight Loss Calorie Calculator","item":"https://tools.example.com/weight-loss-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
 <button class="lang-btn" id="langBtn">EN</button>
 
 <div class="card">
-  <h1 id="t-title">减肥热量计算器</h1>
-  <p class="subtitle" id="t-sub">科学计算每日所需摄入热量，助力健康减重</p>
+  <h1 id="t-title">Weight Loss Calorie Calculator</h1>
+  <p class="subtitle" id="t-sub">Calculate your daily calorie intake scientifically</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="seg" id="regionSeg">
-      <button data-region="east" class="active" id="r-east">东亚体型</button>
-      <button data-region="west" id="r-west">西方体型</button>
+      <button data-region="east" class="active" id="r-east">East Asian</button>
+      <button data-region="west" id="r-west">Western</button>
     </div>
 
     <div class="seg" id="genderSeg">
-      <button data-gender="male" class="active" id="g-male">男性</button>
-      <button data-gender="female" id="g-female">女性</button>
+      <button data-gender="male" class="active" id="g-male">Male</button>
+      <button data-gender="female" id="g-female">Female</button>
     </div>
 
     <div class="grid2">
       <div class="field">
-        <label><span class="label-icon" style="--ic:#5b8def"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/></svg></span><span id="l-age">年龄</span></label>
+        <label><span class="label-icon" style="--ic:#5b8def"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/></svg></span><span id="l-age">Age</span></label>
         <div class="input-wrap">
           <input id="age" type="number" inputmode="numeric" min="1" max="120" placeholder="25">
-          <span class="unit" id="u-age">岁</span>
+          <span class="unit" id="u-age">yrs</span>
         </div>
-        <p class="err-msg" id="e-age">请输入有效年龄 (1-120)</p>
+        <p class="err-msg" id="e-age">Enter a valid age (1-120)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#9b59b6"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8v8M12 8v8M16 8v8"/></svg></span><span id="l-height">身高</span></label>
+        <label><span class="label-icon" style="--ic:#9b59b6"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8v8M12 8v8M16 8v8"/></svg></span><span id="l-height">Height</span></label>
         <div class="input-wrap">
           <input id="height" type="number" inputmode="decimal" min="80" max="250" placeholder="170">
           <span class="unit" id="u-height">cm</span>
         </div>
-        <p class="err-msg" id="e-height">请输入有效身高 (80-250cm)</p>
+        <p class="err-msg" id="e-height">Enter a valid height (80-250cm)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#ff8a5c"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M6 12h12"/><rect x="2" y="6" width="2" height="12" rx="1"/><rect x="20" y="6" width="2" height="12" rx="1"/></svg></span><span id="l-weight">当前体重</span></label>
+        <label><span class="label-icon" style="--ic:#ff8a5c"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M6 12h12"/><rect x="2" y="6" width="2" height="12" rx="1"/><rect x="20" y="6" width="2" height="12" rx="1"/></svg></span><span id="l-weight">Current Weight</span></label>
         <div class="input-wrap">
           <input id="weight" type="number" inputmode="decimal" min="30" max="300" placeholder="70">
           <span class="unit" id="u-weight">kg</span>
         </div>
-        <p class="err-msg" id="e-weight">请输入有效体重 (30-300kg)</p>
+        <p class="err-msg" id="e-weight">Enter a valid weight (30-300kg)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#4caf50"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><span id="l-target">目标体重</span></label>
+        <label><span class="label-icon" style="--ic:#4caf50"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><span id="l-target">Target Weight</span></label>
         <div class="input-wrap">
           <input id="target" type="number" inputmode="decimal" min="30" max="300" placeholder="60">
           <span class="unit" id="u-target">kg</span>
         </div>
-        <p class="err-msg" id="e-target">请输入有效目标体重</p>
+        <p class="err-msg" id="e-target">Enter a valid target weight</p>
       </div>
     </div>
 
     <div class="field">
-      <label id="l-activity">活动水平</label>
+      <label id="l-activity">Activity Level</label>
       <div class="seg" id="activitySeg">
-        <button data-act="1.2" class="active" id="a-low">久坐</button>
-        <button data-act="1.375" id="a-light">轻度</button>
-        <button data-act="1.55" id="a-moderate">中度</button>
-        <button data-act="1.725" id="a-high">高强度</button>
+        <button data-act="1.2" class="active" id="a-low">Sedentary</button>
+        <button data-act="1.375" id="a-light">Light</button>
+        <button data-act="1.55" id="a-moderate">Moderate</button>
+        <button data-act="1.725" id="a-high">Very Active</button>
       </div>
     </div>
 
-    <button class="btn-main" id="btnCalc">开始计算</button>
+    <button class="btn-main" id="btnCalc">Calculate</button>
   </div>
 
   <div class="col-right">
     <div class="result" id="result">
       <div class="hero-num">
-        <div class="lbl" id="r-lbl">每日建议摄入热量</div>
+        <div class="lbl" id="r-lbl">Recommended Daily Intake</div>
         <div class="big"><span id="r-cal">--</span><span style="font-size:20px" id="r-unit"> kcal</span></div>
-        <div class="sub" id="r-range">合理范围 1500 ~ 2000 kcal</div>
+        <div class="sub" id="r-range">Healthy range </div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-bmr">--</div><div class="lbl" id="s-bmr-lbl">基础代谢 (BMR)</div></div>
-        <div class="stat"><div class="val" id="s-tdee">--</div><div class="lbl" id="s-tdee-lbl">每日消耗 (TDEE)</div></div>
+        <div class="stat"><div class="val" id="s-bmr">--</div><div class="lbl" id="s-bmr-lbl">BMR</div></div>
+        <div class="stat"><div class="val" id="s-tdee">--</div><div class="lbl" id="s-tdee-lbl">TDEE</div></div>
         <div class="stat"><div class="val" id="s-bmi">--</div><div class="lbl" id="s-bmi-lbl">BMI</div></div>
-        <div class="stat"><div class="val" id="s-loss">--</div><div class="lbl" id="s-loss-lbl">预计周减重</div></div>
+        <div class="stat"><div class="val" id="s-loss">--</div><div class="lbl" id="s-loss-lbl">Weekly Loss</div></div>
       </div>
       <div class="bar-wrap">
-        <div class="bar-info"><span id="b-start">当前 0 kg</span><span id="b-pct">0%</span><span id="b-end">目标 0 kg</span></div>
+        <div class="bar-info"><span id="b-start">Now </span><span id="b-pct">0%</span><span id="b-end">Goal </span></div>
         <div class="bar"><div class="bar-fill" id="barFill"></div></div>
       </div>
       <div class="tip" id="r-tip"></div>
@@ -466,7 +479,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">计算基于 Mifflin-St Jeor 公式，仅供参考，不构成医疗建议</p>
+<p id="t-footer">Based on the Mifflin-St Jeor formula with an East Asian correction factor. For reference only, not medical advice.</p>
 </footer>
 
 <script>

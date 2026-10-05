@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profit Calculator - Free Online Calculator | Smart Tool Hub</title>
+<title>Profit Calculator - Free Online Calculator</title>
 <meta name="description" content="Free profit calculator: instantly compute profit, profit margin and markup for any product or sale.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tools.example.com/profit-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Smart Tool Hub">
-<meta property="og:title" content="Profit Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:title" content="Profit Calculator - Free Online Calculator">
 <meta property="og:description" content="Free profit calculator: instantly compute profit, profit margin and markup for any product or sale.">
 <meta property="og:url" content="https://tools.example.com/profit-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tools.example.com/assets/og/profit-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Profit Calculator - Free Online Calculator | Smart Tool Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tools.example.com/assets/og/profit-calculator.png">
+<meta name="twitter:image:alt" content="Profit Calculator - Free Online Calculator | Smart Tool Hub">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Profit Calculator","description":"Free profit calculator: instantly compute profit, profit margin and markup for any product or sale.","url":"https://tools.example.com/profit-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
 </script>
@@ -386,6 +392,13 @@
     .grid2 { grid-template-columns: 1fr; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between margin and markup?","acceptedAnswer":{"@type":"Answer","text":"Margin is profit as a percentage of the selling price; markup is profit as a percentage of the cost. The two numbers are not the same."}},{"@type":"Question","name":"How do I set my retail price?","acceptedAnswer":{"@type":"Answer","text":"Add your desired markup to the cost: retail price = cost × (1 + markup%). Many businesses use a 50–100% markup depending on the industry."}},{"@type":"Question","name":"Does the calculator include taxes and fees?","acceptedAnswer":{"@type":"Answer","text":"No. Enter the net cost and selling price, then add taxes, shipping and transaction fees yourself for a fully loaded margin."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.example.com/"},{"@type":"ListItem","position":2,"name":"Profit Calculator","item":"https://tools.example.com/profit-calculator/"}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#4f46e5">
 </head>
 <body>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
@@ -393,14 +406,14 @@
 
 <div class="card">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg></div>
-  <h1 id="t-title">利润计算器</h1>
-  <p class="subtitle" id="t-sub">扣除平台交易费、刊登费和支付手续费，一键算出净利润率</p>
+  <h1 id="t-title">Profit Calculator</h1>
+  <p class="subtitle" id="t-sub">Deduct platform, listing & payment fees to find your net margin</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">货币</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
       </label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
@@ -413,109 +426,109 @@
     <div class="grid2">
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-price">预计售价</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-price">Selling Price</span></span>
         </label>
         <div class="input-wrap">
           <input id="price" type="number" inputmode="decimal" min="0.5" max="100000" placeholder="39.99">
           <span class="unit" id="u-price">$</span>
         </div>
-        <p class="err-msg" id="e-price">请输入有效售价 (0.5-100,000)</p>
+        <p class="err-msg" id="e-price">Enter a valid price (0.5-100,000)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-cost">商品成本</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-cost">Product Cost</span></span>
         </label>
         <div class="input-wrap">
           <input id="cost" type="number" inputmode="decimal" min="0" max="100000" placeholder="15.00">
           <span class="unit" id="u-cost">$</span>
         </div>
-        <p class="err-msg" id="e-cost">请输入有效成本 (0-100,000)</p>
+        <p class="err-msg" id="e-cost">Enter a valid cost (0-100,000)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20 6L3 12l6 2 2 6 2.5-6"/><path d="M9 14l3-3"/></svg></span><span id="l-ship">运费</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20 6L3 12l6 2 2 6 2.5-6"/><path d="M9 14l3-3"/></svg></span><span id="l-ship">Shipping Fee</span></span>
         </label>
         <div class="input-wrap">
           <input id="ship" type="number" inputmode="decimal" min="0" max="100000" placeholder="6.50">
           <span class="unit" id="u-ship">$</span>
         </div>
-        <p class="err-msg" id="e-ship">请输入有效运费 (0-100,000)</p>
+        <p class="err-msg" id="e-ship">Enter a valid shipping fee (0-100,000)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M6 10h4v4H6z"/></svg></span><span id="l-listing">刊登费</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M6 10h4v4H6z"/></svg></span><span id="l-listing">Listing Fee</span></span>
         </label>
         <div class="input-wrap">
           <input id="listing" type="number" inputmode="decimal" min="0" max="100000" placeholder="0.30">
           <span class="unit" id="u-listing">$</span>
         </div>
-        <p class="err-msg" id="e-listing">请输入有效刊登费 (0-100,000)</p>
+        <p class="err-msg" id="e-listing">Enter a valid listing fee (0-100,000)</p>
       </div>
     </div>
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-plat">平台交易费率</span></span>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-plat">Platform Fee %</span></span>
       </label>
       <div class="seg" id="platSeg" style="margin-bottom:8px">
         <button data-plat="6.5">6.5% Etsy</button>
         <button data-plat="12.9" class="active">12.9% eBay</button>
         <button data-plat="15">15% Amazon</button>
-        <button data-plat="8">8% 自定义</button>
+        <button data-plat="8">8% Custom</button>
       </div>
       <div class="input-wrap">
         <input id="plat" type="number" inputmode="decimal" min="0" max="60" placeholder="12.9">
         <span class="unit" id="u-plat">%</span>
       </div>
-      <p class="err-msg" id="e-plat">请输入有效费率 (0-60)</p>
+      <p class="err-msg" id="e-plat">Enter a valid fee % (0-60)</p>
     </div>
 
     <div class="grid2">
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-paypct">支付费率</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-paypct">Payment Fee %</span></span>
         </label>
         <div class="input-wrap">
           <input id="paypct" type="number" inputmode="decimal" min="0" max="10" placeholder="2.9">
           <span class="unit" id="u-paypct">%</span>
         </div>
-        <p class="err-msg" id="e-paypct">请输入有效费率 (0-10)</p>
+        <p class="err-msg" id="e-paypct">Enter a valid fee % (0-10)</p>
       </div>
       <div class="field">
         <label>
-          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span><span id="l-payflat">支付固定费</span></span>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span><span id="l-payflat">Payment Fixed Fee</span></span>
         </label>
         <div class="input-wrap">
           <input id="payflat" type="number" inputmode="decimal" min="0" max="100" placeholder="0.30">
           <span class="unit" id="u-payflat">$</span>
         </div>
-        <p class="err-msg" id="e-payflat">请输入有效固定费 (0-100)</p>
+        <p class="err-msg" id="e-payflat">Enter a valid fixed fee (0-100)</p>
       </div>
     </div>
 
-    <button class="btn-main" id="btnCalc">计算净利润</button>
+    <button class="btn-main" id="btnCalc">Calculate Profit</button>
   </div>
 
   <div class="col-right">
     <div class="result" id="result">
       <div class="hero-num">
-        <div class="lbl" id="r-lbl">净利润</div>
+        <div class="lbl" id="r-lbl">Net Profit</div>
         <div class="big" id="r-profit">--</div>
-        <div class="sub" id="r-sub">利润率 --</div>
+        <div class="sub" id="r-sub">Margin </div>
       </div>
       <div class="stat-grid">
-        <div class="stat"><div class="val" id="s-rev">--</div><div class="lbl" id="s-rev-lbl">销售额</div></div>
-        <div class="stat"><div class="val" id="s-margin">--</div><div class="lbl" id="s-margin-lbl">净利润率</div></div>
-        <div class="stat"><div class="val" id="s-break">--</div><div class="lbl" id="s-break-lbl">保本售价</div></div>
-        <div class="stat"><div class="val" id="s-fees">--</div><div class="lbl" id="s-fees-lbl">总平台费用</div></div>
+        <div class="stat"><div class="val" id="s-rev">--</div><div class="lbl" id="s-rev-lbl">Revenue</div></div>
+        <div class="stat"><div class="val" id="s-margin">--</div><div class="lbl" id="s-margin-lbl">Net Margin</div></div>
+        <div class="stat"><div class="val" id="s-break">--</div><div class="lbl" id="s-break-lbl">Break-even</div></div>
+        <div class="stat"><div class="val" id="s-fees">--</div><div class="lbl" id="s-fees-lbl">Total Platform Fees</div></div>
       </div>
       <div class="fee-list" id="feeList">
-        <div class="fee-row"><span id="fb-cost-lbl">商品成本</span><span class="amt" id="fb-cost">--</span></div>
-        <div class="fee-row"><span id="fb-ship-lbl">运费</span><span class="amt" id="fb-ship">--</span></div>
-        <div class="fee-row"><span id="fb-plat-lbl">平台交易费</span><span class="amt" id="fb-plat">--</span></div>
-        <div class="fee-row"><span id="fb-pay-lbl">支付手续费</span><span class="amt" id="fb-pay">--</span></div>
-        <div class="fee-row"><span id="fb-list-lbl">刊登费</span><span class="amt" id="fb-list">--</span></div>
-        <div class="fee-row total"><span id="fb-net-lbl">净利润</span><span class="amt" id="fb-net">--</span></div>
+        <div class="fee-row"><span id="fb-cost-lbl">Product Cost</span><span class="amt" id="fb-cost">--</span></div>
+        <div class="fee-row"><span id="fb-ship-lbl">Shipping</span><span class="amt" id="fb-ship">--</span></div>
+        <div class="fee-row"><span id="fb-plat-lbl">Platform Fee</span><span class="amt" id="fb-plat">--</span></div>
+        <div class="fee-row"><span id="fb-pay-lbl">Payment Fee</span><span class="amt" id="fb-pay">--</span></div>
+        <div class="fee-row"><span id="fb-list-lbl">Listing Fee</span><span class="amt" id="fb-list">--</span></div>
+        <div class="fee-row total"><span id="fb-net-lbl">Net Profit</span><span class="amt" id="fb-net">--</span></div>
       </div>
       <div class="bar-wrap">
         <div class="bar" id="compBar"></div>
@@ -535,7 +548,7 @@
 <a href="../cookie-policy/">Cookie Policy</a>
 <a href="../terms/">Terms &amp; Disclaimer</a>
 </nav>
-<p id="t-footer">计算结果仅供参考，实际费率以各平台规定为准</p>
+<p id="t-footer">Estimates only. Always follow your marketplace's actual fee schedule.</p>
 </footer>
 
 <script>
