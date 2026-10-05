@@ -1,0 +1,4 @@
+
+# 2) 目录页规范化：把显式 index.html 收敛到目录形式，消除重复 URL
+/index.html / 301
+/*/index.html /:splat/ 301

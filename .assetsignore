@@ -1,0 +1,11 @@
+# Cloudflare Pages 上传白名单之外的排除项（语法同 .gitignore）
+# 目的：源码与运维脚本不进线上产物，保持发布目录干净。
+.git/
+.gitignore
+.workbuddy/
+_tools/
+_backup/
+__pycache__/
+*.py
+*.pyc
+*.md
