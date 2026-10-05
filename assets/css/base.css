@@ -36,6 +36,33 @@
   box-sizing:border-box;
 }
 
+/* ---------- Narrow-screen overflow guards ---------------------------------
+   Three page families still scrolled sideways on phones because a flex row of
+   segmented buttons could neither shrink nor wrap: every button carried
+   `flex:1` (= flex-basis 0%) plus the default `min-width:auto`, so the row's
+   intrinsic width became the sum of all button min-contents and the card
+   could not shrink below it.
+     · 11 mortgage pages — .seg #typeSeg (Commercial / Provident Fund /
+       Combined) pushed aside.card to 489px (viewport 360 → 138px overflow)
+     · bmr — .seg #activitySeg (Sedentary … Very Active, five buttons) pushed
+       .col-left to 369px
+   Sizing buttons from their content (flex-basis auto) and letting the row
+   wrap removes the intrinsic minimum; grid children get min-width:0 so a card
+   can shrink below its content. Scoped to <=640px so the desktop layout —
+   where these buttons already share one row — is untouched. */
+@media (max-width:640px){
+  .seg{flex-wrap:wrap;}
+  .seg button{flex:1 1 auto;min-width:0;}
+  .layout>*{min-width:0;}
+}
+
+/* ---------- Scrollable wide tables ----------------------------------------
+   The 4-column recommendation table in life-insurance-calculator measured
+   376px and stretched the whole document to 398px. Wrapping it in
+   .table-scroll lets the table scroll by itself instead of the page. */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.table-scroll>table{min-width:100%;}
+
 /* ==========================================================================
    Smart Tool Hub — consent layer + icon system  (appended to base.css)
 
