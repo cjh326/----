@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discount Calculator - Free Online Calculator | Smart Tool Hub</title>
+<meta name="description" content="Free discount calculator: get the final price, total savings and effective discount after one or two stacked discounts and tax.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tools.example.com/discount-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="Discount Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:description" content="Free discount calculator: get the final price, total savings and effective discount after one or two stacked discounts and tax.">
+<meta property="og:url" content="https://tools.example.com/discount-calculator/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Discount Calculator","description":"Free discount calculator: get the final price, total savings and effective discount after one or two stacked discounts and tax.","url":"https://tools.example.com/discount-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+</style>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --ink: #26323f;
+    --muted: #8792a3;
+    --accent: #31507a;
+    --accent2: #5b7fa6;
+    --border: #e2e8f0;
+    --good: #2f855a;
+    --bad: #c0392b;
+    --shadow: 0 10px 30px rgba(49, 80, 122, .10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #c6cfdb; border-radius: 999px; border: 3px solid var(--bg); }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, rgba(49, 80, 122, .05), transparent 55%);
+    min-height: 100vh;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px 24px;
+    overflow-y: auto;
+  }
+  .lang-btn {
+    align-self: flex-end;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .lang-btn:hover { border-color: #c9c4ba; transform: translateY(-1px); }
+  .card {
+    width: 100%;
+    max-width: 940px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #f0eeea;
+    padding: 30px 34px;
+    margin-top: 10px;
+    animation: fadeInUp .5s ease;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .title-badge {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #eef2f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 22px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .col-left { display: flex; flex-direction: column; }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+  .col-right {
+    position: sticky;
+    top: 16px;
+    border-left: 1px solid var(--border);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seg {
+    display: flex;
+    gap: 8px;
+  }
+  .seg button {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: #fbfaf8;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all .15s ease;
+  }
+  .seg button:hover:not(.active) { background: #f3f1ec; }
+  .seg button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .field { margin-bottom: 30px; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3a3733;
+  }
+  .label-left { display: flex; align-items: center; gap: 7px; }
+  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
+  .label-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap input {
+    width: 100%;
+    padding: 12px 64px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .input-wrap input[type=number]::-webkit-outer-spin-button,
+  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-wrap input[type=number] { -moz-appearance: textfield; }
+  .input-wrap input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(49, 80, 122, .10);
+  }
+  .input-wrap input.invalid { border-color: #c0392b; }
+  .unit {
+    position: absolute;
+    right: 36px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .step-btns {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .step-btn {
+    width: 18px;
+    height: 11px;
+    border: none;
+    border-radius: 4px;
+    background: #efede8;
+    color: var(--muted);
+    font-size: 8px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background .15s, color .15s;
+  }
+  .step-btn:hover { background: var(--accent); color: #fff; }
+  .err-msg {
+    display: none;
+    color: #c0392b;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .field.has-err .err-msg { display: block; }
+  .btn-main {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background .15s, transform .15s, box-shadow .15s;
+    margin-top: 2px;
+  }
+  .btn-main:hover { background: #243a5c; box-shadow: 0 6px 16px rgba(49, 80, 122, .2); transform: translateY(-1px); }
+  .btn-main:active { transform: scale(.99); }
+  .result {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .result.shown { animation: fadeInUp .4s ease; }
+  .hero-num {
+    text-align: center;
+    padding: 20px 16px;
+    border-radius: 14px;
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+  }
+  .hero-num .big {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-num .big.good { color: var(--good); }
+  .hero-num .big.bad { color: var(--bad); }
+  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .stat {
+    text-align: center;
+    padding: 12px 6px;
+    background: #faf9f6;
+    border-radius: 10px;
+    border: 1px solid #f0eeea;
+    transition: border-color .15s;
+  }
+  .stat:hover { border-color: #d8d3c9; }
+  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .stat .val.good { color: var(--good); }
+  .stat .val.bad { color: var(--bad); }
+  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .fee-list {
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 6px 14px;
+  }
+  .fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #ece9e2;
+    color: var(--muted);
+  }
+  .fee-row:last-child { border-bottom: none; }
+  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fee-row.total { border-top: 1px solid #d8d3c9; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total span { color: var(--ink); }
+  .bar-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .bar {
+    height: 12px;
+    border-radius: 999px;
+    background: #efede8;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-seg { height: 100%; transition: width .6s ease; }
+  .bar-cost { background: #4a5568; }
+  .bar-ship { background: #718096; }
+  .bar-plat { background: #5b7fa6; }
+  .bar-pay { background: #8da8c8; }
+  .bar-list { background: #a0aec0; }
+  .bar-profit { background: var(--good); }
+  .bar-loss { background: var(--bad); }
+  .tip {
+    font-size: 12px;
+    color: var(--muted);
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    line-height: 1.6;
+  }
+  footer {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .col-right {
+      position: static;
+      border-left: none;
+      border-top: 1px solid var(--border);
+      padding-left: 0;
+      padding-top: 20px;
+    }
+    .result { display: none; }
+    .result.shown { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .card { padding: 20px 16px; }
+    h1 { font-size: 20px; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<button class="lang-btn" id="langBtn">中文</button>
+
+<div class="card">
+  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0l-7-7a2 2 0 0 1-.6-1.4V4h8.2a2 2 0 0 1 1.4.6l7 7a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg></div>
+  <h1 id="t-title">Discount Calculator</h1>
+  <p class="subtitle" id="t-sub">Enter a price and discounts to get the final price and your savings</p>
+
+  <div class="layout">
+  <div class="col-left">
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
+      </label>
+      <div class="seg" id="currencySeg">
+        <button data-cur="$" class="active" id="c-dollar">$ USD</button>
+        <button data-cur="€" id="c-euro">€ EUR</button>
+        <button data-cur="£" id="c-pound">£ GBP</button>
+        <button data-cur="¥" id="c-yuan">¥ CNY</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0l-7-7a2 2 0 0 1-.6-1.4V4h8.2a2 2 0 0 1 1.4.6l7 7a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg></span><span id="l-price">Original Price</span></span>
+      </label>
+      <div class="input-wrap">
+        <input id="price" type="number" inputmode="decimal" min="0.01" max="1000000" placeholder="99.00">
+        <span class="unit" id="u-price">$</span>
+      </div>
+      <p class="err-msg" id="e-price">Enter a valid price (0.01-1,000,000)</p>
+    </div>
+
+    <div class="grid2">
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-disc">Discount (%)</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="disc" type="number" inputmode="decimal" min="0" max="100" placeholder="20">
+          <span class="unit" id="u-disc">%</span>
+        </div>
+        <p class="err-msg" id="e-disc">Enter a valid discount (0-100)</p>
+      </div>
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M12 8v8"/><circle cx="12" cy="12" r="9"/></svg></span><span id="l-extra">Extra Discount (%)</span></span>
+        </label>
+        <div class="input-wrap">
+          <input id="extra" type="number" inputmode="decimal" min="0" max="100" placeholder="0">
+          <span class="unit" id="u-extra">%</span>
+        </div>
+        <p class="err-msg" id="e-extra">Enter a valid discount (0-100)</p>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M9 14l6-6"/><circle cx="15" cy="15" r="1"/><circle cx="9" cy="9" r="1"/><path d="M4 20l16-16"/></svg></span><span id="l-tax">Tax / VAT (%)</span></span>
+      </label>
+      <div class="input-wrap">
+        <input id="tax" type="number" inputmode="decimal" min="0" max="100" placeholder="0">
+        <span class="unit" id="u-tax">%</span>
+      </div>
+      <p class="err-msg" id="e-tax">Enter a valid tax rate (0-100)</p>
+    </div>
+
+    <button class="btn-main" id="btnCalc">Calculate Discount</button>
+  </div>
+
+  <div class="col-right">
+    <div class="result" id="result">
+      <div class="hero-num">
+        <div class="lbl" id="r-lbl">Final price (incl. tax)</div>
+        <div class="big" id="r-main">--</div>
+        <div class="sub" id="r-sub"></div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="val" id="s1">--</div><div class="lbl" id="s1-lbl">You Save</div></div>
+        <div class="stat"><div class="val" id="s2">--</div><div class="lbl" id="s2-lbl">Save %</div></div>
+        <div class="stat"><div class="val" id="s3">--</div><div class="lbl" id="s3-lbl">Price (pre-tax)</div></div>
+      </div>
+      <div class="tip" id="r-tip"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+</nav>
+<p id="t-footer">Estimates only. Subject to the seller's actual pricing.</p>
+</footer>
+
+<script>
+  var i18n = {
+    zh: {
+      title: "折扣计算器", sub: "输入原价与折扣，秒算折后到手价与节省金额",
+      currency: "货币",
+      cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      price: "原价", priceErr: "请输入有效原价 (0.01-1,000,000)",
+      disc: "折扣百分比 (%)", discErr: "请输入有效折扣 (0-100)",
+      extra: "额外折扣 (%)（可选）", extraErr: "请输入有效折扣 (0-100)",
+      tax: "税率 (%)（可选）", taxErr: "请输入有效税率 (0-100)",
+      btn: "计算折后价",
+      rLbl: "折后到手价（含税）",
+      sSave: "节省金额", sSavePct: "节省比例", sPre: "折后价（未税）",
+      subDisc: "总共优惠 ",
+      tipStart: "输入原价与折扣后自动计算。",
+      tipOk: "原价 {p}，共优惠 {savePct}%，折后到手 {final}，相当于 {z} 折。",
+      footer: "结果仅供参考，实际以商家结算为准。"
+    },
+    en: {
+      title: "Discount Calculator", sub: "Enter a price and discounts to get the final price and your savings",
+      currency: "Currency",
+      cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      price: "Original Price", priceErr: "Enter a valid price (0.01-1,000,000)",
+      disc: "Discount (%)", discErr: "Enter a valid discount (0-100)",
+      extra: "Extra Discount (%)", extraErr: "Enter a valid discount (0-100)",
+      tax: "Tax / VAT (%)", taxErr: "Enter a valid tax rate (0-100)",
+      btn: "Calculate Discount",
+      rLbl: "Final price (incl. tax)",
+      sSave: "You Save", sSavePct: "Save %", sPre: "Price (pre-tax)",
+      subDisc: "Total discount ",
+      tipStart: "Enter a price and discount to get started.",
+      tipOk: "Original {p}. You save {savePct}% and pay {final}, about {z}% of the original price.",
+      footer: "Estimates only. Subject to the seller's actual pricing."
+    }
+  };
+
+  var lang = "en";
+  var cur = "$";
+
+  function t(key) { return i18n[lang][key] || key; }
+
+  function fmt(n, dec) {
+    if (isNaN(n) || n === null) return "--";
+    var d = dec === undefined ? 2 : dec;
+    return cur + n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+  }
+  function fmtPct(n, dec) {
+    if (isNaN(n) || n === null) return "--";
+    return n.toFixed(dec === undefined ? 2 : dec) + "%";
+  }
+
+  function applyI18n() {
+    document.getElementById("t-title").textContent = t("title");
+    document.getElementById("t-sub").textContent = t("sub");
+    document.getElementById("t-footer").textContent = t("footer");
+    document.getElementById("btnCalc").textContent = t("btn");
+    document.getElementById("l-currency").textContent = t("currency");
+    document.getElementById("c-dollar").textContent = t("cDollar");
+    document.getElementById("c-euro").textContent = t("cEuro");
+    document.getElementById("c-pound").textContent = t("cPound");
+    document.getElementById("c-yuan").textContent = t("cYuan");
+    document.getElementById("l-price").textContent = t("price");
+    document.getElementById("e-price").textContent = t("priceErr");
+    document.getElementById("l-disc").textContent = t("disc");
+    document.getElementById("e-disc").textContent = t("discErr");
+    document.getElementById("l-extra").textContent = t("extra");
+    document.getElementById("e-extra").textContent = t("extraErr");
+    document.getElementById("l-tax").textContent = t("tax");
+    document.getElementById("e-tax").textContent = t("taxErr");
+    document.getElementById("r-lbl").textContent = t("rLbl");
+    document.getElementById("s1-lbl").textContent = t("sSave");
+    document.getElementById("s2-lbl").textContent = t("sSavePct");
+    document.getElementById("s3-lbl").textContent = t("sPre");
+    document.getElementById("u-price").textContent = cur;
+    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+    if (document.getElementById("result").classList.contains("shown")) calc();
+    else document.getElementById("r-tip").textContent = t("tipStart");
+  }
+
+  function setErr(id, on) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var field = el.closest ? el.closest(".field") : null;
+    if (field) field.classList.toggle("has-err", on);
+    el.classList.toggle("invalid", on);
+  }
+
+  function bindSeg(container, cb) {
+    container.querySelectorAll("button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        container.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        cb(btn);
+      });
+    });
+  }
+
+  bindSeg(document.getElementById("currencySeg"), function (btn) {
+    cur = btn.dataset.cur;
+    document.getElementById("u-price").textContent = cur;
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  });
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    lang = lang === "zh" ? "en" : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    applyI18n();
+  });
+
+  function readNum(id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isNaN(v) ? null : v;
+  }
+
+  function animateValue(el, target, duration, formatter) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (startTime === null) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      progress = 1 - Math.pow(1 - progress, 3);
+      var curVal = start + progress * (target - start);
+      el.textContent = formatter ? formatter(curVal) : curVal;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function showResult() {
+    var r = document.getElementById("result");
+    r.classList.remove("shown");
+    void r.offsetWidth;
+    r.classList.add("shown");
+  }
+
+  function calc() {
+    var price = readNum("price");
+    var disc = readNum("disc");
+    var extra = readNum("extra");
+    var tax = readNum("tax");
+    var ok = true;
+
+    var priceBad = price === null || price < 0.01 || price > 1000000;
+    var discBad = disc === null || disc < 0 || disc > 100;
+    var extraBad = extra !== null && (extra < 0 || extra > 100);
+    var taxBad = tax !== null && (tax < 0 || tax > 100);
+    setErr("price", priceBad);
+    setErr("disc", discBad);
+    setErr("extra", extraBad);
+    setErr("tax", taxBad);
+    if (priceBad || discBad || extraBad || taxBad) return;
+
+    extra = extra || 0;
+    tax = tax || 0;
+
+    var afterDisc = price * (1 - disc / 100) * (1 - extra / 100);
+    var final = afterDisc * (1 + tax / 100);
+    var save = price - afterDisc;
+    var effective = (1 - disc / 100) * (1 - extra / 100);
+    var savePct = (1 - effective) * 100;
+
+    var heroEl = document.getElementById("r-main");
+    heroEl.className = "big good";
+    animateValue(heroEl, final, 550, function (v) { return fmt(v, 2); });
+    document.getElementById("r-sub").textContent = t("subDisc") + savePct.toFixed(2) + "%";
+
+    document.getElementById("s1").textContent = fmt(save, 2);
+    document.getElementById("s2").textContent = fmtPct(savePct, 2);
+    document.getElementById("s3").textContent = fmt(afterDisc, 2);
+
+    var z = lang === "zh" ? (effective * 10).toFixed(2) : (effective * 100).toFixed(1);
+    document.getElementById("r-tip").textContent = t("tipOk")
+      .replace("{p}", fmt(price, 2))
+      .replace("{savePct}", savePct.toFixed(2))
+      .replace("{final}", fmt(final, 2))
+      .replace("{z}", z);
+
+    showResult();
+  }
+
+  function allValid() {
+    var price = readNum("price");
+    var disc = readNum("disc");
+    var extra = readNum("extra");
+    var tax = readNum("tax");
+    if (price === null || price < 0.01 || price > 1000000) return false;
+    if (disc === null || disc < 0 || disc > 100) return false;
+    if (extra !== null && (extra < 0 || extra > 100)) return false;
+    if (tax !== null && (tax < 0 || tax > 100)) return false;
+    return true;
+  }
+
+  document.getElementById("btnCalc").addEventListener("click", calc);
+
+  ["price", "disc", "extra", "tax"].forEach(function (id) {
+    document.getElementById(id).addEventListener("keydown", function (e) { if (e.key === "Enter") calc(); });
+    document.getElementById(id).addEventListener("input", function () {
+      setErr(id, false);
+      if (allValid()) calc();
+    });
+  });
+
+  function stepInput(inp, delta) {
+    var v = parseFloat(inp.value);
+    if (isNaN(v)) v = parseFloat(inp.placeholder) || 0;
+    var step = Math.abs(delta) < 1 ? 0.5 : 1;
+    inp.value = Math.round((v + delta) / step) * step;
+    inp.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+  function addSteppers(wrapId, step) {
+    var wrap = document.getElementById(wrapId).closest(".input-wrap");
+    if (!wrap) return;
+    var btns = document.createElement("div");
+    btns.className = "step-btns";
+    var up = document.createElement("button");
+    up.type = "button"; up.className = "step-btn"; up.textContent = "▲";
+    up.setAttribute("aria-label", "increase");
+    up.addEventListener("click", function () { stepInput(wrap.querySelector("input"), step); });
+    var down = document.createElement("button");
+    down.type = "button"; down.className = "step-btn"; down.textContent = "▼";
+    down.setAttribute("aria-label", "decrease");
+    down.addEventListener("click", function () { stepInput(wrap.querySelector("input"), -step); });
+    btns.appendChild(up);
+    btns.appendChild(down);
+    wrap.appendChild(btns);
+  }
+  addSteppers("price", 1);
+  addSteppers("disc", 1);
+  addSteppers("extra", 1);
+  addSteppers("tax", 0.5);
+
+  document.getElementById("r-tip").textContent = t("tipStart");
+  applyI18n();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en">
+<h2>Discount Calculator — Complete Guide</h2>
+<p>Discounts look simple until a second one is stacked on top or tax is added at the till. "Take 20% off, then an extra 10%" does not mean 30% off, and tax is usually charged on the reduced price rather than the original. This calculator combines an original price, one or more discounts and an optional tax rate so you can see the true final cost and the real saving.</p>
+<h3>What this calculator does</h3>
+<ul>
+<li>Applies a percentage discount to an original price.</li>
+<li>Stacks an extra discount multiplicatively, not additively.</li>
+<li>Adds tax or VAT after the discount has been taken.</li>
+<li>Reports the amount saved and the saving as a percentage.</li>
+</ul>
+<h3>The formulas</h3>
+<div class="formula">price after discount  =  original × (1 − d₁) × (1 − d₂)
+final price  =  price after discount × (1 + tax)
+total saving  =  original − price after discount</div>
+<p>Each discount is applied to the running price, so the second discount is smaller in cash terms than the first. The rate d is written as a decimal (20% = 0.20).</p>
+<h3>Stacked discounts and tax</h3>
+<p>The combined discount is not d₁ + d₂ but 1 − (1 − d₁)(1 − d₂). Two successive 20% discounts leave 0.8 × 0.8 = 0.64, an effective 36% off. Tax normally attaches to the discounted subtotal, so it should be added last, on the reduced price, not on the original.</p>
+<h3>A worked example</h3>
+<p>A $99 jacket has 20% off, an extra 10% coupon and 8% sales tax. After the first discount the price is 99 × 0.8 = $79.20. The extra coupon gives 79.20 × 0.9 = $71.28. Tax then adds 71.28 × 1.08 = $76.98. The total discount is 1 − (0.8 × 0.9) = 28%, and the cash saving is 99 − 71.28 = $22.02.</p>
+<table>
+<tr><th>Step</th><th>Calculation</th><th>Value</th></tr>
+<tr><td>After 20% off</td><td>99 × 0.80</td><td>$79.20</td></tr>
+<tr><td>After extra 10%</td><td>79.20 × 0.90</td><td>$71.28</td></tr>
+<tr><td>With 8% tax</td><td>71.28 × 1.08</td><td>$76.98</td></tr>
+<tr><td>Total saving</td><td>99 − 71.28</td><td>$22.02</td></tr>
+</table>
+<h3>Tips and common mistakes</h3>
+<p>Always confirm the order of operations: when a store applies tax before a discount, the final price is slightly higher. Do not add stacked percentages together, and remember that "save 28%" refers to the pre-tax saving while the checkout total includes tax. To reverse-engineer an original price from a discounted one, divide by (1 − discount) instead of subtracting.</p>
+</div>
+<div class="art-zh" hidden>
+<h2>折扣计算器完整使用指南</h2>
+<p>折扣看似简单，可一旦叠加第二重折扣、或在收银台加税就容易出错。"先打八折，再额外九折"并不等于七折，而税通常按折后价格而非原价计征。本计算器可处理原价、一重或多重折扣以及可选的税率，帮你算出真正的最终价格与实际节省金额。</p>
+<h3>这个计算器能做什么</h3>
+<ul>
+<li>按百分比对原价计算折扣。</li>
+<li>以相乘而非相加的方式叠加额外折扣。</li>
+<li>在折扣之后再加税或增值税。</li>
+<li>给出节省金额以及节省百分比。</li>
+</ul>
+<h3>公式</h3>
+<div class="formula">折后价  =  原价 × (1 − d₁) × (1 − d₂)
+最终价  =  折后价 × (1 + 税率)
+总共节省  =  原价 − 折后价</div>
+<p>每一重折扣都作用在当时的现价上，因此第二重折扣在金额上比第一重更少。折扣率 d 以小数表示（20% = 0.20）。</p>
+<h3>折上折与含税</h3>
+<p>叠加后的折扣不是 d₁ + d₂，而是 1 − (1 − d₁)(1 − d₂)。连续两次八折后剩下 0.8 × 0.8 = 0.64，相当于实际省下 36%。税一般按折后小计计征，所以应最后再乘到折后价上，而不是加在原价上。因此当促销写着"最高省 X%"时，通常指的是单重折扣，多张券叠加后需要按乘法重新计算实际折扣。</p>
+<h3>一个具体算例</h3>
+<p>一件 99 美元的外套先打八折，再叠加一张九折券，另收 8% 销售税。第一次折扣后：99 × 0.8 = 79.20 美元；九折券后：79.20 × 0.9 = 71.28 美元；加税后：71.28 × 1.08 = 76.98 美元。总折扣为 1 − (0.8 × 0.9) = 28%，实际省下 99 − 71.28 = 22.02 美元。</p>
+<table>
+<tr><th>步骤</th><th>计算</th><th>数值</th></tr>
+<tr><td>打完八折</td><td>99 × 0.80</td><td>$79.20</td></tr>
+<tr><td>再打九折</td><td>79.20 × 0.90</td><td>$71.28</td></tr>
+<tr><td>加 8% 税</td><td>71.28 × 1.08</td><td>$76.98</td></tr>
+<tr><td>总共节省</td><td>99 − 71.28</td><td>$22.02</td></tr>
+</table>
+<h3>提示与常见误区</h3>
+<p>务必确认运算顺序：如果商家先加税再打折，最终价格会略高。不要直接把叠加的百分比相加，同时要记住"省 28%"指的是税前节省，而结账总额已含税。若要从折后价反推原价，应当除以 (1 − 折扣率)，而不是用减法。另外，"第二件半价""满减""买一送一"等促销的等价折扣率各不相同，最好先换算出实际折扣率，再套用本工具进行比较。</p>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>How do I calculate a discount price?</summary><p>Multiply the original price by (1 − discount%). A 20% discount on $99 gives 99 × 0.8 = $79.20.</p></details>
+  <details><summary>How do stacked discounts work?</summary><p>Stacked discounts multiply, they do not add. 20% off then an extra 10% off is 0.8 × 0.9 = 0.72, i.e. 28% off in total, not 30%.</p></details>
+  <details><summary>Should tax be applied before or after the discount?</summary><p>In most regions tax is charged on the discounted (net) price. Enter the tax rate here and the calculator adds it after the discount.</p></details>
+</section>
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/">💳 Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/">🔥 Weight Loss Calorie</a>
+      <a href="../profit-calculator/">📈 Profit</a>
+      <a href="../overtime-pay-calculator/">⏰ Overtime Pay</a>
+      <a href="../tip-and-split-calculator/">🧾 Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/">🏠 Mortgage</a>
+      <a href="../car-loan-calculator/">🚗 Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/">💰 Hourly to Salary</a>
+      <a href="../estimated-tax-calculator/">🌍 Freelancer Tax Estimator</a>
+      <a href="../percentage-calculator/">➗ Percentage</a>
+      <a href="../compound-interest-calculator/">💹 Compound Interest</a>
+      <a href="../loan-calculator/">🏦 Loan / EMI</a>
+      <a href="../bmi-calculator/">⚖️ BMI</a>
+      <a href="../bmr-calculator/">🍎 BMR &amp; TDEE</a>
+      <a href="../age-calculator/">🎂 Age</a>
+      <a href="../date-difference-calculator/">📅 Date Difference</a>
+      <a href="../unit-converter/">📐 Unit Converter</a>
+      <a href="../life-insurance-calculator/">🛡️ Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/">🔄 Mortgage Refinance</a>
+      <a href="../retirement-calculator/">🏖️ Retirement</a>
+      <a href="../savings-goal-calculator/">🎯 Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<!-- Google Analytics (GA4): replace G-XXXXXXXXXX with your Measurement ID, or delete this block -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+</body>
+</html>

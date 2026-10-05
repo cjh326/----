@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub</title>
+<meta name="description" content="Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tools.example.com/bmr-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="BMR &amp; TDEE Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:description" content="Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.">
+<meta property="og:url" content="https://tools.example.com/bmr-calculator/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BMR & TDEE Calculator","description":"Free BMR and TDEE calculator: estimate your basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation, plus cut and bulk targets.","url":"https://tools.example.com/bmr-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+</style>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --ink: #26323f;
+    --muted: #8792a3;
+    --accent: #31507a;
+    --accent2: #5b7fa6;
+    --border: #e2e8f0;
+    --good: #2f855a;
+    --bad: #c0392b;
+    --shadow: 0 10px 30px rgba(49, 80, 122, .10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #c6cfdb; border-radius: 999px; border: 3px solid var(--bg); }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, rgba(49, 80, 122, .05), transparent 55%);
+    min-height: 100vh;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px 24px;
+    overflow-y: auto;
+  }
+  .lang-btn {
+    align-self: flex-end;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .lang-btn:hover { border-color: #c9c4ba; transform: translateY(-1px); }
+  .card {
+    width: 100%;
+    max-width: 940px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #f0eeea;
+    padding: 30px 34px;
+    margin-top: 10px;
+    animation: fadeInUp .5s ease;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .title-badge {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #eef2f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 22px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .col-left { display: flex; flex-direction: column; }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+  .col-right {
+    position: sticky;
+    top: 16px;
+    border-left: 1px solid var(--border);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seg {
+    display: flex;
+    gap: 8px;
+  }
+  .seg button {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: #fbfaf8;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all .15s ease;
+  }
+  .seg button:hover:not(.active) { background: #f3f1ec; }
+  .seg button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .field { margin-bottom: 30px; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3a3733;
+  }
+  .label-left { display: flex; align-items: center; gap: 7px; }
+  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
+  .label-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap input {
+    width: 100%;
+    padding: 12px 64px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .input-wrap input[type=number]::-webkit-outer-spin-button,
+  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-wrap input[type=number] { -moz-appearance: textfield; }
+  .input-wrap input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(49, 80, 122, .10);
+  }
+  .input-wrap input.invalid { border-color: #c0392b; }
+  .unit {
+    position: absolute;
+    right: 36px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .step-btns {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .step-btn {
+    width: 18px;
+    height: 11px;
+    border: none;
+    border-radius: 4px;
+    background: #efede8;
+    color: var(--muted);
+    font-size: 8px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background .15s, color .15s;
+  }
+  .step-btn:hover { background: var(--accent); color: #fff; }
+  .err-msg {
+    display: none;
+    color: #c0392b;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .field.has-err .err-msg { display: block; }
+  .btn-main {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background .15s, transform .15s, box-shadow .15s;
+    margin-top: 2px;
+  }
+  .btn-main:hover { background: #243a5c; box-shadow: 0 6px 16px rgba(49, 80, 122, .2); transform: translateY(-1px); }
+  .btn-main:active { transform: scale(.99); }
+  .result {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .result.shown { animation: fadeInUp .4s ease; }
+  .hero-num {
+    text-align: center;
+    padding: 20px 16px;
+    border-radius: 14px;
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+  }
+  .hero-num .big {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-num .big.good { color: var(--good); }
+  .hero-num .big.bad { color: var(--bad); }
+  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .stat {
+    text-align: center;
+    padding: 12px 6px;
+    background: #faf9f6;
+    border-radius: 10px;
+    border: 1px solid #f0eeea;
+    transition: border-color .15s;
+  }
+  .stat:hover { border-color: #d8d3c9; }
+  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .stat .val.good { color: var(--good); }
+  .stat .val.bad { color: var(--bad); }
+  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .fee-list {
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 6px 14px;
+  }
+  .fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #ece9e2;
+    color: var(--muted);
+  }
+  .fee-row:last-child { border-bottom: none; }
+  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fee-row.total { border-top: 1px solid #d8d3c9; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total span { color: var(--ink); }
+  .bar-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .bar {
+    height: 12px;
+    border-radius: 999px;
+    background: #efede8;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-seg { height: 100%; transition: width .6s ease; }
+  .bar-cost { background: #4a5568; }
+  .bar-ship { background: #718096; }
+  .bar-plat { background: #5b7fa6; }
+  .bar-pay { background: #8da8c8; }
+  .bar-list { background: #a0aec0; }
+  .bar-profit { background: var(--good); }
+  .bar-loss { background: var(--bad); }
+  .tip {
+    font-size: 12px;
+    color: var(--muted);
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    line-height: 1.6;
+  }
+  footer {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .col-right {
+      position: static;
+      border-left: none;
+      border-top: 1px solid var(--border);
+      padding-left: 0;
+      padding-top: 20px;
+    }
+    .result { display: none; }
+    .result.shown { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .card { padding: 20px 16px; }
+    h1 { font-size: 20px; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+  .stat-grid .stat.full { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<button class="lang-btn" id="langBtn">中文</button>
+
+<div class="card">
+  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 6 7 8.5 7 12.5a5 5 0 0 0 10 0C17 8.5 15 6 12 2Z"/><path d="M12 9c-1 1.5-2 2.5-2 4a2 2 0 0 0 4 0c0-1.5-1-2.5-2-4Z"/></svg></div>
+  <h1 id="t-title">基础代谢与每日消耗计算器</h1>
+  <p class="subtitle" id="t-sub">用 Mifflin-St Jeor 公式计算 BMR 与 TDEE，规划减脂 / 增肌热量</p>
+
+  <div class="layout">
+  <div class="col-left">
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="14" r="5"/><path d="M14 10l6-6M15 4h5v5"/></svg></span><span id="l-gender">性别</span></span>
+      </label>
+      <div class="seg" id="genderSeg">
+        <button data-gender="male" class="active" id="gMale">男</button>
+        <button data-gender="female" id="gFemale">女</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span id="l-unit">单位</span></span>
+      </label>
+      <div class="seg" id="unitSeg">
+        <button data-unit="metric" class="active" id="segMetric">公制</button>
+        <button data-unit="imperial" id="segImperial">英制</button>
+      </div>
+    </div>
+
+    <div class="field" id="f-age">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/></svg></span><span id="l-age">年龄</span></span>
+      </label>
+      <div class="input-wrap">
+        <input id="age" type="number" inputmode="numeric" min="10" max="120" placeholder="25">
+        <span class="unit" id="u-age">岁</span>
+      </div>
+      <p class="err-msg" id="e-age">请输入有效年龄 (10-120)</p>
+    </div>
+
+    <div class="field" id="f-height">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1"/><path d="M7 8v3M11 8v3M15 8v3M19 8v3"/></svg></span><span id="l-height">身高</span></span>
+      </label>
+      <div class="input-wrap" id="metricHeight">
+        <input id="heightCm" type="number" inputmode="decimal" min="50" max="272" placeholder="170">
+        <span class="unit" id="u-heightCm">cm</span>
+      </div>
+      <div class="grid2" id="imperialHeight" style="display:none">
+        <div class="input-wrap">
+          <input id="heightFt" type="number" inputmode="decimal" min="1" max="9" placeholder="5">
+          <span class="unit" id="u-heightFt">ft</span>
+        </div>
+        <div class="input-wrap">
+          <input id="heightIn" type="number" inputmode="decimal" min="0" max="11.9" placeholder="7">
+          <span class="unit" id="u-heightIn">in</span>
+        </div>
+      </div>
+      <p class="err-msg" id="e-height">请输入有效身高</p>
+    </div>
+
+    <div class="field" id="f-weight">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M6 12h12"/><rect x="2" y="6" width="2" height="12" rx="1"/><rect x="20" y="6" width="2" height="12" rx="1"/></svg></span><span id="l-weight">体重</span></span>
+      </label>
+      <div class="input-wrap" id="metricWeight">
+        <input id="weightKg" type="number" inputmode="decimal" min="10" max="500" placeholder="70">
+        <span class="unit" id="u-weightKg">kg</span>
+      </div>
+      <div class="input-wrap" id="imperialWeight" style="display:none">
+        <input id="weightLb" type="number" inputmode="decimal" min="20" max="1100" placeholder="154">
+        <span class="unit" id="u-weightLb">lb</span>
+      </div>
+      <p class="err-msg" id="e-weight">请输入有效体重</p>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><span id="l-activity">活动水平</span></span>
+      </label>
+      <div class="seg" id="activitySeg">
+        <button data-act="1.2" class="active" id="actSed">久坐</button>
+        <button data-act="1.375" id="actLight">轻度</button>
+        <button data-act="1.55" id="actMod">中度</button>
+        <button data-act="1.725" id="actActive">活跃</button>
+        <button data-act="1.9" id="actVActive">非常活跃</button>
+      </div>
+    </div>
+
+    <button class="btn-main" id="btnCalc">计算 TDEE</button>
+  </div>
+
+  <div class="col-right">
+    <div class="result" id="result">
+      <div class="hero-num">
+        <div class="lbl" id="r-lbl">每日总消耗 TDEE</div>
+        <div class="big" id="r-tdee">--</div>
+        <div class="sub" id="r-sub">请填写信息后计算</div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="val" id="s-bmr">--</div><div class="lbl" id="s-bmr-lbl">基础代谢 BMR</div></div>
+        <div class="stat"><div class="val" id="s-cut">--</div><div class="lbl" id="s-cut-lbl">减脂参考热量 (−500)</div></div>
+        <div class="stat full"><div class="val" id="s-bulk">--</div><div class="lbl" id="s-bulk-lbl">增肌参考热量 (+300)</div></div>
+      </div>
+      <div class="tip" id="r-tip"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+</nav>
+<p id="t-footer">基于 Mifflin-St Jeor 公式，结果仅供参考，不构成医疗建议</p>
+</footer>
+
+<script>
+  var i18n = {
+    zh: {
+      title: "基础代谢与每日消耗计算器", sub: "用 Mifflin-St Jeor 公式计算 BMR 与 TDEE，规划减脂 / 增肌热量",
+      gender: "性别", male: "男", female: "女",
+      age: "年龄", ageUnit: "岁", ageErr: "请输入有效年龄 (10-120)",
+      unitLabel: "单位", uMetric: "公制", uImperial: "英制",
+      height: "身高", heightErr: "请输入有效身高（公制 50-272cm / 英制 1-9ft）",
+      weight: "体重", weightErr: "请输入有效体重（公制 10-500kg / 英制 20-1100lb）",
+      activity: "活动水平", actSed: "久坐", actLight: "轻度", actMod: "中度", actActive: "活跃", actVActive: "非常活跃",
+      btn: "计算 TDEE",
+      rLbl: "每日总消耗 TDEE", hint: "请填写信息后计算",
+      rSub: "活动水平：{a}（系数 {f}）",
+      sBmr: "基础代谢 BMR", sCut: "减脂参考热量 (−500)", sBulk: "增肌参考热量 (+300)",
+      tip: "BMR 是身体维持基本生命活动所需的热量；TDEE 已计入日常活动消耗。减脂可在此基础上制造约 500 kcal 缺口，增肌则增加约 300 kcal。请结合实际情况调整。",
+      footer: "基于 Mifflin-St Jeor 公式，结果仅供参考，不构成医疗建议",
+      uCm: "cm", uFt: "ft", uIn: "in", uKg: "kg", uLb: "lb"
+    },
+    en: {
+      title: "BMR & TDEE Calculator", sub: "Estimate BMR and TDEE with the Mifflin-St Jeor equation to plan cutting or bulking calories",
+      gender: "Gender", male: "Male", female: "Female",
+      age: "Age", ageUnit: "yrs", ageErr: "Enter a valid age (10-120)",
+      unitLabel: "Units", uMetric: "Metric", uImperial: "Imperial",
+      height: "Height", heightErr: "Enter a valid height (metric 50-272cm / imperial 1-9ft)",
+      weight: "Weight", weightErr: "Enter a valid weight (metric 10-500kg / imperial 20-1100lb)",
+      activity: "Activity Level", actSed: "Sedentary", actLight: "Light", actMod: "Moderate", actActive: "Active", actVActive: "Very Active",
+      btn: "Calculate TDEE",
+      rLbl: "Total Daily Energy Expenditure", hint: "Fill in your details to calculate",
+      rSub: "Activity: {a} (factor {f})",
+      sBmr: "BMR", sCut: "Cut target (−500)", sBulk: "Bulk target (+300)",
+      tip: "BMR is the energy your body needs at rest; TDEE includes your daily activity. A ~500 kcal deficit supports fat loss, while a ~300 kcal surplus supports muscle gain. Adjust to your needs.",
+      footer: "Based on the Mifflin-St Jeor equation. Estimates only, not medical advice.",
+      uCm: "cm", uFt: "ft", uIn: "in", uKg: "kg", uLb: "lb"
+    }
+  };
+
+  var lang = "en";
+  var unit = "metric";
+  var gender = "male";
+  var activity = 1.2;
+
+  function t(key) { return i18n[lang][key] || key; }
+
+  function applyI18n() {
+    document.getElementById("t-title").textContent = t("title");
+    document.getElementById("t-sub").textContent = t("sub");
+    document.getElementById("t-footer").textContent = t("footer");
+    document.getElementById("l-gender").textContent = t("gender");
+    document.getElementById("gMale").textContent = t("male");
+    document.getElementById("gFemale").textContent = t("female");
+    document.getElementById("l-age").textContent = t("age");
+    document.getElementById("u-age").textContent = t("ageUnit");
+    document.getElementById("e-age").textContent = t("ageErr");
+    document.getElementById("l-unit").textContent = t("unitLabel");
+    document.getElementById("segMetric").textContent = t("uMetric");
+    document.getElementById("segImperial").textContent = t("uImperial");
+    document.getElementById("l-height").textContent = t("height");
+    document.getElementById("u-heightCm").textContent = t("uCm");
+    document.getElementById("u-heightFt").textContent = t("uFt");
+    document.getElementById("u-heightIn").textContent = t("uIn");
+    document.getElementById("e-height").textContent = t("heightErr");
+    document.getElementById("l-weight").textContent = t("weight");
+    document.getElementById("u-weightKg").textContent = t("uKg");
+    document.getElementById("u-weightLb").textContent = t("uLb");
+    document.getElementById("e-weight").textContent = t("weightErr");
+    document.getElementById("l-activity").textContent = t("activity");
+    document.getElementById("actSed").textContent = t("actSed");
+    document.getElementById("actLight").textContent = t("actLight");
+    document.getElementById("actMod").textContent = t("actMod");
+    document.getElementById("actActive").textContent = t("actActive");
+    document.getElementById("actVActive").textContent = t("actVActive");
+    document.getElementById("btnCalc").textContent = t("btn");
+    document.getElementById("r-lbl").textContent = t("rLbl");
+    document.getElementById("r-sub").textContent = t("hint");
+    document.getElementById("s-bmr-lbl").textContent = t("sBmr");
+    document.getElementById("s-cut-lbl").textContent = t("sCut");
+    document.getElementById("s-bulk-lbl").textContent = t("sBulk");
+    document.getElementById("r-tip").textContent = t("tip");
+    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  }
+
+  function setErr(id, on) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var field = el.closest ? el.closest(".field") : null;
+    if (field) field.classList.toggle("has-err", on);
+    el.classList.toggle("invalid", on);
+  }
+
+  function setHeightErr(on) {
+    document.getElementById("f-height").classList.toggle("has-err", on);
+    ["heightCm", "heightFt", "heightIn"].forEach(function (id) {
+      document.getElementById(id).classList.toggle("invalid", on);
+    });
+  }
+
+  function setWeightErr(on) {
+    document.getElementById("f-weight").classList.toggle("has-err", on);
+    ["weightKg", "weightLb"].forEach(function (id) {
+      document.getElementById(id).classList.toggle("invalid", on);
+    });
+  }
+
+  function bindSeg(container, cb) {
+    container.querySelectorAll("button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        container.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        cb(btn);
+      });
+    });
+  }
+
+  function readNum(id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isNaN(v) ? null : v;
+  }
+
+  function currentHeightCm() {
+    if (unit === "metric") {
+      return readNum("heightCm");
+    }
+    var ft = readNum("heightFt");
+    var inch = readNum("heightIn");
+    if (ft === null && inch === null) return null;
+    return (ft || 0) * 30.48 + (inch || 0) * 2.54;
+  }
+
+  function currentWeightKg() {
+    if (unit === "metric") {
+      return readNum("weightKg");
+    }
+    var lb = readNum("weightLb");
+    return lb === null ? null : lb * 0.453592;
+  }
+
+  function validHeight(cm) { return cm !== null && cm >= 50 && cm <= 272; }
+  function validWeight(kg) { return kg !== null && kg >= 10 && kg <= 500; }
+
+  function actKey(f) {
+    if (f === 1.2) return "actSed";
+    if (f === 1.375) return "actLight";
+    if (f === 1.55) return "actMod";
+    if (f === 1.725) return "actActive";
+    return "actVActive";
+  }
+
+  function setUnitMode(u) {
+    if (u === unit) return;
+    if (u === "imperial") {
+      var cm = readNum("heightCm");
+      if (cm !== null) {
+        var totalIn = cm / 2.54;
+        var ft = Math.floor(totalIn / 12);
+        var inch = Math.round((totalIn - ft * 12) * 10) / 10;
+        if (inch >= 12) { ft += 1; inch = 0; }
+        document.getElementById("heightFt").value = ft;
+        document.getElementById("heightIn").value = inch;
+      }
+      var kg = readNum("weightKg");
+      if (kg !== null) document.getElementById("weightLb").value = Math.round(kg / 0.453592 * 10) / 10;
+    } else {
+      var ft2 = readNum("heightFt");
+      var in2 = readNum("heightIn");
+      if (ft2 !== null || in2 !== null) {
+        var cm2 = (ft2 || 0) * 30.48 + (in2 || 0) * 2.54;
+        document.getElementById("heightCm").value = Math.round(cm2 * 10) / 10;
+      }
+      var lb = readNum("weightLb");
+      if (lb !== null) document.getElementById("weightKg").value = Math.round(lb * 0.453592 * 10) / 10;
+    }
+    unit = u;
+    document.getElementById("metricHeight").style.display = u === "metric" ? "" : "none";
+    document.getElementById("imperialHeight").style.display = u === "imperial" ? "" : "none";
+    document.getElementById("metricWeight").style.display = u === "metric" ? "" : "none";
+    document.getElementById("imperialWeight").style.display = u === "imperial" ? "" : "none";
+    setHeightErr(false);
+    setWeightErr(false);
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  }
+
+  bindSeg(document.getElementById("genderSeg"), function (btn) {
+    gender = btn.dataset.gender;
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  });
+  bindSeg(document.getElementById("unitSeg"), function (btn) {
+    setUnitMode(btn.dataset.unit);
+  });
+  bindSeg(document.getElementById("activitySeg"), function (btn) {
+    activity = parseFloat(btn.dataset.act);
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  });
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    lang = lang === "zh" ? "en" : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    applyI18n();
+  });
+
+  function animateValue(el, target, duration, formatter) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (startTime === null) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      progress = 1 - Math.pow(1 - progress, 3);
+      var curVal = start + progress * (target - start);
+      el.textContent = formatter ? formatter(curVal) : curVal;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function showResult() {
+    var r = document.getElementById("result");
+    r.classList.remove("shown");
+    void r.offsetWidth;
+    r.classList.add("shown");
+  }
+
+  function calc() {
+    var age = readNum("age");
+    var h = currentHeightCm();
+    var w = currentWeightKg();
+    var ageOk = age !== null && age >= 10 && age <= 120;
+    var hOk = validHeight(h);
+    var wOk = validWeight(w);
+    setErr("age", !ageOk);
+    setHeightErr(!hOk);
+    setWeightErr(!wOk);
+    if (!ageOk || !hOk || !wOk) return;
+
+    var bmr = gender === "male"
+      ? 10 * w + 6.25 * h - 5 * age + 5
+      : 10 * w + 6.25 * h - 5 * age - 161;
+    var tdee = bmr * activity;
+    var cut = tdee - 500;
+    var bulk = tdee + 300;
+
+    animateValue(document.getElementById("r-tdee"), tdee, 550, function (v) { return Math.round(v) + " kcal"; });
+    document.getElementById("r-sub").textContent = t("rSub")
+      .replace("{a}", t(actKey(activity)))
+      .replace("{f}", String(activity));
+    document.getElementById("s-bmr").textContent = Math.round(bmr) + " kcal";
+    document.getElementById("s-cut").textContent = Math.round(cut) + " kcal";
+    document.getElementById("s-bulk").textContent = Math.round(bulk) + " kcal";
+
+    showResult();
+  }
+
+  function allValid() {
+    var age = readNum("age");
+    return age !== null && age >= 10 && age <= 120 &&
+      validHeight(currentHeightCm()) && validWeight(currentWeightKg());
+  }
+
+  document.getElementById("btnCalc").addEventListener("click", calc);
+
+  document.querySelectorAll("input[type=number]").forEach(function (inp) {
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") calc();
+    });
+    inp.addEventListener("input", function () {
+      setErr("age", false);
+      setHeightErr(false);
+      setWeightErr(false);
+      if (allValid()) calc();
+    });
+  });
+
+  function stepInput(inp, delta) {
+    var v = parseFloat(inp.value);
+    if (isNaN(v)) v = parseFloat(inp.placeholder) || 0;
+    var step = Math.abs(delta) < 1 ? 0.5 : 1;
+    inp.value = Math.round((v + delta) / step) * step;
+    inp.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+  function addSteppers(wrapId, step) {
+    var wrap = document.getElementById(wrapId).closest(".input-wrap");
+    if (!wrap) return;
+    var btns = document.createElement("div");
+    btns.className = "step-btns";
+    var up = document.createElement("button");
+    up.type = "button"; up.className = "step-btn"; up.textContent = "▲";
+    up.setAttribute("aria-label", "increase");
+    up.addEventListener("click", function () { stepInput(wrap.querySelector("input"), step); });
+    var down = document.createElement("button");
+    down.type = "button"; down.className = "step-btn"; down.textContent = "▼";
+    down.setAttribute("aria-label", "decrease");
+    down.addEventListener("click", function () { stepInput(wrap.querySelector("input"), -step); });
+    btns.appendChild(up);
+    btns.appendChild(down);
+    wrap.appendChild(btns);
+  }
+  addSteppers("age", 1);
+  addSteppers("heightCm", 1);
+  addSteppers("heightFt", 1);
+  addSteppers("heightIn", 1);
+  addSteppers("weightKg", 0.5);
+  addSteppers("weightLb", 1);
+
+  document.getElementById("r-tip").textContent = t("tip");
+
+  applyI18n();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en">
+<h2>BMR &amp; TDEE Calculator — Complete Guide</h2>
+<p>Two numbers decide how many calories you should eat. Basal metabolic rate (BMR) is the energy your body burns simply to stay alive — breathing, circulating blood and holding its temperature at complete rest. Total daily energy expenditure (TDEE) is everything you burn across a whole day, so it is BMR scaled up by how active you are. Eat near your TDEE to maintain weight, below it to lose fat and above it to gain.</p>
+<h3>BMR versus TDEE</h3>
+<p>BMR is measured under strict laboratory conditions and is largely fixed by body size, age and sex — you cannot willpower it away. TDEE is the practical number for daily planning: it adds the calories spent walking, working, training and digesting food. TDEE is always higher than BMR, and the gap widens with activity.</p>
+<h3>The Mifflin-St Jeor formula</h3>
+<div class="formula">Men:   BMR = 10 × weight(kg) + 6.25 × height(cm) − 5 × age + 5
+Women: BMR = 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161</div>
+<p>TDEE = BMR × activity factor. Weight and height raise the estimate, age lowers it, and the constant differs by sex because men tend to carry more lean mass.</p>
+<h3>Activity multipliers</h3>
+<table><thead><tr><th>Activity level</th><th>Factor</th></tr></thead><tbody>
+<tr><td>Sedentary (little exercise)</td><td>1.200</td></tr>
+<tr><td>Light (1–3 days/week)</td><td>1.375</td></tr>
+<tr><td>Moderate (3–5 days/week)</td><td>1.550</td></tr>
+<tr><td>Very active (6–7 days/week)</td><td>1.725</td></tr>
+<tr><td>Extra active (physical job + training)</td><td>1.900</td></tr>
+</tbody></table>
+<h3>A worked example</h3>
+<p>A 30-year-old man, 180 cm and 75 kg:</p>
+<div class="formula">BMR = 10 × 75 + 6.25 × 180 − 5 × 30 + 5
+    = 750 + 1125 − 150 + 5 = 1730 kcal/day
+TDEE (moderate, × 1.55) = 1730 × 1.55 ≈ 2682 kcal/day</div>
+<p>He maintains his weight at roughly 2,680 calories a day. A female example — 30 years, 165 cm, 60 kg — gives BMR = 10 × 60 + 6.25 × 165 − 5 × 30 − 161 ≈ 1320 kcal, and a TDEE of about 1,815 kcal on the light 1.375 factor.</p>
+<h3>Using the number well</h3>
+<ul>
+<li>Start from your TDEE, then adjust intake modestly and judge the result by the trend over two or three weeks, not day to day.</li>
+<li>The estimate carries a margin of error of roughly ±10%; treat it as a starting point, not a fixed rule.</li>
+<li>As you lose weight your BMR falls, so re-measure periodically to keep the target accurate.</li>
+<li>Activity factors are broad averages — a "moderate" week can easily behave like a "light" one.</li>
+<li>Protein and resistance training help protect lean mass, which keeps BMR higher during a fat-loss phase.</li>
+</ul>
+</div>
+<div class="art-zh" hidden>
+<h2>BMR 与 TDEE 计算器完整使用指南</h2>
+<p>决定你每天该吃多少热量的，其实是两个数字。基础代谢率（BMR）是身体维持生命所需的最低能量——呼吸、血液循环、维持体温等，在完全静息状态下消耗的热量。每日总消耗（TDEE）则是一天中所有消耗的总和，等于 BMR 乘以活动系数。摄入接近 TDEE 可维持体重，低于它减脂，高于它增重。</p>
+<h3>BMR 与 TDEE 的区别</h3>
+<p>BMR 需要在严格实验条件下测定，主要由体型、年龄和性别决定，靠意志力无法"燃烧"掉。TDEE 才是日常规划真正用得上的数字：它把走路、工作、训练和消化食物所消耗的热量都算进去。TDEE 永远高于 BMR，活动越多，两者差距越大。</p>
+<h3>Mifflin-St Jeor 公式</h3>
+<div class="formula">男性：BMR = 10 × 体重(kg) + 6.25 × 身高(cm) − 5 × 年龄 + 5
+女性：BMR = 10 × 体重(kg) + 6.25 × 身高(cm) − 5 × 年龄 − 161</div>
+<p>TDEE = BMR × 活动系数。体重和身高会抬高估算值，年龄会使其降低；男女常数不同，是因为男性通常肌肉量更多。</p>
+<h3>活动系数</h3>
+<table><thead><tr><th>活动水平</th><th>系数</th></tr></thead><tbody>
+<tr><td>久坐（几乎不运动）</td><td>1.200</td></tr>
+<tr><td>轻度（每周 1–3 天）</td><td>1.375</td></tr>
+<tr><td>中度（每周 3–5 天）</td><td>1.550</td></tr>
+<tr><td>活跃（每周 6–7 天）</td><td>1.725</td></tr>
+<tr><td>非常活跃（体力工作＋训练）</td><td>1.900</td></tr>
+</tbody></table>
+<h3>算例演示</h3>
+<p>一位 30 岁男性，身高 180cm、体重 75kg：</p>
+<div class="formula">BMR = 10×75 + 6.25×180 − 5×30 + 5
+    = 750 + 1125 − 150 + 5 = 1730 kcal/天
+TDEE（中度活动，×1.55）= 1730 × 1.55 ≈ 2682 kcal/天</div>
+<p>也就是说，他每天摄入约 2,680 大卡可维持体重。再看女性：30 岁、165cm、60kg，BMR = 10×60 + 6.25×165 − 5×30 − 161 ≈ 1320 大卡，按轻度活动系数 1.375 计算，TDEE 约为 1,815 大卡。</p>
+<h3>如何用好这个数字</h3>
+<ul>
+<li>以 TDEE 为起点，小幅调整摄入量，并用两到三周的体重趋势来判断，而不是看单日波动。</li>
+<li>估算本身有约 ±10% 的误差，把它当作起点而非固定标准。</li>
+<li>体重下降后 BMR 也会下降，应定期重新测算以保持目标准确。</li>
+<li>活动系数是宽泛的平均值，一个"中度"的活动周很容易实际上只相当于"轻度"。</li>
+<li>足量蛋白质和力量训练有助于保住肌肉量，从而在减脂期维持较高的 BMR。</li>
+</ul>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>What is the difference between BMR and TDEE?</summary><p>BMR is the calories your body burns at complete rest to stay alive. TDEE is your total daily burn including exercise and normal movement — it is BMR multiplied by an activity factor.</p></details>
+      <details><summary>Which formula does this calculator use?</summary><p>It uses the Mifflin-St Jeor equation, which is widely regarded as one of the most accurate for estimating resting energy needs in healthy adults.</p></details>
+      <details><summary>How many calories should I eat to lose fat or gain muscle?</summary><p>A common approach is to eat about 500 kcal below your TDEE to lose fat, or about 300 kcal above it to build muscle. Adjust gradually based on your results.</p></details>
+</section>
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/">💳 Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/">🔥 Weight Loss Calorie</a>
+      <a href="../profit-calculator/">📈 Profit</a>
+      <a href="../overtime-pay-calculator/">⏰ Overtime Pay</a>
+      <a href="../tip-and-split-calculator/">🧾 Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/">🏠 Mortgage</a>
+      <a href="../car-loan-calculator/">🚗 Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/">💰 Hourly to Salary</a>
+      <a href="../estimated-tax-calculator/">🌍 Freelancer Tax Estimator</a>
+      <a href="../percentage-calculator/">➗ Percentage</a>
+      <a href="../discount-calculator/">🏷️ Discount</a>
+      <a href="../compound-interest-calculator/">💹 Compound Interest</a>
+      <a href="../loan-calculator/">🏦 Loan / EMI</a>
+      <a href="../bmi-calculator/">⚖️ BMI</a>
+      <a href="../age-calculator/">🎂 Age</a>
+      <a href="../date-difference-calculator/">📅 Date Difference</a>
+      <a href="../unit-converter/">📐 Unit Converter</a>
+      <a href="../life-insurance-calculator/">🛡️ Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/">🔄 Mortgage Refinance</a>
+      <a href="../retirement-calculator/">🏖️ Retirement</a>
+      <a href="../savings-goal-calculator/">🎯 Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<!-- Google Analytics (GA4): replace G-XXXXXXXXXX with your Measurement ID, or delete this block -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+</body>
+</html>

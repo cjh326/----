@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Percentage Calculator - Free Online Calculator | Smart Tool Hub</title>
+<meta name="description" content="Free percentage calculator: find X% of a number, what percent one value is of another, and the percentage change between two values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tools.example.com/percentage-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="Percentage Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:description" content="Free percentage calculator: find X% of a number, what percent one value is of another, and the percentage change between two values.">
+<meta property="og:url" content="https://tools.example.com/percentage-calculator/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Percentage Calculator","description":"Free percentage calculator: find X% of a number, what percent one value is of another, and the percentage change between two values.","url":"https://tools.example.com/percentage-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+</style>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --ink: #26323f;
+    --muted: #8792a3;
+    --accent: #31507a;
+    --accent2: #5b7fa6;
+    --border: #e2e8f0;
+    --good: #2f855a;
+    --bad: #c0392b;
+    --shadow: 0 10px 30px rgba(49, 80, 122, .10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #c6cfdb; border-radius: 999px; border: 3px solid var(--bg); }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, rgba(49, 80, 122, .05), transparent 55%);
+    min-height: 100vh;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px 24px;
+    overflow-y: auto;
+  }
+  .lang-btn {
+    align-self: flex-end;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .lang-btn:hover { border-color: #c9c4ba; transform: translateY(-1px); }
+  .card {
+    width: 100%;
+    max-width: 940px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #f0eeea;
+    padding: 30px 34px;
+    margin-top: 10px;
+    animation: fadeInUp .5s ease;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .title-badge {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #eef2f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 22px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .col-left { display: flex; flex-direction: column; }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+  .col-right {
+    position: sticky;
+    top: 16px;
+    border-left: 1px solid var(--border);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seg {
+    display: flex;
+    gap: 8px;
+  }
+  .seg button {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: #fbfaf8;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all .15s ease;
+  }
+  .seg button:hover:not(.active) { background: #f3f1ec; }
+  .seg button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .field { margin-bottom: 30px; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3a3733;
+  }
+  .label-left { display: flex; align-items: center; gap: 7px; }
+  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
+  .label-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap input {
+    width: 100%;
+    padding: 12px 64px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .input-wrap input[type=number]::-webkit-outer-spin-button,
+  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-wrap input[type=number] { -moz-appearance: textfield; }
+  .input-wrap input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(49, 80, 122, .10);
+  }
+  .input-wrap input.invalid { border-color: #c0392b; }
+  .unit {
+    position: absolute;
+    right: 36px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .step-btns {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .step-btn {
+    width: 18px;
+    height: 11px;
+    border: none;
+    border-radius: 4px;
+    background: #efede8;
+    color: var(--muted);
+    font-size: 8px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background .15s, color .15s;
+  }
+  .step-btn:hover { background: var(--accent); color: #fff; }
+  .err-msg {
+    display: none;
+    color: #c0392b;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .field.has-err .err-msg { display: block; }
+  .btn-main {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background .15s, transform .15s, box-shadow .15s;
+    margin-top: 2px;
+  }
+  .btn-main:hover { background: #243a5c; box-shadow: 0 6px 16px rgba(49, 80, 122, .2); transform: translateY(-1px); }
+  .btn-main:active { transform: scale(.99); }
+  .result {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .result.shown { animation: fadeInUp .4s ease; }
+  .hero-num {
+    text-align: center;
+    padding: 20px 16px;
+    border-radius: 14px;
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+  }
+  .hero-num .big {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-num .big.good { color: var(--good); }
+  .hero-num .big.bad { color: var(--bad); }
+  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .stat {
+    text-align: center;
+    padding: 12px 6px;
+    background: #faf9f6;
+    border-radius: 10px;
+    border: 1px solid #f0eeea;
+    transition: border-color .15s;
+  }
+  .stat:hover { border-color: #d8d3c9; }
+  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .stat .val.good { color: var(--good); }
+  .stat .val.bad { color: var(--bad); }
+  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .fee-list {
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 6px 14px;
+  }
+  .fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #ece9e2;
+    color: var(--muted);
+  }
+  .fee-row:last-child { border-bottom: none; }
+  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fee-row.total { border-top: 1px solid #d8d3c9; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total span { color: var(--ink); }
+  .bar-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .bar {
+    height: 12px;
+    border-radius: 999px;
+    background: #efede8;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-seg { height: 100%; transition: width .6s ease; }
+  .bar-cost { background: #4a5568; }
+  .bar-ship { background: #718096; }
+  .bar-plat { background: #5b7fa6; }
+  .bar-pay { background: #8da8c8; }
+  .bar-list { background: #a0aec0; }
+  .bar-profit { background: var(--good); }
+  .bar-loss { background: var(--bad); }
+  .tip {
+    font-size: 12px;
+    color: var(--muted);
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    line-height: 1.6;
+  }
+  footer {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .col-right {
+      position: static;
+      border-left: none;
+      border-top: 1px solid var(--border);
+      padding-left: 0;
+      padding-top: 20px;
+    }
+    .result { display: none; }
+    .result.shown { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .card { padding: 20px 16px; }
+    h1 { font-size: 20px; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<button class="lang-btn" id="langBtn">中文</button>
+
+<div class="card">
+  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><line x1="19" y1="5" x2="5" y2="19"/></svg></div>
+  <h1 id="t-title">Percentage Calculator</h1>
+  <p class="subtitle" id="t-sub">Find X% of a number, percentages and percentage change instantly</p>
+
+  <div class="layout">
+  <div class="col-left">
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span id="l-mode">Mode</span></span>
+      </label>
+      <div class="seg" id="modeSeg" style="margin-bottom:8px">
+        <button data-mode="of" class="active" id="m-of">X% of Y</button>
+        <button data-mode="is" id="m-is">X is what % of Y</button>
+        <button data-mode="chg" id="m-chg">% change X→Y</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
+      </label>
+      <div class="seg" id="currencySeg">
+        <button data-cur="$" class="active" id="c-dollar">$ USD</button>
+        <button data-cur="€" id="c-euro">€ EUR</button>
+        <button data-cur="£" id="c-pound">£ GBP</button>
+        <button data-cur="¥" id="c-yuan">¥ CNY</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 15l8-6"/><circle cx="9" cy="9.5" r="1"/><circle cx="15" cy="14.5" r="1"/></svg></span><span id="l-x">Percentage X (%)</span></span>
+      </label>
+      <div class="input-wrap">
+        <input id="x" type="number" inputmode="decimal" placeholder="25">
+        <span class="unit" id="u-x">%</span>
+      </div>
+      <p class="err-msg" id="e-x">Enter a valid number</p>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg></span><span id="l-y">Number Y</span></span>
+      </label>
+      <div class="input-wrap">
+        <input id="y" type="number" inputmode="decimal" placeholder="200">
+        <span class="unit" id="u-y">$</span>
+      </div>
+      <p class="err-msg" id="e-y">Enter a valid number</p>
+    </div>
+
+    <button class="btn-main" id="btnCalc">Calculate</button>
+  </div>
+
+  <div class="col-right">
+    <div class="result" id="result">
+      <div class="hero-num">
+        <div class="lbl" id="r-lbl">Result</div>
+        <div class="big" id="r-main">--</div>
+        <div class="sub" id="r-sub"></div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="val" id="s1">--</div><div class="lbl" id="s1-lbl">-</div></div>
+        <div class="stat"><div class="val" id="s2">--</div><div class="lbl" id="s2-lbl">-</div></div>
+        <div class="stat"><div class="val" id="s3">--</div><div class="lbl" id="s3-lbl">-</div></div>
+      </div>
+      <div class="tip" id="r-tip"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+</nav>
+<p id="t-footer">Results rounded to 2 decimals. Estimates only.</p>
+</footer>
+
+<script>
+  var i18n = {
+    zh: {
+      title: "百分比计算器", sub: "一键计算 X 的百分比、占比与变化率",
+      mode: "计算模式", currency: "货币",
+      cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      mOf: "Y 的 X%", mIs: "X 占 Y 的百分之几", mChg: "从 X 到 Y 的变化率",
+      xLblOf: "百分比 X (%)", yLblOf: "数值 Y",
+      xLblIs: "部分值 X", yLblIs: "总值 Y",
+      xLblChg: "变化前 X", yLblChg: "变化后 Y",
+      xErr: "请输入有效数字", yErr: "请输入有效数字（Y 不能为 0）",
+      btn: "计算",
+      rLblOf: "X% 的结果", rLblIs: "X 占 Y 的比例", rLblChg: "变化率",
+      of1: "小数形式 (X÷100)", of2: "Y 增加 X% 后", of3: "Y 减少 X% 后",
+      is1: "比值 X÷Y", is2: "剩余百分比", is3: "差值 Y−X",
+      chg1: "变化量", chg2: "倍数 Y÷X", chg3: "数值 Y",
+      tipStart: "输入数值后自动计算。",
+      tipOf: "Y 的 X% 等于 {res}。也就是每 100 个 {y} 中取 {x} 个。",
+      tipIs: "{x} 是 {y} 的 {res}%，还差 {rem}% 到 100%。",
+      tipChg: "从 {x} 到 {y} 变化了 {res}，属于{dir}。",
+      dirUp: "上涨", dirDown: "下降",
+      footer: "结果保留 2 位小数，仅供参考。"
+    },
+    en: {
+      title: "Percentage Calculator", sub: "Find X% of a number, percentages and percentage change instantly",
+      mode: "Mode", currency: "Currency",
+      cDollar: "$ USD", cEuro: "€ EUR", cPound: "£ GBP", cYuan: "¥ CNY",
+      mOf: "X% of Y", mIs: "X is what % of Y", mChg: "% change from X to Y",
+      xLblOf: "Percentage X (%)", yLblOf: "Number Y",
+      xLblIs: "Part X", yLblIs: "Whole Y",
+      xLblChg: "From X", yLblChg: "To Y",
+      xErr: "Enter a valid number", yErr: "Enter a valid number (Y cannot be 0)",
+      btn: "Calculate",
+      rLblOf: "X% of Y", rLblIs: "X as % of Y", rLblChg: "Percentage change",
+      of1: "Decimal (X÷100)", of2: "Y + X%", of3: "Y − X%",
+      is1: "Ratio X÷Y", is2: "Remaining %", is3: "Difference Y−X",
+      chg1: "Change amount", chg2: "Multiple Y÷X", chg3: "Value Y",
+      tipStart: "Enter your values to get started.",
+      tipOf: "{x}% of {y} is {res}. For every 100 units of {y}, you take {x}.",
+      tipIs: "{x} is {res}% of {y}, with {rem}% remaining to reach 100%.",
+      tipChg: "Changing from {x} to {y} is a {res} {dir}.",
+      dirUp: "increase", dirDown: "decrease",
+      footer: "Results rounded to 2 decimals. Estimates only."
+    }
+  };
+
+  var lang = "en";
+  var cur = "$";
+  var mode = "of";
+
+  function t(key) { return i18n[lang][key] || key; }
+
+  function fmt(n, dec) {
+    if (isNaN(n) || n === null) return "--";
+    var d = dec === undefined ? 2 : dec;
+    return cur + n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+  }
+  function fmtPct(n, dec) {
+    if (isNaN(n) || n === null) return "--";
+    return n.toFixed(dec === undefined ? 2 : dec) + "%";
+  }
+
+  function applyI18n() {
+    document.getElementById("t-title").textContent = t("title");
+    document.getElementById("t-sub").textContent = t("sub");
+    document.getElementById("t-footer").textContent = t("footer");
+    document.getElementById("btnCalc").textContent = t("btn");
+    document.getElementById("e-x").textContent = t("xErr");
+    document.getElementById("e-y").textContent = t("yErr");
+    document.getElementById("l-mode").textContent = t("mode");
+    document.getElementById("m-of").textContent = t("mOf");
+    document.getElementById("m-is").textContent = t("mIs");
+    document.getElementById("m-chg").textContent = t("mChg");
+    document.getElementById("l-currency").textContent = t("currency");
+    document.getElementById("c-dollar").textContent = t("cDollar");
+    document.getElementById("c-euro").textContent = t("cEuro");
+    document.getElementById("c-pound").textContent = t("cPound");
+    document.getElementById("c-yuan").textContent = t("cYuan");
+    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+    refreshMode();
+    if (document.getElementById("result").classList.contains("shown")) calc();
+    else document.getElementById("r-tip").textContent = t("tipStart");
+  }
+
+  function refreshMode() {
+    var xLbl, yLbl, xUnit, yUnit, xPh, yPh, rLbl, s1l, s2l, s3l;
+    if (mode === "of") {
+      xLbl = "xLblOf"; yLbl = "yLblOf"; xUnit = "%"; yUnit = cur;
+      xPh = "25"; yPh = "200"; rLbl = "rLblOf"; s1l = "of1"; s2l = "of2"; s3l = "of3";
+    } else if (mode === "is") {
+      xLbl = "xLblIs"; yLbl = "yLblIs"; xUnit = cur; yUnit = cur;
+      xPh = "50"; yPh = "200"; rLbl = "rLblIs"; s1l = "is1"; s2l = "is2"; s3l = "is3";
+    } else {
+      xLbl = "xLblChg"; yLbl = "yLblChg"; xUnit = cur; yUnit = cur;
+      xPh = "100"; yPh = "120"; rLbl = "rLblChg"; s1l = "chg1"; s2l = "chg2"; s3l = "chg3";
+    }
+    document.getElementById("l-x").textContent = t(xLbl);
+    document.getElementById("l-y").textContent = t(yLbl);
+    document.getElementById("u-x").textContent = xUnit;
+    document.getElementById("u-y").textContent = yUnit;
+    document.getElementById("x").placeholder = xPh;
+    document.getElementById("y").placeholder = yPh;
+    document.getElementById("r-lbl").textContent = t(rLbl);
+    document.getElementById("s1-lbl").textContent = t(s1l);
+    document.getElementById("s2-lbl").textContent = t(s2l);
+    document.getElementById("s3-lbl").textContent = t(s3l);
+  }
+
+  function setErr(id, on) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var field = el.closest ? el.closest(".field") : null;
+    if (field) field.classList.toggle("has-err", on);
+    el.classList.toggle("invalid", on);
+  }
+
+  function bindSeg(container, cb) {
+    container.querySelectorAll("button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        container.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        cb(btn);
+      });
+    });
+  }
+
+  bindSeg(document.getElementById("modeSeg"), function (btn) {
+    mode = btn.dataset.mode;
+    refreshMode();
+    setErr("x", false);
+    setErr("y", false);
+    if (document.getElementById("result").classList.contains("shown")) calc();
+    else document.getElementById("r-tip").textContent = t("tipStart");
+  });
+
+  bindSeg(document.getElementById("currencySeg"), function (btn) {
+    cur = btn.dataset.cur;
+    refreshMode();
+    if (document.getElementById("result").classList.contains("shown")) calc();
+  });
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    lang = lang === "zh" ? "en" : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    applyI18n();
+  });
+
+  function readNum(id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isNaN(v) ? null : v;
+  }
+
+  function animateValue(el, target, duration, formatter) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (startTime === null) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      progress = 1 - Math.pow(1 - progress, 3);
+      var curVal = start + progress * (target - start);
+      el.textContent = formatter ? formatter(curVal) : curVal;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function showResult() {
+    var r = document.getElementById("result");
+    r.classList.remove("shown");
+    void r.offsetWidth;
+    r.classList.add("shown");
+  }
+
+  function calc() {
+    var x = readNum("x");
+    var y = readNum("y");
+    var xBad = x === null;
+    var yBad = y === null;
+    if (mode === "is" && y === 0) yBad = true;
+    if (mode === "chg" && x === 0) xBad = true;
+    setErr("x", xBad);
+    setErr("y", yBad);
+    if (xBad || yBad) return;
+
+    var heroEl = document.getElementById("r-main");
+    var subEl = document.getElementById("r-sub");
+    var tipEl = document.getElementById("r-tip");
+
+    if (mode === "of") {
+      var res = y * x / 100;
+      heroEl.className = "big";
+      animateValue(heroEl, res, 550, function (v) { return fmt(v, 2); });
+      subEl.textContent = x + "% × " + fmt(y, 2);
+      document.getElementById("s1").textContent = (x / 100).toFixed(4);
+      document.getElementById("s2").textContent = fmt(y * (1 + x / 100), 2);
+      document.getElementById("s3").textContent = fmt(y * (1 - x / 100), 2);
+      tipEl.textContent = t("tipOf")
+        .replace("{x}", String(x)).replace("{y}", fmt(y, 2)).replace("{res}", fmt(res, 2));
+    } else if (mode === "is") {
+      var pct = x / y * 100;
+      heroEl.className = "big";
+      animateValue(heroEl, pct, 550, function (v) { return fmtPct(v, 2); });
+      subEl.textContent = fmt(x, 2) + " ÷ " + fmt(y, 2) + " × 100";
+      document.getElementById("s1").textContent = (x / y).toFixed(4);
+      document.getElementById("s2").textContent = fmtPct(100 - pct, 2);
+      document.getElementById("s3").textContent = fmt(y - x, 2);
+      tipEl.textContent = t("tipIs")
+        .replace("{x}", fmt(x, 2)).replace("{y}", fmt(y, 2))
+        .replace("{res}", pct.toFixed(2)).replace("{rem}", (100 - pct).toFixed(2));
+    } else {
+      var chgVal = (y - x) / Math.abs(x) * 100;
+      var up = chgVal >= 0;
+      heroEl.className = "big " + (up ? "good" : "bad");
+      animateValue(heroEl, chgVal, 550, function (v) { return (v >= 0 ? "+" : "") + v.toFixed(2) + "%"; });
+      subEl.textContent = fmt(x, 2) + " → " + fmt(y, 2);
+      document.getElementById("s1").textContent = fmt(y - x, 2);
+      document.getElementById("s2").textContent = (y / x).toFixed(4) + "×";
+      document.getElementById("s3").textContent = fmt(y, 2);
+      tipEl.textContent = t("tipChg")
+        .replace("{x}", fmt(x, 2)).replace("{y}", fmt(y, 2))
+        .replace("{res}", (up ? "+" : "") + chgVal.toFixed(2) + "%")
+        .replace("{dir}", up ? t("dirUp") : t("dirDown"));
+    }
+
+    showResult();
+  }
+
+  function allValid() {
+    var x = readNum("x");
+    var y = readNum("y");
+    if (x === null || y === null) return false;
+    if (mode === "is" && y === 0) return false;
+    if (mode === "chg" && x === 0) return false;
+    return true;
+  }
+
+  document.getElementById("btnCalc").addEventListener("click", calc);
+
+  document.getElementById("x").addEventListener("keydown", function (e) { if (e.key === "Enter") calc(); });
+  document.getElementById("y").addEventListener("keydown", function (e) { if (e.key === "Enter") calc(); });
+  ["x", "y"].forEach(function (id) {
+    document.getElementById(id).addEventListener("input", function () {
+      setErr(id, false);
+      if (allValid()) calc();
+    });
+  });
+
+  function stepInput(inp, delta) {
+    var v = parseFloat(inp.value);
+    if (isNaN(v)) v = parseFloat(inp.placeholder) || 0;
+    var step = Math.abs(delta) < 1 ? 0.5 : 1;
+    inp.value = Math.round((v + delta) / step) * step;
+    inp.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+  function addSteppers(wrapId, step) {
+    var wrap = document.getElementById(wrapId).closest(".input-wrap");
+    if (!wrap) return;
+    var btns = document.createElement("div");
+    btns.className = "step-btns";
+    var up = document.createElement("button");
+    up.type = "button"; up.className = "step-btn"; up.textContent = "▲";
+    up.setAttribute("aria-label", "increase");
+    up.addEventListener("click", function () { stepInput(wrap.querySelector("input"), step); });
+    var down = document.createElement("button");
+    down.type = "button"; down.className = "step-btn"; down.textContent = "▼";
+    down.setAttribute("aria-label", "decrease");
+    down.addEventListener("click", function () { stepInput(wrap.querySelector("input"), -step); });
+    btns.appendChild(up);
+    btns.appendChild(down);
+    wrap.appendChild(btns);
+  }
+  addSteppers("x", 1);
+  addSteppers("y", 1);
+
+  document.getElementById("r-tip").textContent = t("tipStart");
+  applyI18n();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en">
+<h2>Percentage Calculator — Complete Guide</h2>
+<p>A percentage is simply a fraction with a denominator of 100, but the same symbol is used for several different questions. "What is 25% of 200?" asks for a part of a whole. "50 is what percent of 200?" asks for a ratio. "What is the change from 80 to 100?" asks for a relative change. Mixing these up is the most common source of wrong answers, so this calculator keeps the three modes separate.</p>
+<h3>What this calculator does</h3>
+<p>Choose a mode, enter two values, and the tool returns the matching result without you having to remember which number is the base. It handles finding a percentage of an amount, expressing one number as a percentage of another, and computing percentage increase or decrease.</p>
+<ul>
+<li><strong>X% of Y</strong> — the value of a given share.</li>
+<li><strong>X is what % of Y</strong> — the share one number represents.</li>
+<li><strong>Change from X to Y</strong> — the percentage increase or decrease.</li>
+</ul>
+<h3>The formulas</h3>
+<div class="formula">X% of Y  =  Y × X ÷ 100
+X as % of Y  =  X ÷ Y × 100
+% change  =  (Y − X) ÷ |X| × 100</div>
+<p>In the change formula the original value is the denominator. Using the absolute value keeps the sign of the result tied to the direction of the change rather than to the sign of the starting number.</p>
+<h3>A worked example</h3>
+<p>Take a price that rises from $80 to $100. The change is (100 − 80) ÷ 80 × 100 = 25%, an increase. At the same time, if you only look at the new price, $80 is 80 ÷ 100 × 100 = 80% of $100, so the drop back down is a 20% decrease. The same pair of numbers produces 25% up and 20% down because the base differs each time.</p>
+<table>
+<tr><th>Question</th><th>Calculation</th><th>Answer</th></tr>
+<tr><td>25% of 200</td><td>200 × 25 ÷ 100</td><td>50</td></tr>
+<tr><td>50 as % of 200</td><td>50 ÷ 200 × 100</td><td>25%</td></tr>
+<tr><td>Change 80 → 100</td><td>(100 − 80) ÷ 80 × 100</td><td>+25%</td></tr>
+</table>
+<h3>Common mistakes and edge cases</h3>
+<p>Do not add percentages that are measured against different bases: a 20% rise followed by a 20% fall does not return you to the start. Keep percentage points separate from percentages — moving from 20% to 25% is a 5 percentage-point rise but a 25% relative increase. Percentage change is undefined when the original value is zero, and discounts, tips and growth rates should always be applied to the correct base amount.</p>
+</div>
+<div class="art-zh" hidden>
+<h2>百分比计算器完整使用指南</h2>
+<p>百分数本质上就是以 100 为分母的分数，但同一个符号常被用来回答好几类不同的问题："200 的 25% 是多少？"问的是一个整体中的一部分；"50 占 200 的百分之几？"问的是比例；"从 80 到 100 变化了多少？"问的是相对变化。混用这三种问法是得出错误答案最常见的原因，因此本计算器把三种模式分开处理。</p>
+<h3>这个计算器能做什么</h3>
+<p>选择模式、输入两个数值，工具就会返回对应结果，你无需再纠结哪个数才是基准。它支持求一个数的百分之几、把一个数表示成另一个数的百分比，以及计算百分比增减。</p>
+<ul>
+<li><strong>Y 的 X%</strong>——给定占比对应的数值。</li>
+<li><strong>X 占 Y 的百分之几</strong>——一个数所占的比例。</li>
+<li><strong>从 X 到 Y 的变化率</strong>——百分比增长或下降。</li>
+</ul>
+<h3>公式</h3>
+<div class="formula">Y 的 X%  =  Y × X ÷ 100
+X 占 Y 的比例  =  X ÷ Y × 100
+变化率  =  (Y − X) ÷ |X| × 100</div>
+<p>在变化率公式中，原始值作分母。取绝对值可以保证结果的正负号只反映变化方向，而不会被起始数字的正负号干扰。如果变化前的数值为负，正负号的含义同样以增减方向为准，这一点在处理亏损或负增长时尤其重要。</p>
+<h3>一个具体算例</h3>
+<p>设价格从 80 美元涨到 100 美元，变化率 = (100 − 80) ÷ 80 × 100 = 25%，属于上涨。反过来看，80 美元是 100 美元的 80 ÷ 100 × 100 = 80%，从 100 回落到 80 则是下降 20%。同一组数字分别得到上涨 25% 与下降 20%，因为两次计算的基准不同。</p>
+<table>
+<tr><th>问题</th><th>计算</th><th>答案</th></tr>
+<tr><td>200 的 25%</td><td>200 × 25 ÷ 100</td><td>50</td></tr>
+<tr><td>50 占 200 的比例</td><td>50 ÷ 200 × 100</td><td>25%</td></tr>
+<tr><td>从 80 到 100 的变化</td><td>(100 − 80) ÷ 80 × 100</td><td>+25%</td></tr>
+</table>
+<h3>常见误区与边界情况</h3>
+<p>不要把基于不同基准的百分比直接相加：先涨 20% 再跌 20%，并不会回到起点。要区分"百分点"和"百分比"——从 20% 升到 25% 是上升 5 个百分点，但相对涨幅是 25%。当原始值为零时百分比变化没有定义；折扣、小费和增长率都必须作用在正确的基数量上。在做预算、比价或解读增长率时，先想清楚"基准是谁"，再套用对应公式，绝大多数错误都能避免。</p>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>How do I calculate X% of a number?</summary><p>Multiply the number by the percentage and divide by 100. For example, 25% of 200 = 200 × 25 ÷ 100 = 50.</p></details>
+  <details><summary>How is percentage change calculated?</summary><p>Percentage change = (new value − old value) ÷ |old value| × 100. A positive result is an increase, a negative result is a decrease.</p></details>
+  <details><summary>What is the difference between percentage and percentage points?</summary><p>A percentage is a share of a total; percentage points measure the arithmetic difference between two percentages. Going from 20% to 25% is a 5 percentage-point rise but a 25% increase.</p></details>
+</section>
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/">💳 Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/">🔥 Weight Loss Calorie</a>
+      <a href="../profit-calculator/">📈 Profit</a>
+      <a href="../overtime-pay-calculator/">⏰ Overtime Pay</a>
+      <a href="../tip-and-split-calculator/">🧾 Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/">🏠 Mortgage</a>
+      <a href="../car-loan-calculator/">🚗 Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/">💰 Hourly to Salary</a>
+      <a href="../estimated-tax-calculator/">🌍 Freelancer Tax Estimator</a>
+      <a href="../discount-calculator/">🏷️ Discount</a>
+      <a href="../compound-interest-calculator/">💹 Compound Interest</a>
+      <a href="../loan-calculator/">🏦 Loan / EMI</a>
+      <a href="../bmi-calculator/">⚖️ BMI</a>
+      <a href="../bmr-calculator/">🍎 BMR &amp; TDEE</a>
+      <a href="../age-calculator/">🎂 Age</a>
+      <a href="../date-difference-calculator/">📅 Date Difference</a>
+      <a href="../unit-converter/">📐 Unit Converter</a>
+      <a href="../life-insurance-calculator/">🛡️ Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/">🔄 Mortgage Refinance</a>
+      <a href="../retirement-calculator/">🏖️ Retirement</a>
+      <a href="../savings-goal-calculator/">🎯 Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<!-- Google Analytics (GA4): replace G-XXXXXXXXXX with your Measurement ID, or delete this block -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+</body>
+</html>

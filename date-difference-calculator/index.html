@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Difference Calculator - Free Online Calculator | Smart Tool Hub</title>
+<meta name="description" content="Free date difference calculator: count the days, weeks, months, workdays and years between any two dates, with an option to include the end day.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tools.example.com/date-difference-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Tool Hub">
+<meta property="og:title" content="Date Difference Calculator - Free Online Calculator | Smart Tool Hub">
+<meta property="og:description" content="Free date difference calculator: count the days, weeks, months, workdays and years between any two dates, with an option to include the end day.">
+<meta property="og:url" content="https://tools.example.com/date-difference-calculator/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Date Difference Calculator","description":"Free date difference calculator: count the days, weeks, months, workdays and years between any two dates, with an option to include the end day.","url":"https://tools.example.com/date-difference-calculator/","applicationCategory":"UtilityApplication","operatingSystem":"Any"}
+</script>
+<style>
+.hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
+.related-list .cur{opacity:.5;pointer-events:none}
+.hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hub-faq summary::-webkit-details-marker{display:none}
+.hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
+.hub-faq details[open] summary::after{content:"–"}
+.hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
+@media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
+.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a:hover{color:#4f46e5;text-decoration:underline}
+.hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
+.hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
+.hub-article h3{font-size:14.5px;font-weight:700;color:#1e2a44;margin:18px 0 6px}
+.hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
+.hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
+.hub-article li{margin-bottom:4px}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
+.hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
+.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+</style>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --ink: #26323f;
+    --muted: #8792a3;
+    --accent: #31507a;
+    --accent2: #5b7fa6;
+    --border: #e2e8f0;
+    --good: #2f855a;
+    --bad: #c0392b;
+    --shadow: 0 10px 30px rgba(49, 80, 122, .10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #c6cfdb; border-radius: 999px; border: 3px solid var(--bg); }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, rgba(49, 80, 122, .05), transparent 55%);
+    min-height: 100vh;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px 24px;
+    overflow-y: auto;
+  }
+  .lang-btn {
+    align-self: flex-end;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .lang-btn:hover { border-color: #c9c4ba; transform: translateY(-1px); }
+  .card {
+    width: 100%;
+    max-width: 940px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #f0eeea;
+    padding: 30px 34px;
+    margin-top: 10px;
+    animation: fadeInUp .5s ease;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .title-badge {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #eef2f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .title-badge svg { width: 22px; height: 22px; stroke: var(--ink); }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 22px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .col-left { display: flex; flex-direction: column; }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+  .col-right {
+    position: sticky;
+    top: 16px;
+    border-left: 1px solid var(--border);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seg {
+    display: flex;
+    gap: 8px;
+  }
+  .seg button {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: #fbfaf8;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all .15s ease;
+  }
+  .seg button:hover:not(.active) { background: #f3f1ec; }
+  .seg button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .field { margin-bottom: 30px; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3a3733;
+  }
+  .label-left { display: flex; align-items: center; gap: 7px; }
+  .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
+  .label-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap input {
+    width: 100%;
+    padding: 12px 64px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .input-wrap input[type=number]::-webkit-outer-spin-button,
+  .input-wrap input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-wrap input[type=number] { -moz-appearance: textfield; }
+  .input-wrap input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(49, 80, 122, .10);
+  }
+  .input-wrap input.invalid { border-color: #c0392b; }
+  .unit {
+    position: absolute;
+    right: 36px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .step-btns {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .step-btn {
+    width: 18px;
+    height: 11px;
+    border: none;
+    border-radius: 4px;
+    background: #efede8;
+    color: var(--muted);
+    font-size: 8px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background .15s, color .15s;
+  }
+  .step-btn:hover { background: var(--accent); color: #fff; }
+  .err-msg {
+    display: none;
+    color: #c0392b;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .field.has-err .err-msg { display: block; }
+  .btn-main {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background .15s, transform .15s, box-shadow .15s;
+    margin-top: 2px;
+  }
+  .btn-main:hover { background: #243a5c; box-shadow: 0 6px 16px rgba(49, 80, 122, .2); transform: translateY(-1px); }
+  .btn-main:active { transform: scale(.99); }
+  .result {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .result.shown { animation: fadeInUp .4s ease; }
+  .hero-num {
+    text-align: center;
+    padding: 20px 16px;
+    border-radius: 14px;
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+  }
+  .hero-num .big {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-num .big.good { color: var(--good); }
+  .hero-num .big.bad { color: var(--bad); }
+  .hero-num .lbl { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .hero-num .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .stat {
+    text-align: center;
+    padding: 12px 6px;
+    background: #faf9f6;
+    border-radius: 10px;
+    border: 1px solid #f0eeea;
+    transition: border-color .15s;
+  }
+  .stat:hover { border-color: #d8d3c9; }
+  .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .stat .val.good { color: var(--good); }
+  .stat .val.bad { color: var(--bad); }
+  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .fee-list {
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 6px 14px;
+  }
+  .fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #ece9e2;
+    color: var(--muted);
+  }
+  .fee-row:last-child { border-bottom: none; }
+  .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fee-row.total { border-top: 1px solid #d8d3c9; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total span { color: var(--ink); }
+  .bar-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .bar {
+    height: 12px;
+    border-radius: 999px;
+    background: #efede8;
+    overflow: hidden;
+    display: flex;
+  }
+  .bar-seg { height: 100%; transition: width .6s ease; }
+  .bar-cost { background: #4a5568; }
+  .bar-ship { background: #718096; }
+  .bar-plat { background: #5b7fa6; }
+  .bar-pay { background: #8da8c8; }
+  .bar-list { background: #a0aec0; }
+  .bar-profit { background: var(--good); }
+  .bar-loss { background: var(--bad); }
+  .tip {
+    font-size: 12px;
+    color: var(--muted);
+    background: #faf9f6;
+    border: 1px solid #f0eeea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    line-height: 1.6;
+  }
+  footer {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .col-right {
+      position: static;
+      border-left: none;
+      border-top: 1px solid var(--border);
+      padding-left: 0;
+      padding-top: 20px;
+    }
+    .result { display: none; }
+    .result.shown { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .card { padding: 20px 16px; }
+    h1 { font-size: 20px; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+  /* --- tool-specific additions --- */
+  .input-wrap input[type=date] { padding-right: 14px; font-family: inherit; cursor: pointer; }
+  .input-wrap input[type=date]::-webkit-calendar-picker-indicator { cursor: pointer; opacity: .6; }
+</style>
+</head>
+<body>
+<nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
+<button class="lang-btn" id="langBtn">中文</button>
+
+<div class="card">
+  <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><path d="M8 14h2M14 14h2M8 17h2M14 17h2"/></svg></div>
+  <h1 id="t-title">Date Difference Calculator</h1>
+  <p class="subtitle" id="t-sub">Count the days, weeks, months, workdays and years between two dates</p>
+
+  <div class="layout">
+  <div class="col-left">
+    <div class="grid2">
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg></span><span id="l-start">Start Date</span></span>
+        </label>
+        <div class="input-wrap"><input id="startDate" type="date"></div>
+      </div>
+      <div class="field">
+        <label>
+          <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg></span><span id="l-end">End Date</span></span>
+        </label>
+        <div class="input-wrap"><input id="endDate" type="date"></div>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>
+        <span class="label-left"><span class="label-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 8l7-5 7 5"/><path d="M5 16l7 5 7-5"/></svg></span><span id="l-mode">Day Counting</span></span>
+      </label>
+      <div class="seg" id="modeSeg">
+        <button data-inc="0" class="active" id="segNo">Exclude end</button>
+        <button data-inc="1" id="segYes">Include end (+1 day)</button>
+      </div>
+    </div>
+
+    <button class="btn-main" id="btnCalc">Calculate Difference</button>
+  </div>
+
+  <div class="col-right">
+    <div class="result" id="result">
+      <div class="hero-num">
+        <div class="lbl" id="r-lbl">Days Between</div>
+        <div class="big" id="r-days">--</div>
+        <div class="sub" id="r-sub"></div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="val" id="s-weeks">--</div><div class="lbl" id="s-weeks-lbl">Weeks + Days</div></div>
+        <div class="stat"><div class="val" id="s-months">--</div><div class="lbl" id="s-months-lbl">Months (approx.)</div></div>
+        <div class="stat"><div class="val" id="s-work">--</div><div class="lbl" id="s-work-lbl">Workdays</div></div>
+        <div class="stat"><div class="val" id="s-years">--</div><div class="lbl" id="s-years-lbl">Years (approx.)</div></div>
+      </div>
+      <div class="tip" id="r-tip"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<footer>
+<nav class="foot-nav" aria-label="Site links">
+<a href="../">All Tools</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+<a href="../privacy-policy/">Privacy Policy</a>
+<a href="../cookie-policy/">Cookie Policy</a>
+<a href="../terms/">Terms &amp; Disclaimer</a>
+</nav>
+<p id="t-footer">Date results use the Gregorian calendar and are for reference only</p>
+</footer>
+
+<script>
+  var i18n = {
+    zh: {
+      title: "日期间隔计算器", sub: "计算两个日期之间的天数、周数、工作日与月数",
+      start: "开始日期", end: "结束日期", mode: "计天方式",
+      segNo: "不含首尾", segYes: "含首尾 (+1 天)",
+      btn: "计算间隔",
+      rLbl: "相差天数", rSub: "{a} → {b}",
+      sWeeks: "周数 + 余天", sMonths: "月数（约）", sWork: "工作日", sYears: "年数（约）",
+      uWeek: "周", uDay: "天",
+      tipStart: "选择开始与结束日期后自动计算。",
+      tipOk: "从 {a} 到 {b} 共 {n} 天，其中工作日 {w} 天。",
+      tipSwap: "结束日期早于开始日期，已按绝对值计算。",
+      footer: "日期结果按公历计算，仅供参考"
+    },
+    en: {
+      title: "Date Difference Calculator", sub: "Count the days, weeks, months, workdays and years between two dates",
+      start: "Start Date", end: "End Date", mode: "Day Counting",
+      segNo: "Exclude end", segYes: "Include end (+1 day)",
+      btn: "Calculate Difference",
+      rLbl: "Days Between", rSub: "{a} → {b}",
+      sWeeks: "Weeks + Days", sMonths: "Months (approx.)", sWork: "Workdays", sYears: "Years (approx.)",
+      uWeek: "w", uDay: "d",
+      tipStart: "Pick a start and end date to get started.",
+      tipOk: "From {a} to {b} is {n} days, including {w} workdays.",
+      tipSwap: "End date is earlier than start date — the absolute difference is shown.",
+      footer: "Date results use the Gregorian calendar and are for reference only"
+    }
+  };
+
+  var lang = "en";
+  var includeEnd = false;
+
+  function t(key) { return i18n[lang][key] || key; }
+
+  function parseDate(id) {
+    var v = document.getElementById(id).value;
+    if (!v) return null;
+    var p = v.split("-");
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return isNaN(d.getTime()) ? null : d;
+  }
+
+  function dayDiff(a, b) {
+    return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 86400000);
+  }
+
+  function fmtDate(d) {
+    if (lang === "zh") return d.getFullYear() + "年" + (d.getMonth() + 1) + "月" + d.getDate() + "日";
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+  }
+
+  function num(n) {
+    return n.toLocaleString(lang === "zh" ? "zh-CN" : "en-US");
+  }
+
+  function animateValue(el, target, duration, formatter) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (startTime === null) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      progress = 1 - Math.pow(1 - progress, 3);
+      var curVal = start + progress * (target - start);
+      el.textContent = formatter ? formatter(curVal) : curVal;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function showResult() {
+    var r = document.getElementById("result");
+    r.classList.remove("shown");
+    void r.offsetWidth;
+    r.classList.add("shown");
+  }
+
+  function countWorkdays(start, days) {
+    var count = 0;
+    for (var i = 0; i < days; i++) {
+      var d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+      var wd = d.getDay();
+      if (wd !== 0 && wd !== 6) count++;
+    }
+    return count;
+  }
+
+  function calc() {
+    var a = parseDate("startDate");
+    var b = parseDate("endDate");
+    var big = document.getElementById("r-days");
+    var tipEl = document.getElementById("r-tip");
+
+    if (!a || !b) {
+      big.textContent = "--";
+      document.getElementById("r-sub").textContent = "";
+      document.getElementById("s-weeks").textContent = "--";
+      document.getElementById("s-months").textContent = "--";
+      document.getElementById("s-work").textContent = "--";
+      document.getElementById("s-years").textContent = "--";
+      tipEl.textContent = t("tipStart");
+      showResult();
+      return;
+    }
+
+    var swapped = false;
+    var s = a, e = b;
+    if (e.getTime() < s.getTime()) { s = b; e = a; swapped = true; }
+
+    var baseDiff = dayDiff(s, e);
+    var days = baseDiff + (includeEnd ? 1 : 0);
+
+    big.textContent = num(days);
+    document.getElementById("r-sub").textContent = t("rSub")
+      .replace("{a}", fmtDate(s))
+      .replace("{b}", fmtDate(e));
+
+    var weeks = Math.floor(days / 7);
+    var rem = days % 7;
+    document.getElementById("s-weeks").textContent = weeks + " " + t("uWeek") + " " + rem + " " + t("uDay");
+    document.getElementById("s-months").textContent = (days / 30.4375).toFixed(1);
+    document.getElementById("s-work").textContent = num(countWorkdays(s, days));
+    document.getElementById("s-years").textContent = (days / 365.2425).toFixed(1);
+
+    var tipText = t("tipOk")
+      .replace("{a}", fmtDate(s))
+      .replace("{b}", fmtDate(e))
+      .replace("{n}", days)
+      .replace("{w}", countWorkdays(s, days));
+    if (swapped) tipText = t("tipSwap") + " " + tipText;
+    tipEl.textContent = tipText;
+
+    showResult();
+  }
+
+  document.querySelectorAll("#modeSeg button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#modeSeg button").forEach(function (x) { x.classList.remove("active"); });
+      btn.classList.add("active");
+      includeEnd = btn.dataset.inc === "1";
+      if (document.getElementById("result").classList.contains("shown")) calc();
+    });
+  });
+
+  function applyI18n() {
+    document.getElementById("t-title").textContent = t("title");
+    document.getElementById("t-sub").textContent = t("sub");
+    document.getElementById("t-footer").textContent = t("footer");
+    document.getElementById("l-start").textContent = t("start");
+    document.getElementById("l-end").textContent = t("end");
+    document.getElementById("l-mode").textContent = t("mode");
+    document.getElementById("segNo").textContent = t("segNo");
+    document.getElementById("segYes").textContent = t("segYes");
+    document.getElementById("btnCalc").textContent = t("btn");
+    document.getElementById("r-lbl").textContent = t("rLbl");
+    document.getElementById("s-weeks-lbl").textContent = t("sWeeks");
+    document.getElementById("s-months-lbl").textContent = t("sMonths");
+    document.getElementById("s-work-lbl").textContent = t("sWork");
+    document.getElementById("s-years-lbl").textContent = t("sYears");
+    document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+    if (document.getElementById("result").classList.contains("shown")) {
+      calc();
+    } else {
+      document.getElementById("r-tip").textContent = t("tipStart");
+    }
+  }
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    lang = lang === "zh" ? "en" : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    applyI18n();
+  });
+
+  document.getElementById("btnCalc").addEventListener("click", calc);
+  document.getElementById("startDate").addEventListener("change", calc);
+  document.getElementById("endDate").addEventListener("change", calc);
+
+  applyI18n();
+</script>
+
+<section class="hub-article" aria-label="Guide">
+<div class="art-en"><h2>Date Difference Calculator — Complete Guide</h2>
+<h3>What this calculator counts</h3>
+<p>The Date Difference Calculator turns two calendar dates into a full set of durations. Instead of doing mental arithmetic across month boundaries, you pick a start date and an end date and immediately get the number of days, the equivalent weeks plus leftover days, the approximate number of months, the approximate number of years, and the count of working days in between. Every result updates as soon as you change a date, so you can compare scenarios quickly.</p>
+<p>All counting follows the Gregorian calendar, the civil calendar used across most of the world. The tool normalises both dates to midnight before subtracting, so results are never thrown off by daylight-saving shifts or by the time of day you happen to open the page.</p>
+<h3>Excluding versus including the end day</h3>
+<p>The single setting that changes every number is the day-counting mode. "Exclude end" measures the gap between two dates: it is the number of midnights that pass from the start up to the end, and it is the natural answer to "how many days until…". "Include end (+1 day)" counts both the first and the last date as part of the span, which is what you normally want for a duration that begins and finishes on the stated days.</p>
+<p>The difference is always exactly one day, but that one day matters in real situations:</p>
+<ul>
+<li>A holiday booked from the 1st to the 5th: include end gives 5 days, exclude end gives 4.</li>
+<li>Counting days remaining before a deadline that falls today: include end counts today, exclude end does not.</li>
+<li>A hotel that checks in on the 10th and out on the 13th: hotels charge for nights, so exclude end (3 nights) is the correct figure.</li>
+</ul>
+<p>If you are unsure which convention a contract or a team means, state it explicitly rather than assume.</p>
+<h3>Workdays, weeks, months and years</h3>
+<p>Working days are counted as Monday through Friday inside the selected range; Saturdays and Sundays are skipped. The calculator does not subtract public holidays, because holiday calendars differ by country and by year. For project planning, treat the workday figure as an upper bound and then remove any office closures that apply to you.</p>
+<p>The weeks result is split into whole weeks plus a remainder — for example 3 weeks and 4 days — which is more useful than a rounded decimal when you are scheduling. Months and years are shown as approximations using average month and year lengths (about 30.44 days and 365.24 days), so they suit quick context but not legal or financial precision. When you need exact calendar months, count them month by month rather than by dividing.</p>
+<h3>A worked example</h3>
+<p>Suppose a project starts on 3 March 2025 and ends on 28 March 2025.</p>
+<ul>
+<li>Excluding the end day the span is 25 days; including it the span is 26 days.</li>
+<li>Split into weeks that is 3 weeks and 4 days (exclusive) or 3 weeks and 5 days (inclusive).</li>
+<li>Workdays: the range runs from a Monday to a Friday across four full weeks, giving 20 weekdays when the end day is excluded and 21 when it is included.</li>
+</ul>
+<p>If the deadline slips to 31 March, the inclusive count rises to 29 days because two weekend days are added back — a reminder that a "few extra days" on the calendar can add less working time than expected.</p>
+</div>
+<div class="art-zh" hidden><h2>日期间隔计算器完整使用指南</h2>
+<h3>这个计算器统计什么</h3>
+<p>日期间隔计算器把两个公历日期换算成一整套时长数据。你不需要跨月份做心算，只要选定开始日期和结束日期，就能立即得到相差天数、折合的周数与余天、约等于的月数、约等于的年数，以及区间内的工作日数量。任何日期一改，结果立刻刷新，方便你快速比较不同方案。</p>
+<p>所有计算都基于公历，也就是世界上大多数地区使用的民用历法。工具会先把两个日期都归一到当天零点再做减法，因此结果不会因为夏令时切换，或你打开网页的时间点而产生偏差。</p>
+<h3>不含首尾与含首尾的区别</h3>
+<p>唯一会改变全部数值的设置就是计天方式。“不含首尾”衡量的是两个日期之间的间隔：从开始日期到结束日期之间经过的零点数量，也正是一般“距离某天还有几天”的答案。“含首尾（+1 天）”会把第一天和最后一天都算进跨度里，这正是描述“起止两天都算”的时长时通常需要的口径。</p>
+<p>两种口径永远只差一天，但这一天的差别在实际场景中很关键：</p>
+<ul>
+<li>计算 1 日至 5 日的行程天数：含首尾是 5 天，不含首尾是 4 天。</li>
+<li>计算今天到期的截止日还剩几天：含首尾会把今天算进去，不含首尾则不算。</li>
+<li>酒店 10 日入住、13 日退房：酒店按夜收费，所以不含首尾（3 晚）才是正确数字。</li>
+</ul>
+<p>如果合同或团队没有说清用哪种口径，最稳妥的做法是明确写出来，而不是想当然。</p>
+<h3>工作日、周数、月数与年数</h3>
+<p>工作日按所选区间内的周一到周五统计，周六和周日跳过。工具不会扣除法定节假日，因为各国、各年份的假期安排都不一样。做项目排期时，可以把工作天数当作上限，再自行减去适用的公休。</p>
+<p>周数结果会拆成整周加余天，例如 3 周 4 天，在排期时比一个四舍五入的小数更有用。月数和年数使用平均月长（约 30.44 天）和平均年长（约 365.24 天）来近似，适合快速参考，不适合法律或财务上的精确计算。需要精确到日历月时，请逐月推算，而不是简单相除。</p>
+<h3>一个具体算例</h3>
+<p>假设某项目从 2025 年 3 月 3 日开始，到 2025 年 3 月 28 日结束。</p>
+<ul>
+<li>不含首尾为 25 天，含首尾为 26 天。</li>
+<li>折合成周数是 3 周 4 天（不含首尾）或 3 周 5 天（含首尾）。</li>
+<li>工作日方面，区间从周一到周五、横跨四个整周，不含首尾为 20 个工作日，含首尾为 21 个。</li>
+</ul>
+<p>如果截止日期顺延到 3 月 31 日，含首尾天数会增加到 29 天，因为补回了两天周末——这提醒我们，日历上多出的“几天”能带来的实际工作时间，往往比想象中少。</p>
+</div>
+</section>
+<section class="hub-faq" id="faq" aria-label="Frequently asked questions">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>Should I include the end day?</summary><p>It depends on how you count. If an event runs from the 1st to the 3rd and you mean three calendar days (1, 2 and 3), choose "Include end (+1 day)". If you just want the gap between two dates, leave it excluded.</p></details>
+  <details><summary>How are workdays counted?</summary><p>Workdays are all Mondays through Fridays in the counted range; Saturdays and Sundays are excluded. Public holidays are not considered.</p></details>
+  <details><summary>What if the end date is before the start date?</summary><p>The calculator automatically uses the absolute difference, so you still get a positive number of days, weeks and workdays between the two dates.</p></details>
+</section>
+<section class="related" aria-label="More calculators">
+  <div class="related-title">More calculators</div>
+  <div class="related-list">
+      <a href="../credit-card-payoff-calculator/">💳 Credit Card Payoff</a>
+      <a href="../weight-loss-calculator/">🔥 Weight Loss Calorie</a>
+      <a href="../profit-calculator/">📈 Profit</a>
+      <a href="../overtime-pay-calculator/">⏰ Overtime Pay</a>
+      <a href="../tip-and-split-calculator/">🧾 Tip &amp; Bill Split</a>
+      <a href="../mortgage-calculator/">🏠 Mortgage</a>
+      <a href="../car-loan-calculator/">🚗 Car Loan &amp; Depreciation</a>
+      <a href="../hourly-to-salary-calculator/">💰 Hourly to Salary</a>
+      <a href="../estimated-tax-calculator/">🌍 Freelancer Tax Estimator</a>
+      <a href="../percentage-calculator/">➗ Percentage</a>
+      <a href="../discount-calculator/">🏷️ Discount</a>
+      <a href="../compound-interest-calculator/">💹 Compound Interest</a>
+      <a href="../loan-calculator/">🏦 Loan / EMI</a>
+      <a href="../bmi-calculator/">⚖️ BMI</a>
+      <a href="../bmr-calculator/">🍎 BMR &amp; TDEE</a>
+      <a href="../age-calculator/">🎂 Age</a>
+      <a href="../unit-converter/">📐 Unit Converter</a>
+      <a href="../life-insurance-calculator/">🛡️ Life Insurance</a>
+      <a href="../mortgage-refinance-calculator/">🔄 Mortgage Refinance</a>
+      <a href="../retirement-calculator/">🏖️ Retirement</a>
+      <a href="../savings-goal-calculator/">🎯 Savings Goal</a>
+  </div>
+</section>
+<script>
+(function(){function sync(){var zh=(document.documentElement.lang||"en").toLowerCase().indexOf("zh")===0;document.querySelectorAll(".art-en").forEach(function(e){e.hidden=zh});document.querySelectorAll(".art-zh").forEach(function(e){e.hidden=!zh})}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync()})();
+</script>
+<!-- Google Analytics (GA4): replace G-XXXXXXXXXX with your Measurement ID, or delete this block -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+</body>
+</html>
