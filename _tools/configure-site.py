@@ -4,7 +4,7 @@
 一键把站点里的占位配置替换成真实值，并给出上线自检。
 
 替换内容：
-  1) https://tools.example.com      -> 真实域名
+  1) https://www.toolifyhub.site      -> 真实域名
      （canonical / og:url / JSON-LD / sitemap.xml / robots.txt）
   2) https://www.tools.example.com  -> 真实域名的 www 变体（_redirects 里的 www 归一规则）
   3) G-XXXXXXXXXX                   -> GA4 测量 ID（每页 3 处）
@@ -26,7 +26,7 @@ import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-PH_DOMAIN = "https://tools.example.com"
+PH_DOMAIN = "https://www.toolifyhub.site"
 PH_DOMAIN_WWW = "https://www.tools.example.com"
 PH_GA = "G-XXXXXXXXXX"
 GA_COMMENT_RE = re.compile(r"[ \t]*<!--\s*Google Analytics \(GA4\):.*?-->\r?\n?")
