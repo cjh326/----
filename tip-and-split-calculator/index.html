@@ -24,17 +24,17 @@
 </script>
 <style>
 .hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
-.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
-.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
 .related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
-.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
 .related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
-.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
 .related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
 .related-list .cur{opacity:.5;pointer-events:none}
 .hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
 .hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
 .hub-faq summary::-webkit-details-marker{display:none}
 .hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
@@ -42,7 +42,7 @@
 .hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
 @media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 .foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
-.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
 .foot-nav a:hover{color:#4f46e5;text-decoration:underline}
 .hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
@@ -50,25 +50,25 @@
 .hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
 .hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
 .hub-article li{margin-bottom:4px}
-.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
 .hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
 .hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
-.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
 </style>
 <style>
   :root {
-    --bg1: #fdf5ef;
-    --bg2: #f8e7d8;
+    --bg1: #f5f6fb;
+    --bg2: #eef1f8;
     --card: #ffffff;
-    --ink: #3a2f28;
-    --muted: #9a8576;
-    --accent: #f97316;
-    --accent2: #f43f5e;
-    --accent3: #fbbf24;
-    --teal: #14b8a6;
-    --border: #f0e0d0;
+    --ink: #1e2a44;
+    --muted: #5b6b80;
+    --accent: #ea580c;
+    --accent2: #e11d48;
+    --accent3: #d97706;
+    --teal: #0d9488;
+    --border: #e5e9f2;
     --radius: 18px;
-    --shadow: 0 12px 40px rgba(120, 70, 30, .12);
+    --shadow: 0 12px 40px rgba(30,42,68, .12);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -91,7 +91,7 @@
     position: fixed;
     inset: 0;
     background:
-      radial-gradient(circle at 12% 18%, rgba(249, 115, 22, .10), transparent 40%),
+      radial-gradient(circle at 12% 18%, rgba(234,88,12, .10), transparent 40%),
       radial-gradient(circle at 88% 82%, rgba(244, 63, 94, .10), transparent 40%),
       radial-gradient(circle at 72% 12%, rgba(251, 191, 36, .08), transparent 35%);
     pointer-events: none;
@@ -106,10 +106,10 @@
     font-size: 13px;
     cursor: pointer;
     color: var(--ink);
-    box-shadow: 0 2px 8px rgba(120, 70, 30, .1);
+    box-shadow: 0 2px 8px rgba(30,42,68, .1);
     transition: transform .15s, box-shadow .15s;
   }
-  .lang-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(120, 70, 30, .15); }
+  .lang-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30,42,68, .15); }
   .card {
     width: 100%;
     max-width: 960px;
@@ -135,7 +135,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 20px rgba(249, 115, 22, .35);
+    box-shadow: 0 8px 20px rgba(234,88,12, .35);
     animation: floaty 3s ease-in-out infinite;
   }
   .title-badge svg { width: 28px; height: 28px; stroke: #fff; }
@@ -183,20 +183,20 @@
     flex: 1;
     padding: 10px;
     border: 1.5px solid var(--border);
-    background: #fdf8f3;
+    background: #f7f8fc;
     border-radius: 12px;
     font-size: 14px;
     cursor: pointer;
     color: var(--ink);
     transition: all .18s ease;
   }
-  .seg button:hover:not(.active) { background: #f9efe4; transform: translateY(-1px); }
+  .seg button:hover:not(.active) { background: #eef1f7; transform: translateY(-1px); }
   .seg button.active {
     background: linear-gradient(135deg, var(--accent), var(--accent2));
     border-color: transparent;
     color: #fff;
     font-weight: 700;
-    box-shadow: 0 3px 10px rgba(249, 115, 22, .35);
+    box-shadow: 0 3px 10px rgba(234,88,12, .35);
   }
   .field { margin-bottom: 20px; }
   .field label {
@@ -207,14 +207,14 @@
     font-size: 14px;
     font-weight: 600;
     margin-bottom: 5px;
-    color: #5c4a3a;
+    color: #334155;
   }
   .label-left { display: flex; align-items: center; gap: 6px; }
   .tip-val {
     font-size: 14px;
     font-weight: 800;
     color: var(--accent);
-    background: #fdf0e3;
+    background: #f7f8fc;
     padding: 2px 10px;
     border-radius: 999px;
   }
@@ -235,7 +235,7 @@
     border: 1.5px solid var(--border);
     border-radius: 12px;
     font-size: 15px;
-    background: #fdfbf8;
+    background: #f7f8fc;
     color: var(--ink);
     outline: none;
     transition: all .2s ease;
@@ -245,11 +245,11 @@
   .input-wrap input[type=number] { -moz-appearance: textfield; }
   .input-wrap input:focus {
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(249, 115, 22, .15), 0 6px 18px rgba(249, 115, 22, .10);
+    box-shadow: 0 0 0 3px rgba(234,88,12, .15), 0 6px 18px rgba(234,88,12, .10);
     background: #fff;
     transform: translateY(-1px);
   }
-  .input-wrap input.invalid { border-color: #e05b5b; }
+  .input-wrap input.invalid { border-color: #dc2626; }
   .unit {
     position: absolute;
     right: 36px;
@@ -273,9 +273,9 @@
     height: 12px;
     border: none;
     border-radius: 5px;
-    background: #f2e8dc;
+    background: #eef1f7;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1;
     cursor: pointer;
     padding: 0;
@@ -299,7 +299,7 @@
     border-radius: 50%;
     background: #fff;
     border: 3px solid var(--accent);
-    box-shadow: 0 2px 8px rgba(249, 115, 22, .3);
+    box-shadow: 0 2px 8px rgba(234,88,12, .3);
     cursor: pointer;
     transition: transform .15s;
   }
@@ -314,7 +314,7 @@
   }
   .err-msg {
     display: none;
-    color: #e05b5b;
+    color: #dc2626;
     font-size: 12px;
     margin-top: 4px;
   }
@@ -323,18 +323,18 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #fdf8f3;
+    background: #f7f8fc;
     border: 1.5px solid var(--border);
     border-radius: 12px;
     padding: 10px 14px;
   }
-  .switch-row span { font-size: 14px; font-weight: 600; color: #5c4a3a; }
+  .switch-row span { font-size: 14px; font-weight: 600; color: #334155; }
   .switch { position: relative; display: inline-block; width: 44px; height: 24px; }
   .switch input { opacity: 0; width: 0; height: 0; }
   .switch .knob {
     position: absolute;
     inset: 0;
-    background: #e8dcd0;
+    background: #eef1f7;
     border-radius: 999px;
     transition: background .2s;
     cursor: pointer;
@@ -381,7 +381,7 @@
     transition: left .5s ease;
   }
   .btn-main:hover::after { left: 130%; }
-  .btn-main:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(249, 115, 22, .35); }
+  .btn-main:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(234,88,12, .35); }
   .btn-main:active { transform: scale(.98); }
   .result {
     display: flex;
@@ -393,7 +393,7 @@
     text-align: center;
     padding: 18px 14px;
     border-radius: 14px;
-    background: linear-gradient(135deg, #fff4e8, #ffeff2);
+    background: linear-gradient(135deg, #eef0ff, #eef0ff);
     border: 1px solid rgba(244, 63, 94, .15);
   }
   .receipt {
@@ -403,9 +403,9 @@
     background: #fff;
     border-radius: 8px;
     padding: 14px 16px 16px;
-    box-shadow: 0 10px 24px rgba(120, 70, 30, .18);
+    box-shadow: 0 10px 24px rgba(30,42,68, .18);
     font-size: 13px;
-    color: #3a2f28;
+    color: #1e2a44;
     transform: rotate(-1.5deg);
     transition: transform .3s ease;
   }
@@ -422,7 +422,7 @@
   .receipt .rc-title { text-align: center; font-weight: 800; letter-spacing: 1px; font-size: 12px; margin-bottom: 8px; color: var(--muted); }
   .receipt .rc-row { display: flex; justify-content: space-between; padding: 2px 0; }
   .receipt .rc-row.muted { color: var(--muted); }
-  .receipt .rc-divider { border-top: 1px dashed #d9c9b8; margin: 6px 0; }
+  .receipt .rc-divider { border-top: 1px dashed #e5e9f2; margin: 6px 0; }
   .receipt .rc-total { display: flex; justify-content: space-between; font-weight: 800; }
   .hero-num .big {
     font-size: 38px;
@@ -443,7 +443,7 @@
   .stat {
     text-align: center;
     padding: 10px 6px;
-    background: #fdf8f3;
+    background: #f7f8fc;
     border-radius: 12px;
     border: 1px solid var(--border);
     transition: transform .15s ease, box-shadow .15s ease;
@@ -452,9 +452,9 @@
   .stat:nth-child(2) { animation: fadeInUp .4s ease .12s both; }
   .stat:nth-child(3) { animation: fadeInUp .4s ease .19s both; }
   .stat:nth-child(4) { animation: fadeInUp .4s ease .26s both; }
-  .stat:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(120, 70, 30, .08); }
+  .stat:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30,42,68, .08); }
   .stat .val { font-size: 17px; font-weight: 700; color: var(--ink); }
-  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 3px; }
   .bar-info {
     display: flex;
     justify-content: space-between;
@@ -467,7 +467,7 @@
   .bar {
     height: 12px;
     border-radius: 999px;
-    background: #f2e8dc;
+    background: #eef1f7;
     overflow: hidden;
     position: relative;
     display: flex;
@@ -485,7 +485,7 @@
   .tip {
     font-size: 12px;
     color: var(--muted);
-    background: #fdf8f3;
+    background: #f7f8fc;
     border-radius: 12px;
     padding: 10px 12px;
     line-height: 1.6;
@@ -493,7 +493,7 @@
   footer {
     margin-top: 10px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     text-align: center;
   }
   @media (max-width: 820px) {
@@ -520,12 +520,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#4f46e5">
+<link rel="stylesheet" href="../assets/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
 <button class="lang-btn" id="langBtn">中文</button>
 
-<div class="card">
+<div class="card" id="main">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></div>
   <h1 id="t-title">Tip & Bill Split Calculator</h1>
   <p class="subtitle" id="t-sub">Calculate tip, total and how much each person pays</p>
@@ -534,7 +536,7 @@
   <div class="col-left">
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#f97316"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#ea580c"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span><span id="l-currency">Currency</span></span>
       </label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
@@ -546,7 +548,7 @@
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#14b8a6"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-bill">Bill Amount</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#0d9488"><svg viewBox="0 0 24 24"><path d="M20 12H4"/><path d="M10 16V8M14 16V8"/><path d="M3 6h18v12H3z"/></svg></span><span id="l-bill">Bill Amount</span></span>
       </label>
       <div class="input-wrap">
         <input id="bill" type="number" inputmode="decimal" min="1" max="1000000" placeholder="86.50">
@@ -557,7 +559,7 @@
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#f43f5e"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-tip">Tip Percentage</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#e11d48"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span id="l-tip">Tip Percentage</span></span>
         <span class="tip-val" id="tip-val">18%</span>
       </label>
       <div class="seg" id="tipSeg" style="margin-bottom:8px">
@@ -573,7 +575,7 @@
 
     <div class="field">
       <label>
-        <span class="label-left"><span class="label-icon" style="--ic:#fbbf24"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M4 21c0-3 2.5-4.5 5-4.5s5 1.5 5 4.5"/><path d="M16 17c2.5 0 4 1.5 4 4"/></svg></span><span id="l-people">Number of People</span></span>
+        <span class="label-left"><span class="label-icon" style="--ic:#d97706"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M4 21c0-3 2.5-4.5 5-4.5s5 1.5 5 4.5"/><path d="M16 17c2.5 0 4 1.5 4 4"/></svg></span><span id="l-people">Number of People</span></span>
       </label>
       <div class="input-wrap">
         <input id="people" type="number" inputmode="numeric" min="1" max="100" placeholder="4">

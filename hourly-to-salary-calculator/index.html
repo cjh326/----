@@ -24,17 +24,17 @@
 </script>
 <style>
 .hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
-.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
-.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
 .related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
-.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
 .related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
-.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
 .related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
 .related-list .cur{opacity:.5;pointer-events:none}
 .hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
 .hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
 .hub-faq summary::-webkit-details-marker{display:none}
 .hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
@@ -42,7 +42,7 @@
 .hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
 @media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 .foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
-.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
 .foot-nav a:hover{color:#4f46e5;text-decoration:underline}
 .hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
@@ -50,24 +50,24 @@
 .hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
 .hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
 .hub-article li{margin-bottom:4px}
-.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
 .hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
 .hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
-.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
 </style>
 <style>
   :root {
-    --bg1: #f0f6fb;
-    --bg2: #e2edf5;
+    --bg1: #f5f6fb;
+    --bg2: #eef1f8;
     --card: #ffffff;
-    --ink: #24303c;
-    --muted: #7b8a99;
-    --accent: #2f80ed;
-    --accent2: #0ba360;
-    --accent3: #56ccf2;
-    --border: #dce7ef;
+    --ink: #1e2a44;
+    --muted: #5b6b80;
+    --accent: #4f46e5;
+    --accent2: #059669;
+    --accent3: #818cf8;
+    --border: #e5e9f2;
     --radius: 18px;
-    --shadow: 0 12px 40px rgba(30, 60, 90, .12);
+    --shadow: 0 12px 40px rgba(30,42,68, .12);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -91,10 +91,10 @@
     font-size: 13px;
     cursor: pointer;
     color: var(--ink);
-    box-shadow: 0 2px 8px rgba(30, 60, 90, .1);
+    box-shadow: 0 2px 8px rgba(30,42,68, .1);
     transition: transform .15s, box-shadow .15s;
   }
-  .lang-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30, 60, 90, .15); }
+  .lang-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30,42,68, .15); }
   .card {
     width: 100%;
     max-width: 960px;
@@ -150,14 +150,14 @@
     flex: 1;
     padding: 10px;
     border: 1.5px solid var(--border);
-    background: #f7fafc;
+    background: #f7f8fc;
     border-radius: 12px;
     font-size: 14px;
     cursor: pointer;
     color: var(--ink);
     transition: all .18s ease;
   }
-  .seg button:hover:not(.active) { background: #eef4f8; transform: translateY(-1px); }
+  .seg button:hover:not(.active) { background: #eef1f8; transform: translateY(-1px); }
   .seg button.active {
     background: var(--accent);
     border-color: var(--accent);
@@ -178,7 +178,7 @@
     font-size: 14px;
     font-weight: 600;
     margin-bottom: 5px;
-    color: #47566b;
+    color: #334155;
   }
   .label-icon { display: inline-flex; width: 16px; height: 16px; flex-shrink: 0; }
   .label-icon svg {
@@ -197,7 +197,7 @@
     border: 1.5px solid var(--border);
     border-radius: 12px;
     font-size: 15px;
-    background: #fbfdfe;
+    background: #f7f8fc;
     color: var(--ink);
     outline: none;
     transition: all .2s ease;
@@ -211,7 +211,7 @@
     background: #fff;
     transform: translateY(-1px);
   }
-  .input-wrap input.invalid { border-color: #e05b5b; }
+  .input-wrap input.invalid { border-color: #dc2626; }
   .unit {
     position: absolute;
     right: 36px;
@@ -235,9 +235,9 @@
     height: 12px;
     border: none;
     border-radius: 5px;
-    background: #e8eef3;
+    background: #eef1f8;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1;
     cursor: pointer;
     padding: 0;
@@ -246,7 +246,7 @@
   .step-btn:hover { background: var(--accent); color: #fff; }
   .err-msg {
     display: none;
-    color: #e05b5b;
+    color: #dc2626;
     font-size: 12px;
     margin-top: 4px;
   }
@@ -277,7 +277,7 @@
     text-align: center;
     padding: 18px 14px;
     border-radius: 14px;
-    background: linear-gradient(135deg, #eaf4fb, #e8f7ee);
+    background: linear-gradient(135deg, #eef0ff, #eef0ff);
     border: 1px solid rgba(11, 163, 96, .15);
   }
   .hero-num .big {
@@ -298,29 +298,29 @@
   .stat {
     text-align: center;
     padding: 10px 6px;
-    background: #f7fafc;
+    background: #f7f8fc;
     border-radius: 12px;
     border: 1px solid var(--border);
     transition: transform .15s ease, box-shadow .15s ease;
   }
-  .stat:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30, 60, 90, .08); }
+  .stat:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30,42,68, .08); }
   .stat .val { font-size: 17px; font-weight: 700; color: var(--ink); }
-  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 3px; }
   .net-box {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     padding: 12px;
     border-radius: 12px;
-    background: linear-gradient(135deg, #fff7ea, #fff1e0);
+    background: linear-gradient(135deg, #eef0ff, #eef0ff);
     border: 1px solid rgba(255, 160, 60, .3);
   }
-  .net-box .stat { background: #fffdf8; }
+  .net-box .stat { background: #f7f8fc; }
   #net-title {
     grid-column: 1 / -1;
     font-size: 12px;
     font-weight: 700;
-    color: #c77a1a;
+    color: #b45309;
     text-align: center;
   }
   .bar-wrap { }
@@ -335,7 +335,7 @@
   .bar {
     height: 12px;
     border-radius: 999px;
-    background: #eef2f6;
+    background: #eef1f8;
     overflow: hidden;
     position: relative;
     display: flex;
@@ -353,7 +353,7 @@
   .tip {
     font-size: 12px;
     color: var(--muted);
-    background: #f7fafc;
+    background: #f7f8fc;
     border-radius: 12px;
     padding: 10px 12px;
     line-height: 1.6;
@@ -361,7 +361,7 @@
   footer {
     margin-top: 10px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     text-align: center;
   }
   @media (max-width: 820px) {
@@ -389,19 +389,21 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#4f46e5">
+<link rel="stylesheet" href="../assets/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="hubbar" aria-label="All tools"><a href="../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
 <button class="lang-btn" id="langBtn">EN</button>
 
-<div class="card">
+<div class="card" id="main">
   <h1 id="t-title">Hourly to Salary Calculator</h1>
   <p class="subtitle" id="t-sub">Convert your hourly rate to monthly & annual salary</p>
 
   <div class="layout">
   <div class="col-left">
     <div class="field">
-      <label><span class="label-icon" style="--ic:#2f80ed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-currency">Currency</span></label>
+      <label><span class="label-icon" style="--ic:#4f46e5"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-currency">Currency</span></label>
       <div class="seg" id="currencySeg">
         <button data-cur="$" class="active" id="c-dollar">$ USD</button>
         <button data-cur="€" id="c-euro">€ EUR</button>
@@ -412,7 +414,7 @@
 
     <div class="grid2">
       <div class="field">
-        <label><span class="label-icon" style="--ic:#0ba360"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">Hourly Rate</span></label>
+        <label><span class="label-icon" style="--ic:#059669"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-.9-2-3-2s-3 .9-3 2 1 1.5 3 2 3 1 3 2-.9 2-3 2-3-.9-3-2"/></svg></span><span id="l-rate">Hourly Rate</span></label>
         <div class="input-wrap">
           <input id="rate" type="number" inputmode="decimal" min="1" max="500" placeholder="25">
           <span class="unit" id="u-rate">/hr</span>
@@ -420,7 +422,7 @@
         <p class="err-msg" id="e-rate">Enter a valid hourly rate (1-500)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#56ccf2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-hours">Hours / Week</span></label>
+        <label><span class="label-icon" style="--ic:#818cf8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span id="l-hours">Hours / Week</span></label>
         <div class="input-wrap">
           <input id="hours" type="number" inputmode="numeric" min="1" max="168" placeholder="40">
           <span class="unit" id="u-hours">h</span>
@@ -428,7 +430,7 @@
         <p class="err-msg" id="e-hours">Enter valid hours (1-168)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#c77a1a"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6c0 4 2.5 5.5 2.5 9h7c0-3.5 2.5-5 2.5-9a6 6 0 0 0-6-6z"/><path d="M10 3h4"/></svg></span><span id="l-vacation">Vacation Weeks</span></label>
+        <label><span class="label-icon" style="--ic:#b45309"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6c0 4 2.5 5.5 2.5 9h7c0-3.5 2.5-5 2.5-9a6 6 0 0 0-6-6z"/><path d="M10 3h4"/></svg></span><span id="l-vacation">Vacation Weeks</span></label>
         <div class="input-wrap">
           <input id="vacation" type="number" inputmode="numeric" min="0" max="52" placeholder="2">
           <span class="unit" id="u-vacation">wk</span>
@@ -436,7 +438,7 @@
         <p class="err-msg" id="e-vacation">Enter valid vacation (0-52)</p>
       </div>
       <div class="field">
-        <label><span class="label-icon" style="--ic:#7b8a99"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg></span><span id="l-tax">Est. Tax Rate (optional)</span></label>
+        <label><span class="label-icon" style="--ic:#5b6b80"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg></span><span id="l-tax">Est. Tax Rate (optional)</span></label>
         <div class="input-wrap">
           <input id="tax" type="number" inputmode="numeric" min="0" max="90" placeholder="0">
           <span class="unit" id="u-tax">%</span>

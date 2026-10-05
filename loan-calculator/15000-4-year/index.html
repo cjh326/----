@@ -24,17 +24,17 @@
 </script>
 <style>
 .hubbar{position:sticky;top:0;z-index:9999;width:100%;max-width:980px;margin:0 auto;box-sizing:border-box;padding:8px 6px 6px;display:flex}
-.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius:999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
-.hubbar-back:hover{border-color:#4f46e5;color:#1e3a8a}
+.hubbar-back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#4f46e5;text-decoration:none;background:rgba(255,255,255,.92);border:1px solid #e5e9f2;border-radius: 999px;padding:6px 13px;box-shadow:0 2px 8px rgba(16,24,40,.08);backdrop-filter:blur(6px);transition:.15s}
+.hubbar-back:hover{border-color:#4f46e5;color:#4338ca}
 .related{width:100%;max-width:980px;margin:32px auto 8px;box-sizing:border-box;padding:0 6px}
-.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#64748b;margin-bottom:10px}
+.related-title{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#5b6b80;margin-bottom:10px}
 .related-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
-.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:10px 12px;transition:.15s}
+.related-list a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e2a44;text-decoration:none;background:#fff;border:1px solid #e5e9f2;border-radius: 12px;padding:10px 12px;transition:.15s}
 .related-list a:hover{border-color:#4f46e5;color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,68,.10)}
 .related-list .cur{opacity:.5;pointer-events:none}
 .hub-faq{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-faq h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
-.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius:12px;margin-bottom:8px;overflow:hidden}
+.hub-faq details{background:#fff;border:1px solid #e5e9f2;border-radius: 12px;margin-bottom:8px;overflow:hidden}
 .hub-faq summary{cursor:pointer;font-size:14px;font-weight:600;color:#1e2a44;padding:12px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
 .hub-faq summary::-webkit-details-marker{display:none}
 .hub-faq summary::after{content:"+";font-weight:700;color:#4f46e5;font-size:16px}
@@ -42,7 +42,7 @@
 .hub-faq details p{margin:0;padding:0 16px 14px;font-size:13.5px;color:#475569;line-height:1.7}
 @media (max-width:640px){.related-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 .foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:10px}
-.foot-nav a{font-size:12px;font-weight:600;color:#64748b;text-decoration:none}
+.foot-nav a{font-size:12px;font-weight:600;color:#5b6b80;text-decoration:none}
 .foot-nav a:hover{color:#4f46e5;text-decoration:underline}
 .hub-article{width:100%;max-width:980px;margin:32px auto 0;box-sizing:border-box;padding:0 6px}
 .hub-article h2{font-size:17px;font-weight:800;color:#1e2a44;margin:0 0 12px}
@@ -50,34 +50,34 @@
 .hub-article p{font-size:13.5px;color:#475569;line-height:1.75;margin:0 0 10px}
 .hub-article ul,.hub-article ol{margin:0 0 10px 22px;font-size:13.5px;color:#475569;line-height:1.75}
 .hub-article li{margin-bottom:4px}
-.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
+.hub-article .formula{background:#fff;border:1px solid #e5e9f2;border-radius: 10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#1e2a44;margin:0 0 12px;overflow-x:auto}
 .hub-article table{width:100%;border-collapse:collapse;font-size:13px;margin:0 0 12px}
 .hub-article th,.hub-article td{border:1px solid #e5e9f2;padding:7px 10px;text-align:left;color:#475569}
-.hub-article th{background:#f8fafc;font-weight:700;color:#1e2a44}
+.hub-article th{background:#f7f8fc;font-weight:700;color:#1e2a44}
 </style>
 <style>
   :root {
-    --bg: #f4f6f9;
+    --bg: #f5f6fb;
     --card: #ffffff;
-    --ink: #26323f;
-    --muted: #8792a3;
-    --accent: #31507a;
-    --accent2: #5b7fa6;
-    --border: #e2e8f0;
-    --good: #2f855a;
-    --bad: #c0392b;
-    --shadow: 0 10px 30px rgba(49, 80, 122, .10);
+    --ink: #1e2a44;
+    --muted: #5b6b80;
+    --accent: #4f46e5;
+    --accent2: #6366f1;
+    --border: #e5e9f2;
+    --good: #059669;
+    --bad: #dc2626;
+    --shadow: 0 10px 30px rgba(79,70,229, .10);
     --radius: 16px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   ::-webkit-scrollbar { width: 10px; }
   ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: #c6cfdb; border-radius: 999px; border: 3px solid var(--bg); }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; border: 3px solid var(--bg); }
   body {
     font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, system-ui, sans-serif;
     background: var(--bg);
-    background-image: radial-gradient(circle at 50% 0%, rgba(49, 80, 122, .05), transparent 55%);
+    background-image: radial-gradient(circle at 50% 0%, rgba(79,70,229, .05), transparent 55%);
     min-height: 100vh;
     color: var(--ink);
     display: flex;
@@ -97,14 +97,14 @@
     color: var(--ink);
     transition: border-color .15s, transform .15s;
   }
-  .lang-btn:hover { border-color: #c9c4ba; transform: translateY(-1px); }
+  .lang-btn:hover { border-color: #cbd5e1; transform: translateY(-1px); }
   .card {
     width: 100%;
     max-width: 940px;
     background: var(--card);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
-    border: 1px solid #f0eeea;
+    border: 1px solid #e5e9f2;
     padding: 30px 34px;
     margin-top: 10px;
     animation: fadeInUp .5s ease;
@@ -118,7 +118,7 @@
     height: 46px;
     margin: 0 auto 14px;
     border-radius: 50%;
-    background: #eef2f8;
+    background: #eef1f8;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -167,14 +167,14 @@
     flex: 1;
     padding: 11px;
     border: 1px solid var(--border);
-    background: #fbfaf8;
+    background: #f7f8fc;
     border-radius: 10px;
     font-size: 13px;
     cursor: pointer;
     color: var(--ink);
     transition: all .15s ease;
   }
-  .seg button:hover:not(.active) { background: #f3f1ec; }
+  .seg button:hover:not(.active) { background: #eef1f7; }
   .seg button.active {
     background: var(--accent);
     border-color: var(--accent);
@@ -190,7 +190,7 @@
     font-size: 13px;
     font-weight: 600;
     margin-bottom: 6px;
-    color: #3a3733;
+    color: #334155;
   }
   .label-left { display: flex; align-items: center; gap: 7px; }
   .label-icon { display: inline-flex; width: 15px; height: 15px; flex-shrink: 0; opacity: .75; }
@@ -220,9 +220,9 @@
   .input-wrap input[type=number] { -moz-appearance: textfield; }
   .input-wrap input:focus {
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(49, 80, 122, .10);
+    box-shadow: 0 0 0 3px rgba(79,70,229, .10);
   }
-  .input-wrap input.invalid { border-color: #c0392b; }
+  .input-wrap input.invalid { border-color: #dc2626; }
   .unit {
     position: absolute;
     right: 36px;
@@ -246,9 +246,9 @@
     height: 11px;
     border: none;
     border-radius: 4px;
-    background: #efede8;
+    background: #eef1f7;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1;
     cursor: pointer;
     padding: 0;
@@ -257,7 +257,7 @@
   .step-btn:hover { background: var(--accent); color: #fff; }
   .err-msg {
     display: none;
-    color: #c0392b;
+    color: #dc2626;
     font-size: 12px;
     margin-top: 4px;
   }
@@ -276,7 +276,7 @@
     transition: background .15s, transform .15s, box-shadow .15s;
     margin-top: 2px;
   }
-  .btn-main:hover { background: #243a5c; box-shadow: 0 6px 16px rgba(49, 80, 122, .2); transform: translateY(-1px); }
+  .btn-main:hover { background: #4338ca; box-shadow: 0 6px 16px rgba(79,70,229, .2); transform: translateY(-1px); }
   .btn-main:active { transform: scale(.99); }
   .result {
     display: flex;
@@ -288,8 +288,8 @@
     text-align: center;
     padding: 20px 16px;
     border-radius: 14px;
-    background: #faf9f6;
-    border: 1px solid #f0eeea;
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
   }
   .hero-num .big {
     font-size: 40px;
@@ -309,19 +309,19 @@
   .stat {
     text-align: center;
     padding: 12px 6px;
-    background: #faf9f6;
+    background: #f7f8fc;
     border-radius: 10px;
-    border: 1px solid #f0eeea;
+    border: 1px solid #e5e9f2;
     transition: border-color .15s;
   }
-  .stat:hover { border-color: #d8d3c9; }
+  .stat:hover { border-color: #cbd5e1; }
   .stat .val { font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
   .stat .val.good { color: var(--good); }
   .stat .val.bad { color: var(--bad); }
-  .stat .lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .stat .lbl { font-size: 12px; color: var(--muted); margin-top: 3px; }
   .fee-list {
-    background: #faf9f6;
-    border: 1px solid #f0eeea;
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
     border-radius: 10px;
     padding: 6px 14px;
   }
@@ -330,12 +330,12 @@
     justify-content: space-between;
     font-size: 12px;
     padding: 7px 0;
-    border-bottom: 1px dashed #ece9e2;
+    border-bottom: 1px dashed #e5e9f2;
     color: var(--muted);
   }
   .fee-row:last-child { border-bottom: none; }
   .fee-row .amt { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-  .fee-row.total { border-top: 1px solid #d8d3c9; border-bottom: none; margin-top: 4px; font-weight: 700; }
+  .fee-row.total { border-top: 1px solid #cbd5e1; border-bottom: none; margin-top: 4px; font-weight: 700; }
   .fee-row.total span { color: var(--ink); }
   .bar-info {
     display: flex;
@@ -347,23 +347,23 @@
   .bar {
     height: 12px;
     border-radius: 999px;
-    background: #efede8;
+    background: #eef1f7;
     overflow: hidden;
     display: flex;
   }
   .bar-seg { height: 100%; transition: width .6s ease; }
-  .bar-cost { background: #4a5568; }
-  .bar-ship { background: #718096; }
-  .bar-plat { background: #5b7fa6; }
-  .bar-pay { background: #8da8c8; }
-  .bar-list { background: #a0aec0; }
+  .bar-cost { background: #475569; }
+  .bar-ship { background: #5b6b80; }
+  .bar-plat { background: #6366f1; }
+  .bar-pay { background: #a5b4fc; }
+  .bar-list { background: #94a3b8; }
   .bar-profit { background: var(--good); }
   .bar-loss { background: var(--bad); }
   .tip {
     font-size: 12px;
     color: var(--muted);
-    background: #faf9f6;
-    border: 1px solid #f0eeea;
+    background: #f7f8fc;
+    border: 1px solid #e5e9f2;
     border-radius: 10px;
     padding: 10px 12px;
     line-height: 1.6;
@@ -371,7 +371,7 @@
   footer {
     margin-top: 12px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     text-align: center;
   }
   @media (max-width: 820px) {
@@ -399,12 +399,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#4f46e5">
+<link rel="stylesheet" href="../../assets/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="hubbar" aria-label="All tools"><a href="../../" class="hubbar-back"><span aria-hidden="true">←</span> All Tools</a></nav>
 <button class="lang-btn" id="langBtn">中文</button>
 
-<div class="card">
+<div class="card" id="main">
   <div class="title-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9 10v9M15 10v9M19 10v9"/><path d="M3 21h18"/></svg></div>
   <h1 id="t-title">$15,000 4-Year Loan Calculator</h1>
   <p class="subtitle" id="t-sub">See the monthly payment and total interest for a $15,000 loan at 8% over 4 years</p>
